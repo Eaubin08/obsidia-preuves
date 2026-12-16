@@ -1,0 +1,43 @@
+# Pipeline_Perception — Pipeline de Perception Obsidia — Boucle Cognitive 10 Étapes
+
+- **type** : algorithm
+- **status_index** : PROVISIONAL
+- **groupe** : PROVISOIRE
+- **expression_formelle_index** :
+```
+-- Pipeline_Perception : Σ_real → Action
+-- Étape 1 (Perception) : Capteur_Onde_Limite(Σ_real) → Signal
+-- Étape 2 (Reconnaissance) : Shazam_fractal(Signal) → Pattern
+-- Étape 3 (Traduction) : LUO(Pattern) → Σ_forme
+-- Étape 4 (Hypothèses) : AVDR.Auditer(Σ_forme) → {Σᵢ}
+-- Étape 5 (Friction) : AVDR.Valider+Déduire({Σᵢ}) → filtre
+-- Étape 6 (Filtrage) : PF∞({Σᵢ_stables}) → Σ_recyclé
+-- Étape 7 (Verrouillage) : Double_verrou(Σ_recyclé) → Σ★
+-- Étape 8 (Stabilisation) : Σ★ intégré en Concept_stable
+-- Étape 9 (Action) : Action(Concept_stable)
+-- Étape 10 (Feedback) : Feedback → retour Étape 1
+```
+- **expression_source_latex** : NON_FOURNI_PAR_SOURCE
+- **definition** : Pipeline de perception complet d'Obsidia, en 10 étapes (boucle cognitive) : (1) Perception, (2) Reconnaissance, (3) Traduction, (4) Hypothèses, (5) Friction, (6) Filtrage, (7) Verrouillage, (8) Stabilisation, (9) Action, (10) Feedback. Formule condensée : Σ_real → Shazam fractal → Σ_forme → LUO → Σ_symbole. Architecture : Onde/flux réel → Capteur onde limite → Shazam fractal → Pattern énergétique → LUO (Σ_forme) → AVDR → PF∞ → Double-verrou → Concept stable → Action/adaptation.
+- **signature_lean** : NON_FOURNI_PAR_SOURCE
+- **code_source** : NON_FOURNI_PAR_SOURCE
+- **variables** : Shazam_fractal;LUO;AVDR;PF_infini;Double_verrou;Sigma_star;Capteurs_Onde_Limite
+- **hypotheses** : NON_FOURNI_PAR_SOURCE
+- **contraintes** : NON_FOURNI_PAR_SOURCE
+- **domaine** : OBSIDURE;MATH_RESEARCH;COSMOS_THERMO
+- **statut_source** : NON_FOURNI_PAR_SOURCE
+- **bloc_principal** : NON_FOURNI_PAR_SOURCE
+- **dependances_manquantes** : définition formelle de Σ_forme vs Σ_symbole | critère de terminaison de la boucle (quand s'arrête le Feedback ?) | gestion des cas d'échec (Σ★ non trouvé)
+- **source_declaree** : algo protocole ect math formalisation obsidure .txt (2026-06-25) — lignes 7576, 7589-7600, 7395
+- **source_resolue** : NON
+- **source_locale** : NON_FOURNI_PAR_SOURCE
+- **source_sha256** : NON_FOURNI_PAR_SOURCE
+- **index_sha256** : 1e03d58122962cfc969fe26d514aa6b6ecf5abb48b0e2f9b8c176933783bc937
+- **index_generated_at** : 2026-06-25
+- **index_source_root** : C:\Users\User\Desktop\formalisation_math
+- **relations** : Double_verrou;Shazam_fractal
+- **implementation_lean** : NON
+- **consommateurs_declares** : OBSIDURE;OBSIDURE;MATH_RESEARCH;COSMOS_THERMO
+- **niveau_preuve** : SYMBOLIQUE_SANS_PREUVE
+- **utilisable_preuve** : False
+- **notes** : PROVISIONAL. Pipeline de perception = boucle cognitive centrale d'Obsidia. Intègre tous les composants clés : Capteurs → Shazam → LUO → AVDR → PF∞ → Double-verrou → Σ★. Les 10 étapes forment la boucle complète avec feedback. Couche C3 (Perception) + C4 (Cognition) de l'architecture Obsidia à 5 couches.

@@ -1,0 +1,41 @@
+# Rythme_Decisionnel — Rythme Décisionnel r(t) — Tempo Adaptatif d'Obsidia
+
+- **type** : law
+- **status_index** : PROVISIONAL
+- **groupe** : PROVISOIRE
+- **expression_formelle_index** :
+```
+-- r(t) = r_max · Σ(t) · 1/(1+λ(t)) · 1/q(U(t))
+--   r_max > 0 : fréquence maximale
+--   Σ(t) ∈ [0,1] : cohérence (facteur accélérateur)
+--   1/(1+λ(t)) : facteur de ralentissement par tension
+--   1/q(U(t)) : facteur de prudence contextuel
+-- Monotonie : r(t) décroît si λ↑ ou Σ↓ ou q(U)↑
+-- Lemme M4-3 : r(t) décroît ⇒ P(A inadmissible) réduit en zone critique
+-- Intensité optimisation : Ω(t) = min(1, Θ(t,x)/Coût(A_max,t))
+--   Ω → 1 si budget haut, Ω → 0 si budget bas
+```
+- **expression_source_latex** : NON_FOURNI_PAR_SOURCE
+- **definition** : Fréquence de décision r(t) en nombre de décisions par unité de temps. Quand le système est instable, il ralentit. Formule : r(t) = r_max · Σ(t) · 1/(1+λ(t)) · 1/q(U(t)). Règles : Σ↑ ⇒ décisions plus rapides (cohérence haute = confiance). λ↑ ou stress↑ ⇒ ralentissement. Forme une méta-loi : 'P161 module le rythme'. Lié au Lemme M4-3 : si r(t) décroît quand λ↑ ou Σ↓, alors le système réduit la probabilité d'actions inadmissibles en zone critique.
+- **signature_lean** : NON_FOURNI_PAR_SOURCE
+- **code_source** : NON_FOURNI_PAR_SOURCE
+- **variables** : Chantier_M4_P161;Dynamique_Sigma;Marge_Securite_m;Espace_Etat_Obsidia
+- **hypotheses** : NON_FOURNI_PAR_SOURCE
+- **contraintes** : NON_FOURNI_PAR_SOURCE
+- **domaine** : MATH_RESEARCH;OBSIDURE
+- **statut_source** : NON_FOURNI_PAR_SOURCE
+- **bloc_principal** : NON_FOURNI_PAR_SOURCE
+- **dependances_manquantes** : valeur de r_max (contexte-dépendant ?) | preuve que r(t) est toujours positif | relation formelle entre r(t) et le protocole de fractionnement (k sous-actions)
+- **source_declaree** : algo protocole ect math formalisation obsidure .txt (2026-06-25) — lignes 26884-26904
+- **source_resolue** : NON
+- **source_locale** : NON_FOURNI_PAR_SOURCE
+- **source_sha256** : NON_FOURNI_PAR_SOURCE
+- **index_sha256** : 1e03d58122962cfc969fe26d514aa6b6ecf5abb48b0e2f9b8c176933783bc937
+- **index_generated_at** : 2026-06-25
+- **index_source_root** : C:\Users\User\Desktop\formalisation_math
+- **relations** : P161
+- **implementation_lean** : NON
+- **consommateurs_declares** : OBSIDURE;MATH_RESEARCH;OBSIDURE
+- **niveau_preuve** : SYMBOLIQUE_SANS_PREUVE
+- **utilisable_preuve** : False
+- **notes** : PROVISIONAL. Rythme_Décisionnel = méta-loi d'Obsidia. Rend P161 'visible' : le moteur ne décide pas à fréquence fixe mais adapte son tempo selon la cohérence et le contexte. Composé avec Ω(t) (intensité d'optimisation) : r(t) contrôle 'combien de fois' et Ω(t) 'avec quelle profondeur'. Lean-candidat : monotonie r(t) en Σ et λ.

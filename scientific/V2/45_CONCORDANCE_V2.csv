@@ -1,0 +1,17 @@
+﻿controle,valeur,attendu_ou_note,statut
+categories_01,92,92 attendu,OK
+categories_01_sans_fichier_au_nom_correspondant,32,comptage par nom: non probant,INFO
+objets_40,134,134 attendu,OK
+fiches_md,134,134 attendu,OK
+ids_40_dans_03,134,03 a 137 lignes,INFO
+ids_03_hors_40,3,objets du registre V1 non repris dans les 134,INFO
+ids_40_dans_25,134,25 a 134 lignes,INFO
+fiches_md_citant_au_moins_un_id_40,134,verifie hors script: 134/134 fiches citent un id; 134/134 ids couverts,INFO
+fiches_nommees_comme_sources_35,126,"les fiches sont nommées par objet-source, pas par id",INFO
+source_resolue_OUI,10,10 attendu,OK
+source_resolue_NON,124,124 attendu,OK
+objets_sources_non_resolues_dans_35,128,"unité différente: 128 objets-sources distincts (35) vs 124 objets mathématiques à source_resolue=NON (40); écart documenté, non réconcilié par fusion",INFO
+arbres_38,34,34 attendu,OK
+noeuds_graphe_28,134,134 attendu,OK
+aretes_graphe_28,105,105 attendu,OK
+limite,,Les categories (01) reposent sur le nom de fichier: aucun lien probant categorie->fiche n'est établi,LACUNE_CONSERVEE

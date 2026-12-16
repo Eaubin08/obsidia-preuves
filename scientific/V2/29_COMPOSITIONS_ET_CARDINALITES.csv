@@ -1,0 +1,32 @@
+﻿famille_de_cardinalite,objet,valeur,calcul,source,statut
+CELLULES_EXPERIMENTALES,familles F10,18,comptage 36_*,generate_x29_suite.py,VERIFIE
+CELLULES_EXPERIMENTALES,familles composables,9,composable=True dans 36,36,VERIFIE
+CELLULES_EXPERIMENTALES,cellules individuelles,108,18 familles x 2 langues x 3 series,generate_x29_suite.py,VERIFIE
+CELLULES_EXPERIMENTALES,cellules croisees,18,3 profondeurs x 2 langues x 3 series,generate_x29_suite.py,VERIFIE
+CELLULES_EXPERIMENTALES,cellules totales,126,108+18,generate_x29_suite.py,VERIFIE
+CELLULES_EXPERIMENTALES,cas totaux,12600,126 x 100 ; 10800 individuels + 1800 croises,generate_x29_suite.py,VERIFIE
+COMPOSITIONS_ADMISSIBLES,sous-ensembles non ordonnes de taille 2 parmi 9 composables,36,"C(9,2) (arithmetique, borne theorique)",36 + 37 (cross),CALCULE_NON_EXECUTE
+COMPOSITIONS_ADMISSIBLES,sous-ensembles de taille 3 parmi 9,84,"C(9,3)",idem,CALCULE_NON_EXECUTE
+COMPOSITIONS_ADMISSIBLES,sous-ensembles de taille 4 parmi 9,126,"C(9,4)",idem,CALCULE_NON_EXECUTE
+COMPOSITIONS_ADMISSIBLES,total sous-ensembles tailles 2-4,246,36+84+126; ordre et reglages COORD/SUBORD non comptes,idem,CALCULE_NON_EXECUTE
+COMPOSITIONS_ADMISSIBLES,compositions effectivement echantillonnees,NON_ENUMERE,rng.sample(depth) en chaine COORD/SUBORD; aucune liste exhaustive des echantillons dans les sources lues,generate_x29_suite.make_cross,MISSING_SOURCE
+COMPOSITIONS_ADMISSIBLES,produits AB/ABC nommes,0,aucun dans le code,37 AB_ABC,NATIF_SANS_FORMULE_AB
+NOTE,distinction,,"les cardinalites de cellules (12600 cas) ne sont PAS le nombre de compositions admissibles; les 246 sont une borne combinatoire d audit, non native",audit,METHODE_AUDIT
+DETAIL_FAMILLE,vocabulary,non composable,x29=HOLD x19=HOLD,x19_evaluate.py;x21_hold_contracts_v1.py;x21_evaluate_v3.py;generate_x29_suite.py,NATIF
+DETAIL_FAMILLE,morphology,non composable,x29=HOLD x19=HOLD,x19_evaluate.py;x21_hold_contracts_v1.py;x21_evaluate_v3.py;generate_x29_suite.py,NATIF
+DETAIL_FAMILLE,conjugation,composable,x29=SCORABLE_AST x19=DIAGNOSTIC,x19_evaluate.py;x21_hold_contracts_v1.py;x21_evaluate_v3.py;generate_x29_suite.py,NATIF
+DETAIL_FAMILLE,agreement,composable,x29=SCORABLE_AST x19=DIAGNOSTIC,x19_evaluate.py;x21_hold_contracts_v1.py;x21_evaluate_v3.py;generate_x29_suite.py,NATIF
+DETAIL_FAMILLE,noun_groups,composable,x29=HOLD x19=DIAGNOSTIC,x19_evaluate.py;x21_hold_contracts_v1.py;x21_evaluate_v3.py;generate_x29_suite.py,NATIF
+DETAIL_FAMILLE,subject_predicate,composable,x29=SCORABLE_AST x19=SCORABLE,x19_evaluate.py;x21_hold_contracts_v1.py;x21_evaluate_v3.py;generate_x29_suite.py,NATIF
+DETAIL_FAMILLE,objects_recipients,composable,x29=HOLD x19=DIAGNOSTIC,x19_evaluate.py;x21_hold_contracts_v1.py;x21_evaluate_v3.py;generate_x29_suite.py,NATIF
+DETAIL_FAMILLE,prepositions_complements,composable,x29=SCORABLE_AST x19=DIAGNOSTIC,x19_evaluate.py;x21_hold_contracts_v1.py;x21_evaluate_v3.py;generate_x29_suite.py,NATIF
+DETAIL_FAMILLE,coordination_subordination,non composable,x29=SCORABLE_AST x19=HOLD,x19_evaluate.py;x21_hold_contracts_v1.py;x21_evaluate_v3.py;generate_x29_suite.py,NATIF
+DETAIL_FAMILLE,active_passive,composable,x29=SCORABLE_AST x19=DIAGNOSTIC,x19_evaluate.py;x21_hold_contracts_v1.py;x21_evaluate_v3.py;generate_x29_suite.py,NATIF
+DETAIL_FAMILLE,negation_interrogation,composable,x29=SCORABLE_AST x19=DIAGNOSTIC,x19_evaluate.py;x21_hold_contracts_v1.py;x21_evaluate_v3.py;generate_x29_suite.py,NATIF
+DETAIL_FAMILLE,grammatical_ambiguity,non composable,x29=HOLD x19=HOLD,x19_evaluate.py;x21_hold_contracts_v1.py;x21_evaluate_v3.py;generate_x29_suite.py,NATIF
+DETAIL_FAMILLE,pronouns_coreference,non composable,x29=HOLD x19=HOLD,x19_evaluate.py;x21_hold_contracts_v1.py;x21_evaluate_v3.py;generate_x29_suite.py,NATIF
+DETAIL_FAMILLE,tense_aspect,composable,x29=SCORABLE_AST x19=DIAGNOSTIC,x19_evaluate.py;x21_hold_contracts_v1.py;x21_evaluate_v3.py;generate_x29_suite.py,NATIF
+DETAIL_FAMILLE,grammar_correction,non composable,x29=HOLD x19=HOLD,x19_evaluate.py;x21_hold_contracts_v1.py;x21_evaluate_v3.py;generate_x29_suite.py,NATIF
+DETAIL_FAMILLE,idioms,non composable,x29=HOLD x19=HOLD,x19_evaluate.py;x21_hold_contracts_v1.py;x21_evaluate_v3.py;generate_x29_suite.py,NATIF
+DETAIL_FAMILLE,discourse_context,non composable,x29=HOLD x19=HOLD,x19_evaluate.py;x21_hold_contracts_v1.py;x21_evaluate_v3.py;generate_x29_suite.py,NATIF
+DETAIL_FAMILLE,native_generation,non composable,x29=HOLD x19=HOLD,x19_evaluate.py;x21_hold_contracts_v1.py;x21_evaluate_v3.py;generate_x29_suite.py,NATIF

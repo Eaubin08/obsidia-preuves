@@ -1,0 +1,11 @@
+id,incoherence,evidence,resolution,statut
+I01,126 cellules vs produits possibles,paired_126_cells: 21 familles x 2 x 3 = 126; Referentiel: 18 composables dont 9 explicitement,"126 = cardinal des cellules observees, pas tous les produits mathematiquement possibles",RESOLU (definition)
+I02,cross_depth_N: PASS=0 HOLD=100 alors que subject P=R=1.0,cross_dependency_metrics_*.csv,"la metrique sujet est diagnostique; le verdict de cellule exige l'oracle complet (HOLD); complete_graph_accuracy vide = non mesure, pas 0",RESOLU (lecture code x20/x21)
+I03,sous-contrat PASS 100 vs famille HOLD 100,hold_10_families_60_cells,sous-contrat != certification famille; ne pas additionner,RESOLU
+I04,"X19: 1 famille SCORABLE, 8 DIAGNOSTIC, 9 HOLD sur 18",evals/x19_evaluate.py CONTRACT,les metriques relationnelles hors subject_predicate sont diagnostiques,CONFIRME
+I05,formule Lyapunov 'non trouvee' (Referentiel) vs presente,FORMULAS_CONTRACTS.jsonl (x138 canonical copy uniquement),premiere apparition retrouvee a la frontiere X138; ne pas l'attribuer a PRE_X138,RESOLU (classe FRONTIERE_X138)
+I06,oracle 'independant' des chaines de clauses,cross_oracle.py derive gold de row['oracle']['features'] et tree.connectors du generateur,"independance vis-a-vis du moteur, pas du generateur; risque de circularite generateur-oracle",OUVERT (limite)
+I07,X110: 600 cas mais 25 surfaces/25 AST/13 graphes,rapport X110,diversite structurelle faible; gain C6-C5 (+72) attribue a une primitive TEACHER_SUPPLIED,CONFIRME
+I08,X1-X20 et X45-X49 absents de l'index FULL_HISTORY,"jalons listes X21..X44, X50..X144",sources non indexees; X49 existe comme depot separe (f10x49-isolated),OUVERT
+I09,mtime des fichiers,tous = dates de copie (nov 2026),non probantes pour chronologie; utiliser noms de jalons et rapports,RESOLU (regle)
+I10,zip OBSIDIA_F10_V3_X01_X20.zip,absent de Downloads/Desktop/Documents (recherche partielle),non retrouve,OUVERT

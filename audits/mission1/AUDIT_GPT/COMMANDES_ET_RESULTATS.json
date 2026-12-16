@@ -1,0 +1,6 @@
+{"invariants":"FREEZE=HOLD;RELEASE=HOLD;KX108_AUTHORITY=UNCHANGED;CANONICAL_PROMOTION=FALSE;GITHUB_PUSH=FALSE;REAL_EXTERNAL_PUBLICATION=FALSE",
+"commandes":[
+{"id":"wp_recalcul","cmd":"python -I (lecture INDEPENDENT_EXAMS.json)","resultat":{"none":200,"zero":229,"positifs":571,"somme_pos":495.9363357424169,"reporte":42.96693633574242,"recalc_800":0.6199204196780211}},
+{"id":"recherche_sources","cmd":"python -I find.py (chemin absolu)","resultat":{"dirs":393300,"files":3774179,"zips":281,"erreurs":208,"introuvables":["OBSIDIA_F10_V3_X01_X20.zip","OBSIDIA_F10_V3_X21_X40.zip","FORMULAS_CONTRACTS.jsonl","scientific_cross_index.json","scientific_cross_bridge.py"]}},
+{"id":"matrice_consolidee","cmd":"python -I gen_consolidee.py","resultat":{"lignes":260,"ouverts":104}},
+{"id":"x110_x111","cmd":"lecture de sources, aucun moteur rejoué","resultat":"voir X110_X111_CHAINE_APPRENTISSAGE.md"}]}

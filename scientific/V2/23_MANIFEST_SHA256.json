@@ -1,0 +1,107 @@
+{
+ "mission": "ETAT_ART_SCIENTIFIQUE_PRE_X138",
+ "date": "2026-12-15",
+ "invariants": "FREEZE=HOLD RELEASE=HOLD KX108_AUTHORITY=UNCHANGED PUSH=FALSE",
+ "files": {
+  "00_ETAT_ART_PRE_X138_INTEGRAL.md": {
+   "bytes": 6067,
+   "sha256": "6857d18df640a4223a33d01495e0ef8d95286a2136fd13864a3875cca3cf1032"
+  },
+  "01_REGISTRE_92_CATEGORIES.csv": {
+   "bytes": 15646,
+   "sha256": "516218a8b3c73898d855b206b0addd4351ccb25ee6d16df931ab6acbd88a26a1"
+  },
+  "02_DICTIONNAIRE_EXHAUSTIF_METRIQUES.csv": {
+   "bytes": 161820,
+   "sha256": "c131382915830cf444f90812d35d6e7a06d211fde207f6ff6697042e3317b2b4"
+  },
+  "03_REGISTRE_FORMULES_MATHEMATIQUES.csv": {
+   "bytes": 140254,
+   "sha256": "6c6ddae2439a7030f8775842bc893e596b9254062452561adaed9e26febb1d90"
+  },
+  "04_ALGORITHMES_ET_METHODES.csv": {
+   "bytes": 4519791,
+   "sha256": "6d75f4ffb461bef5ec9ef485b685465777ee2a91196ca84f6926e3ac2a09785a"
+  },
+  "05_FAMILLES_ET_SOUS_FAMILLES.csv": {
+   "bytes": 4400,
+   "sha256": "70cb2ed6fa4bd201c456a3dde417b8dc3430e85f127b1b97d73074675dbcd27e"
+  },
+  "06_PRODUITS_CROISES_AB_ABC.csv": {
+   "bytes": 29351,
+   "sha256": "9bccd2a490dd484a9705ef7a830128623de5bf2fca8e77de7d5645d1649f42cf"
+  },
+  "07_MATRICES_ET_CELLULES.csv": {
+   "bytes": 72070,
+   "sha256": "9f9c15a7fc9d22a3818d2e3f74b9ee8e4b2dadc5bf17627a75619d0e6b6e2677"
+  },
+  "08_GRAPHES_AST_TOPOLOGIES.csv": {
+   "bytes": 117020,
+   "sha256": "85daa9b205ac22c6ed2ec60d03ca6cbb6388db386b42ee37ad30db09ccfacc81"
+  },
+  "09_ORACLES_ET_CONTRATS.csv": {
+   "bytes": 251093,
+   "sha256": "3fafaa8b5131774064be20216633a9cdacd72761648c9a268289788c8961eea1"
+  },
+  "10_PRODUCTEURS_CONSOMMATEURS_IO.csv": {
+   "bytes": 48340,
+   "sha256": "72cded5c4d528e856193bfcb11de6644583fddfc49e29d922dc1c017004a20c5"
+  },
+  "11_METRIQUES_DIFFERENTIELLES.csv": {
+   "bytes": 1565057,
+   "sha256": "619349faaa477695c077750c548645019e26e227c0ef64f27f6059759b0c88b9"
+  },
+  "12_APPRENTISSAGE_ET_TRANSFERT.csv": {
+   "bytes": 419503,
+   "sha256": "ffe31a2a34ad5ed6c53d9a60de0f02778f203f25dbc0cf5633d72af77c0c1e17"
+  },
+  "13_CAMPAGNES_EXPERIMENTALES.csv": {
+   "bytes": 14741,
+   "sha256": "099d0706b94fb0fab8477048ba0aa5a6afa11e9d1b56891acaae318577aaa912"
+  },
+  "14_CHRONOLOGIE_SCIENTIFIQUE.csv": {
+   "bytes": 8830,
+   "sha256": "56b5d78285f955273e93024de99d40aad12aee4a19be4bac91e60c70112fa99c"
+  },
+  "15_MATRICE_GENERATIONS_CATEGORIES.csv": {
+   "bytes": 44957,
+   "sha256": "93dd5cdac20d3fabc7849ddb4ad39a265507fbe2b8c8da795fd26aeb91605b56"
+  },
+  "16_PREUVES_ET_REPRODUCTIBILITE.csv": {
+   "bytes": 1312,
+   "sha256": "b75a55f46d38184d3e4aa3b2fce8c49f5e336c1465cbc2a74ad1f7a3566727e2"
+  },
+  "17_INCOHERENCES_ET_RESOLUTIONS.csv": {
+   "bytes": 1931,
+   "sha256": "f79315078c658b42900f7d14caafc4403a9d3e873d51d654ee209dd0a61847a4"
+  },
+  "18_PATRIMOINE_NON_RETROUVE.csv": {
+   "bytes": 1052,
+   "sha256": "ed335f9ef2093ec82aff8e4c43267a4c7e3fefe7bdcede533271d7a21f36b522"
+  },
+  "19_PROVENANCE_ET_EMPREINTES.csv": {
+   "bytes": 3407446,
+   "sha256": "91d1ea96ba88b51d38748752d15e8d1c92c8e9924a77b1e854dd272aaf3ade94"
+  },
+  "20_ATLAS_SCIENTIFIQUE_PRE_X138.html": {
+   "bytes": 15716292,
+   "sha256": "51a748e1ada9c63b1c8696a319852c6a449624b3106fbde1e9b54db1c1a2f43d"
+  },
+  "21_RAPPORT_CONTRADICTOIRE.md": {
+   "bytes": 1010,
+   "sha256": "23a9331e5d8efa2db799bd72e93c13f357ae5c78830d17479520611b6f4f9775"
+  },
+  "22_LIMITES_ET_AFFIRMATIONS_AUTORISEES.md": {
+   "bytes": 1609,
+   "sha256": "cab7931101dfd0944017edb5bff416f4be6bee1edf41781e647a666c791e8781"
+  },
+  "_columns.csv": {
+   "bytes": 102927,
+   "sha256": "c973be5f6b48f4e44082fb1e178f73e1617af5c2692ca696776a00133acfe0d8"
+  },
+  "_hdr_inventory.csv": {
+   "bytes": 600207,
+   "sha256": "570ce8181b3c5a56b706a768b5da390a9475eb2d01c7e1bdf05b70c0638076f0"
+  }
+ }
+}

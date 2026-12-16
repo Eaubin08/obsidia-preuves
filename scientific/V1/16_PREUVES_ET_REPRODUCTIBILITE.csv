@@ -1,0 +1,9 @@
+objet,niveau_A-G,experience,resultat,preuve,limite
+Index FULL_HISTORY (12 560 fichiers),A,recalcul SHA-256 de chaque source,12 560/12 560 conformes,m2/19_PROVENANCE_ET_EMPREINTES.csv,"integrite du fichier, pas validite scientifique"
+HARD (x88-hard-isolated),D,3 rejeux independants sur copies temporaires (395/933/411 s),HARD_RESULTS.csv sha 5AD281E8...4C60 identique 3/3 et a l'historique,REPRISE.md,meme machine/environnement; determinisme general non demontre
+HARD 1 239 echecs,B/D,reconstruction run instrumente (20 000 enregistrements),565 DISCOVERY + 674 CERT; 1 869/2 500 et 631 = CERT VALID; 43 = CERT INVALID FAIL,scratchpad run2_out,pas les traces originales
+X88 million,B,recalcul TP/FP/FN sur 300 fichiers bruts,P 0.967615 R 1.0 F1 0.983541 = historique; 100/100 sha corpus,REPRISE.md,verdicts par cas non recalculables sans moteur
+Formules X20 (_prf),B (lecture code),lecture evals/x20/metrics.py,formules reelles extraites (02_*),sha256 dans 02,non rejoue ici
+126 cellules (21 familles x 2 langues x 3 series),B,lecture CSV paired_126_cells,structure confirmee: 18 familles + cross_depth_2/3/4,07_*,contrats par cellule non verifies un a un
+Verdicts moteur par cas X110/X111,E/F/G,non rejoues,NON ETABLI,-,moteur+dependances requis
+Validation externe independante,G,aucune,NON ETABLIE,-,-

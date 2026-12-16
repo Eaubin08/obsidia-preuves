@@ -1,0 +1,13 @@
+objet,recherche,resultat,statut
+OBSIDIA_F10_V3_X01_X20.zip,"Downloads, Desktop, FIXED_ARCHIVES",absent,NOT_FOUND
+Jalons X1-X20 (index FULL_HISTORY),index 12 560 fichiers,absents,MISSING_SOURCE
+Equations P107 / P161 / F20B,MATH_MEMORY_INDEX (134 items) + FORMULAS_CONTRACTS,P107/P161/F20B non retrouvees sous forme equationnelle; seule FORMULA-LYAPUNOV-GOVERNANCE (frontiere X138),MISSING_SOURCE
+Noms des 18 familles du Referentiel,x19_evaluate.py,RETROUVES (liste FAMILIES),RESOLU
+Titres des 21 dimensions du nuage de points,non cherche exhaustivement,-,A_POURSUIVRE
+Definition detaillee des 34 arbres,arbres_34.canon.json present (nombreuses copies),present; non analyse en profondeur,IDENTIFIED
+Aretes completes des graphes par instance (X82/X106),CSV X82/X106,signatures uniquement (pas d'aretes),PARTIAL
+Formule algebrique du produit en croix A x B,Suite 04,absente des CSV; a extraire du code (non fait),NOT_FOUND
+OBSIDIA_GLOBAL_FORENSIC_20261128,racine F10,absent,NOT_FOUND
+Verdicts moteur par cas X110/X111,traces,non rejoues,PARTIAL
+V2_algo protocole ect math formalisation obsidure .txt,Desktop;Downloads;Documents;source maxdepth7,absent,NOT_FOUND
+V2_124 sources mathématiques non résolues,voir 35_SOURCES_MANQUANTES_QUALIFIEES.csv,MISSING_SOURCE,PROVISIONAL

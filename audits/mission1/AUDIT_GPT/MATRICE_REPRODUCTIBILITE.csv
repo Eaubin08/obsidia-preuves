@@ -1,0 +1,8 @@
+classe,definition,objets,statut,preuve
+A,rejouable bit-à-bit avec sources présentes,recalcul WP 42.97/0.62 (données stockées); comptages X88 17101,PASS_RECALCUL_STATIQUE,WP_RECONCILIATION_SPATIALE_42_97_VS_0_62.md; X88_TOPOLOGIE_ANOMALIES.md
+B,rejouable sur copie TEMP non encore exécuté,moteurs X110/X111 (runner+forge+oracle),NON_REJOUE,X110_X111_CHAINE_APPRENTISSAGE.md §8
+C,dépend d'un oracle/scorer du même isolat,X110/X111 C6 450/450 et 150/150,PARTIEL_INDEPENDANCE,dépendances communes parseur/X100/x106
+D,résultat codé en dur,X110 E0–E3 (L222-225),HARDCODED,p1_p2_p3_p4_native_chain_and_e4.py
+E,artefact de rapport (bug d'agrégation),WP mean_spatial_error 42.97 (L84 `or 99`),DOCUMENTE_NON_CORRIGE,note WP
+F,source manquante/non trouvée,voir DEPENDANCES_MANQUANTES.md,MISSING_OR_UNVERIFIED,RECHERCHE_SOURCES_MANQUANTES.json
+G,non rejouable par nature (humain/externe),COG02 325/690 clos; 50 000 expériences WP,HOLD,COG02_AUDIT_APPROFONDI.md

@@ -1,0 +1,1482 @@
+{
+ "chaine_genealogique": [
+  "DEFINITION",
+  "FORMALISATION",
+  "IMPLEMENTATION",
+  "COMPOSITION",
+  "EXECUTION",
+  "EVALUATION",
+  "MEASUREMENT",
+  "CORRECTION",
+  "DERIVATION"
+ ],
+ "avertissement": "chronologie != filiation; seules les relations justifiees par source sont listees",
+ "nodes": [
+  {
+   "id": "P36",
+   "name": "Quintuplet canonique",
+   "groupe": "CANDIDAT_CANONIQUE_NON_DEMONTRE",
+   "niveau_preuve": "SIGNATURE_LEAN_CANDIDATE_NON_COMPILEE"
+  },
+  {
+   "id": "P42",
+   "name": "Seuil d'admissibilité G1",
+   "groupe": "CANDIDAT_CANONIQUE_NON_DEMONTRE",
+   "niveau_preuve": "SIGNATURE_LEAN_CANDIDATE_NON_COMPILEE"
+  },
+  {
+   "id": "P88",
+   "name": "Non-contradiction",
+   "groupe": "CANDIDAT_CANONIQUE_NON_DEMONTRE",
+   "niveau_preuve": "SIGNATURE_LEAN_CANDIDATE_NON_COMPILEE"
+  },
+  {
+   "id": "P100",
+   "name": "Stabilité de Lyapunov — décroissance",
+   "groupe": "CANDIDAT_CANONIQUE_NON_DEMONTRE",
+   "niveau_preuve": "SIGNATURE_LEAN_CANDIDATE_NON_COMPILEE"
+  },
+  {
+   "id": "P107",
+   "name": "Stabilité Lyapunov δ-ε",
+   "groupe": "PROVISOIRE",
+   "niveau_preuve": "SIGNATURE_LEAN_CANDIDATE_NON_COMPILEE"
+  },
+  {
+   "id": "P161",
+   "name": "Calibration énergétique temporelle — loi finale",
+   "groupe": "PROVISOIRE",
+   "niveau_preuve": "ESQUISSE_SORRY_OU_AXIOME"
+  },
+  {
+   "id": "Balance_math",
+   "name": "Balance mathématique d'Étienne",
+   "groupe": "PROVISOIRE",
+   "niveau_preuve": "SIGNATURE_LEAN_CANDIDATE_NON_COMPILEE"
+  },
+  {
+   "id": "PrimePartitionLab",
+   "name": "Lab partitions et nombres premiers",
+   "groupe": "PROVISOIRE",
+   "niveau_preuve": "SIGNATURE_LEAN_CANDIDATE_NON_COMPILEE"
+  },
+  {
+   "id": "LTCU_plus",
+   "name": "LTCU+ — Langage de Traduction Cognitive Universel (5 couches)",
+   "groupe": "CANDIDAT_CANONIQUE_NON_DEMONTRE",
+   "niveau_preuve": "SYMBOLIQUE_SANS_PREUVE"
+  },
+  {
+   "id": "lambda_t",
+   "name": "Calibrateur / tension temporelle-contextuelle Λ(t,S_t)",
+   "groupe": "PROVISOIRE",
+   "niveau_preuve": "SIGNATURE_LEAN_CANDIDATE_NON_COMPILEE"
+  },
+  {
+   "id": "BALMA",
+   "name": "BALMA",
+   "groupe": "CONTEXTE_MANQUANT",
+   "niveau_preuve": "SYMBOLIQUE_SANS_PREUVE"
+  },
+  {
+   "id": "SYRIQ",
+   "name": "SYRIQ",
+   "groupe": "CONTEXTE_MANQUANT",
+   "niveau_preuve": "SYMBOLIQUE_SANS_PREUVE"
+  },
+  {
+   "id": "Formule_principale_Obsidia",
+   "name": "Formule principale Obsidia — équation d'état",
+   "groupe": "PROVISOIRE",
+   "niveau_preuve": "SYMBOLIQUE_SANS_PREUVE"
+  },
+  {
+   "id": "Phi_St",
+   "name": "Transformation admissible Φ(S_t)",
+   "groupe": "PROVISOIRE",
+   "niveau_preuve": "SYMBOLIQUE_SANS_PREUVE"
+  },
+  {
+   "id": "Local_update",
+   "name": "Local update — Deep Delta Learning",
+   "groupe": "PROVISOIRE",
+   "niveau_preuve": "SYMBOLIQUE_SANS_PREUVE"
+  },
+  {
+   "id": "Gardien_Amont",
+   "name": "Métriques du Gardien Amont — IR, CIZ, ΔTSG",
+   "groupe": "PROVISOIRE",
+   "niveau_preuve": "SIGNATURE_LEAN_CANDIDATE_NON_COMPILEE"
+  },
+  {
+   "id": "PathAdmission",
+   "name": "PathAdmission — décision d'existence d'un chemin",
+   "groupe": "PROVISOIRE",
+   "niveau_preuve": "SIGNATURE_LEAN_CANDIDATE_NON_COMPILEE"
+  },
+  {
+   "id": "LOI_COUT_CAUSAL",
+   "name": "Loi du Coût Causal",
+   "groupe": "PROVISOIRE",
+   "niveau_preuve": "SYMBOLIQUE_SANS_PREUVE"
+  },
+  {
+   "id": "Causalite_vivante",
+   "name": "Causalité vivante — boucle causale",
+   "groupe": "PROVISOIRE",
+   "niveau_preuve": "SYMBOLIQUE_SANS_PREUVE"
+  },
+  {
+   "id": "Information_cause",
+   "name": "Information = cause",
+   "groupe": "PROVISOIRE",
+   "niveau_preuve": "SYMBOLIQUE_SANS_PREUVE"
+  },
+  {
+   "id": "LEVU",
+   "name": "LEVU — Loi d'Équilibrage Vibratoire Universel",
+   "groupe": "PROVISOIRE",
+   "niveau_preuve": "SYMBOLIQUE_SANS_PREUVE"
+  },
+  {
+   "id": "Balance_Fractale_Universelle",
+   "name": "Balance Fractale Universelle — méta-loi d'émergence",
+   "groupe": "PROVISOIRE",
+   "niveau_preuve": "SYMBOLIQUE_SANS_PREUVE"
+  },
+  {
+   "id": "PF_infini",
+   "name": "PF∞ — Principe de Fermeture Différentielle Infinie",
+   "groupe": "PROVISOIRE",
+   "niveau_preuve": "SYMBOLIQUE_SANS_PREUVE"
+  },
+  {
+   "id": "RC_AK",
+   "name": "RC/AK — Filtres éthiques et informationnels",
+   "groupe": "PROVISOIRE",
+   "niveau_preuve": "SYMBOLIQUE_SANS_PREUVE"
+  },
+  {
+   "id": "X_Polymorphique",
+   "name": "X-Polymorphique — bloc adaptatif de flux",
+   "groupe": "PROVISOIRE",
+   "niveau_preuve": "SYMBOLIQUE_SANS_PREUVE"
+  },
+  {
+   "id": "ADN_energetique",
+   "name": "ADN énergétique — assemblage hélicoïdal de X-polymorphiques",
+   "groupe": "PROVISOIRE",
+   "niveau_preuve": "SYMBOLIQUE_SANS_PREUVE"
+  },
+  {
+   "id": "Cycle_Obsidia",
+   "name": "Cycle Obsidien — Étincelle à Nouvelle Étincelle",
+   "groupe": "PROVISOIRE",
+   "niveau_preuve": "SYMBOLIQUE_SANS_PREUVE"
+  },
+  {
+   "id": "AVDR",
+   "name": "AVDR — Auditer Valider Déduire Résonner (+ variantes)",
+   "groupe": "PROVISOIRE",
+   "niveau_preuve": "SYMBOLIQUE_SANS_PREUVE"
+  },
+  {
+   "id": "LOEG",
+   "name": "LOEG — Loi Obsidienne d'Émergence Guidée",
+   "groupe": "PROVISOIRE",
+   "niveau_preuve": "SYMBOLIQUE_SANS_PREUVE"
+  },
+  {
+   "id": "LOCVN",
+   "name": "LOCVN — Loi Obsidienne de Causalité Vibratoire Non-Locale",
+   "groupe": "PROVISOIRE",
+   "niveau_preuve": "SYMBOLIQUE_SANS_PREUVE"
+  },
+  {
+   "id": "Coherence_phase",
+   "name": "Cohérence de phase — métrique C",
+   "groupe": "PROVISOIRE",
+   "niveau_preuve": "SYMBOLIQUE_SANS_PREUVE"
+  },
+  {
+   "id": "Faisceau_futurs",
+   "name": "Faisceau de futurs — espace de trajectoires possibles",
+   "groupe": "PROVISOIRE",
+   "niveau_preuve": "SYMBOLIQUE_SANS_PREUVE"
+  },
+  {
+   "id": "LERU",
+   "name": "LERU — Loi d'Équilibre Résonant Universel",
+   "groupe": "PROVISOIRE",
+   "niveau_preuve": "SYMBOLIQUE_SANS_PREUVE"
+  },
+  {
+   "id": "M_obs_t",
+   "name": "M_obs(t) — Fonction moteur principal Obsidia",
+   "groupe": "PROVISOIRE",
+   "niveau_preuve": "SYMBOLIQUE_SANS_PREUVE"
+  },
+  {
+   "id": "Sigma_t",
+   "name": "Σ(t) — Cohérence interne du moteur",
+   "groupe": "PROVISOIRE",
+   "niveau_preuve": "SYMBOLIQUE_SANS_PREUVE"
+  },
+  {
+   "id": "LUO",
+   "name": "LUO — Langage Universel Oscillatoire",
+   "groupe": "PROVISOIRE",
+   "niveau_preuve": "SYMBOLIQUE_SANS_PREUVE"
+  },
+  {
+   "id": "X_palindromique",
+   "name": "X-Palindromique — bloc auto-régénératif à symétrie temporelle",
+   "groupe": "PROVISOIRE",
+   "niveau_preuve": "SYMBOLIQUE_SANS_PREUVE"
+  },
+  {
+   "id": "Neopsidia",
+   "name": "Néopsidia — vision philosophique étendue d'Obsidia",
+   "groupe": "PROVISOIRE",
+   "niveau_preuve": "SYMBOLIQUE_SANS_PREUVE"
+  },
+  {
+   "id": "ROM",
+   "name": "ROM — Loi de Réversion Fractale par Friction (Reverse Obsidian Mapping)",
+   "groupe": "PROVISOIRE",
+   "niveau_preuve": "SYMBOLIQUE_SANS_PREUVE"
+  },
+  {
+   "id": "Sigma_star",
+   "name": "Σ★ — Vérité Fractale Nécessaire",
+   "groupe": "PROVISOIRE",
+   "niveau_preuve": "SYMBOLIQUE_SANS_PREUVE"
+  },
+  {
+   "id": "Double_verrou",
+   "name": "Double-verrou — Vérification Simultanée Math + Énergétique",
+   "groupe": "PROVISOIRE",
+   "niveau_preuve": "SYMBOLIQUE_SANS_PREUVE"
+  },
+  {
+   "id": "Shazam_fractal",
+   "name": "Shazam Fractal — Reconnaissance de Patterns Vibratoires",
+   "groupe": "PROVISOIRE",
+   "niveau_preuve": "SYMBOLIQUE_SANS_PREUVE"
+  },
+  {
+   "id": "Capteurs_Onde_Limite",
+   "name": "Capteurs Onde Limite — Interface Σ_real",
+   "groupe": "PROVISOIRE",
+   "niveau_preuve": "SYMBOLIQUE_SANS_PREUVE"
+  },
+  {
+   "id": "Loi_Acceleration_Maitrisee",
+   "name": "Loi d'Accélération Maîtrisée",
+   "groupe": "PROVISOIRE",
+   "niveau_preuve": "SYMBOLIQUE_SANS_PREUVE"
+  },
+  {
+   "id": "Loi_Reciprocite",
+   "name": "Loi de Réciprocité — Logique Miroir Fractale",
+   "groupe": "PROVISOIRE",
+   "niveau_preuve": "SYMBOLIQUE_SANS_PREUVE"
+  },
+  {
+   "id": "Memoire_Fractale",
+   "name": "Mémoire Fractale — Archivage et Rappel par Patterns",
+   "groupe": "PROVISOIRE",
+   "niveau_preuve": "SYMBOLIQUE_SANS_PREUVE"
+  },
+  {
+   "id": "Pipeline_Perception",
+   "name": "Pipeline de Perception Obsidia — Boucle Cognitive 10 Étapes",
+   "groupe": "PROVISOIRE",
+   "niveau_preuve": "SYMBOLIQUE_SANS_PREUVE"
+  },
+  {
+   "id": "ACP",
+   "name": "ACP — Boucle Action → Calibration → Progression",
+   "groupe": "PROVISOIRE",
+   "niveau_preuve": "SYMBOLIQUE_SANS_PREUVE"
+  },
+  {
+   "id": "Boucle_Etincelle",
+   "name": "Boucle Étincelle — Cycle Global Obsidia",
+   "groupe": "PROVISOIRE",
+   "niveau_preuve": "SYMBOLIQUE_SANS_PREUVE"
+  },
+  {
+   "id": "Balance_Exponentielle",
+   "name": "Balance Exponentielle — Pondération Dynamique des Signaux",
+   "groupe": "PROVISOIRE",
+   "niveau_preuve": "SYMBOLIQUE_SANS_PREUVE"
+  },
+  {
+   "id": "Bio_Frugalite_Obsidienne",
+   "name": "Bio-Frugalité Obsidienne — Moteur Distribué et Vivant",
+   "groupe": "PROVISOIRE",
+   "niveau_preuve": "SYMBOLIQUE_SANS_PREUVE"
+  },
+  {
+   "id": "Paradoxe_Obsidia",
+   "name": "Paradoxe d'Obsidia — Complexité Intégrée → Simplicité Émergente",
+   "groupe": "PROVISOIRE",
+   "niveau_preuve": "SYMBOLIQUE_SANS_PREUVE"
+  },
+  {
+   "id": "Loi_Action_Avant_Motivation",
+   "name": "Loi Action Avant Motivation — Déclencheur Dopamine-like",
+   "groupe": "PROVISOIRE",
+   "niveau_preuve": "SYMBOLIQUE_SANS_PREUVE"
+  },
+  {
+   "id": "Reseau_Phéromones",
+   "name": "Réseau de Phéromones Dynamique",
+   "groupe": "PROVISOIRE",
+   "niveau_preuve": "SYMBOLIQUE_SANS_PREUVE"
+  },
+  {
+   "id": "Nuage_Fractal",
+   "name": "Nuage Fractal — Mémoire Multidimensionnelle par Densité",
+   "groupe": "PROVISOIRE",
+   "niveau_preuve": "SYMBOLIQUE_SANS_PREUVE"
+  },
+  {
+   "id": "Gardien_2_Sentinelle",
+   "name": "Gardien 2 — Sentinelle des Métriques",
+   "groupe": "PROVISOIRE",
+   "niveau_preuve": "SYMBOLIQUE_SANS_PREUVE"
+  },
+  {
+   "id": "Protocole_Petri",
+   "name": "Protocole Petri — Sécurité par Agents Testeurs",
+   "groupe": "PROVISOIRE",
+   "niveau_preuve": "SYMBOLIQUE_SANS_PREUVE"
+  },
+  {
+   "id": "Hypnagogie",
+   "name": "Hypnagogie — Captation Créative des États de Transition",
+   "groupe": "PROVISOIRE",
+   "niveau_preuve": "SYMBOLIQUE_SANS_PREUVE"
+  },
+  {
+   "id": "Neant_Actif",
+   "name": "Néant Actif — Matrice Originelle Obsidienne",
+   "groupe": "PROVISOIRE",
+   "niveau_preuve": "SYMBOLIQUE_SANS_PREUVE"
+  },
+  {
+   "id": "Hasard_Génératif",
+   "name": "Hasard Génératif — Force Créatrice Fractale",
+   "groupe": "PROVISOIRE",
+   "niveau_preuve": "SYMBOLIQUE_SANS_PREUVE"
+  },
+  {
+   "id": "Mode_Reflexe",
+   "name": "Mode Réflexe — Architecture Tricéphale Cognitive",
+   "groupe": "PROVISOIRE",
+   "niveau_preuve": "SYMBOLIQUE_SANS_PREUVE"
+  },
+  {
+   "id": "Simulation_Mentale",
+   "name": "Simulation Mentale — Répétition Cognitive Avant Action",
+   "groupe": "PROVISOIRE",
+   "niveau_preuve": "SYMBOLIQUE_SANS_PREUVE"
+  },
+  {
+   "id": "Loi_Friction_Constructive",
+   "name": "Loi de la Friction Constructive — Les Résistances Révèlent la Trajectoire",
+   "groupe": "PROVISOIRE",
+   "niveau_preuve": "SYMBOLIQUE_SANS_PREUVE"
+  },
+  {
+   "id": "Langage_Total_Obsidien",
+   "name": "Langage Total Obsidien — Métalangage Fractal Universel",
+   "groupe": "PROVISOIRE",
+   "niveau_preuve": "SYMBOLIQUE_SANS_PREUVE"
+  },
+  {
+   "id": "ARS",
+   "name": "ARS — Agents-Routes-Systèmes",
+   "groupe": "PROVISOIRE",
+   "niveau_preuve": "SYMBOLIQUE_SANS_PREUVE"
+  },
+  {
+   "id": "Agents_Types_Obsidia",
+   "name": "Agents Obsidia — Taxonomie Masters / Éphémères / Spectres",
+   "groupe": "PROVISOIRE",
+   "niveau_preuve": "SYMBOLIQUE_SANS_PREUVE"
+  },
+  {
+   "id": "Loi_Deux_Mondes",
+   "name": "Loi des Deux Mondes — Monde Réel ↔ Monde Modèle",
+   "groupe": "PROVISOIRE",
+   "niveau_preuve": "SYMBOLIQUE_SANS_PREUVE"
+  },
+  {
+   "id": "Memoire_404",
+   "name": "Mémoire 404 — Oubli Structurel",
+   "groupe": "PROVISOIRE",
+   "niveau_preuve": "SYMBOLIQUE_SANS_PREUVE"
+  },
+  {
+   "id": "Calibration_Chaotique_Symbiotique",
+   "name": "Calibration Chaotique Symbiotique — Créativité par Friction Contrôlée",
+   "groupe": "PROVISOIRE",
+   "niveau_preuve": "SYMBOLIQUE_SANS_PREUVE"
+  },
+  {
+   "id": "CreativeKernel",
+   "name": "CreativeKernel — Module de Bruit Contrôlé",
+   "groupe": "PROVISOIRE",
+   "niveau_preuve": "SYMBOLIQUE_SANS_PREUVE"
+  },
+  {
+   "id": "PatchMixer",
+   "name": "PatchMixer — Recombinaison Multi-Échelle de Fragments Cognitifs",
+   "groupe": "PROVISOIRE",
+   "niveau_preuve": "SYMBOLIQUE_SANS_PREUVE"
+  },
+  {
+   "id": "Critic_Trio",
+   "name": "Critic Trio — Évaluation Multidimensionnelle des Sorties",
+   "groupe": "PROVISOIRE",
+   "niveau_preuve": "SYMBOLIQUE_SANS_PREUVE"
+  },
+  {
+   "id": "Holo_Conscience",
+   "name": "Holo-Conscience — Cohérence Globale avec Variations Locales",
+   "groupe": "PROVISOIRE",
+   "niveau_preuve": "SYMBOLIQUE_SANS_PREUVE"
+  },
+  {
+   "id": "Effet_Mandela_Numerique",
+   "name": "Effet Mandela Numérique — Hallucination Répétée Devenant Norme",
+   "groupe": "PROVISOIRE",
+   "niveau_preuve": "SYMBOLIQUE_SANS_PREUVE"
+  },
+  {
+   "id": "Journal_des_Illusions",
+   "name": "Journal des Illusions — Traçabilité de Chaque Hypothèse",
+   "groupe": "PROVISOIRE",
+   "niveau_preuve": "SYMBOLIQUE_SANS_PREUVE"
+  },
+  {
+   "id": "Double_Cerveau",
+   "name": "Double Cerveau — Architecture Cortex Hybride LLM + Diffusif",
+   "groupe": "PROVISOIRE",
+   "niveau_preuve": "SYMBOLIQUE_SANS_PREUVE"
+  },
+  {
+   "id": "Clio_Network",
+   "name": "Clio Network — Base de Connaissances Humaines Vivantes",
+   "groupe": "PROVISOIRE",
+   "niveau_preuve": "SYMBOLIQUE_SANS_PREUVE"
+  },
+  {
+   "id": "OBAN",
+   "name": "OBAN — Protocole Anti-Régression",
+   "groupe": "CONTEXTE_MANQUANT",
+   "niveau_preuve": "SYMBOLIQUE_SANS_PREUVE"
+  },
+  {
+   "id": "Loi_Traitement_Implicite",
+   "name": "Loi du Traitement de l'Implicite et du Non-Dit",
+   "groupe": "PROVISOIRE",
+   "niveau_preuve": "SYMBOLIQUE_SANS_PREUVE"
+  },
+  {
+   "id": "Silencieur_Semantique",
+   "name": "Silencieur Sémantique — Détecteur de Non-Dits",
+   "groupe": "PROVISOIRE",
+   "niveau_preuve": "SYMBOLIQUE_SANS_PREUVE"
+  },
+  {
+   "id": "Grimoire_Intentions",
+   "name": "Grimoire des Intentions — Journal Éthique des Actes",
+   "groupe": "PROVISOIRE",
+   "niveau_preuve": "SYMBOLIQUE_SANS_PREUVE"
+  },
+  {
+   "id": "Carte_Resonance",
+   "name": "Carte de Résonance — Impact Multidimensionnel d'un Concept",
+   "groupe": "PROVISOIRE",
+   "niveau_preuve": "SYMBOLIQUE_SANS_PREUVE"
+  },
+  {
+   "id": "Pipeline_Reversion",
+   "name": "Pipeline de Réversion Fractale — Généalogie de la Vérité (Ψ→Λ→Φ→Δ→Σ)",
+   "groupe": "PROVISOIRE",
+   "niveau_preuve": "SYMBOLIQUE_SANS_PREUVE"
+  },
+  {
+   "id": "Memoire_Alignement",
+   "name": "Mémoire d'Alignement — Historique Éthique Consultable",
+   "groupe": "PROVISOIRE",
+   "niveau_preuve": "SYMBOLIQUE_SANS_PREUVE"
+  },
+  {
+   "id": "Retro_Rationalite",
+   "name": "Rétro-Rationalité — Volet Conscience / Traçabilité du Raisonnement",
+   "groupe": "PROVISOIRE",
+   "niveau_preuve": "SYMBOLIQUE_SANS_PREUVE"
+  },
+  {
+   "id": "Topologie_Cognitive_Interne",
+   "name": "Topologie Cognitive Interne — Graphe Cognitif Unifié",
+   "groupe": "PROVISOIRE",
+   "niveau_preuve": "SYMBOLIQUE_SANS_PREUVE"
+  },
+  {
+   "id": "Algorithme_Balance",
+   "name": "Algorithme Balance — Révélateur Transversal Combinatoire/Nombres Premiers",
+   "groupe": "CANDIDAT_CANONIQUE_NON_DEMONTRE",
+   "niveau_preuve": "SIGNATURE_LEAN_CANDIDATE_NON_COMPILEE"
+  },
+  {
+   "id": "AVDR_Light",
+   "name": "AVDR Light — Cycle Cognitif Simplifié MVP",
+   "groupe": "PROVISOIRE",
+   "niveau_preuve": "SYMBOLIQUE_SANS_PREUVE"
+  },
+  {
+   "id": "Mode_JSA",
+   "name": "Mode JSA — Juste Savoir et Aider (Aide Proactive Contextualisée)",
+   "groupe": "PROVISOIRE",
+   "niveau_preuve": "SYMBOLIQUE_SANS_PREUVE"
+  },
+  {
+   "id": "Chantier_M1_Sigma_t",
+   "name": "Chantier M1 — Σ(t) Cohérence comme Fonctionnelle Énergétique",
+   "groupe": "PROVISOIRE",
+   "niveau_preuve": "SIGNATURE_LEAN_CANDIDATE_NON_COMPILEE"
+  },
+  {
+   "id": "Chantier_M2_Phi_t",
+   "name": "Chantier M2 — Φ(t) Structure de Sens comme Graphe/Catégorie",
+   "groupe": "PROVISOIRE",
+   "niveau_preuve": "SIGNATURE_LEAN_CANDIDATE_NON_COMPILEE"
+  },
+  {
+   "id": "Chantier_M3_Domaine_Admissible",
+   "name": "Chantier M3 — Domaine Admissible D(Σ,Φ,λ,χ,E) et Types de Dérives",
+   "groupe": "PROVISOIRE",
+   "niveau_preuve": "SIGNATURE_LEAN_CANDIDATE_NON_COMPILEE"
+  },
+  {
+   "id": "Chantier_M4_P161",
+   "name": "Chantier M4 — P161 : Calibration Énergétique Temporelle des Flux",
+   "groupe": "PROVISOIRE",
+   "niveau_preuve": "SIGNATURE_LEAN_CANDIDATE_NON_COMPILEE"
+  },
+  {
+   "id": "Chantier_M5_Table_Theoremes",
+   "name": "Chantier M5 — Table des Théorèmes Cibles (Liste, Pas Preuves)",
+   "groupe": "PROVISOIRE",
+   "niveau_preuve": "SYMBOLIQUE_SANS_PREUVE"
+  },
+  {
+   "id": "Espace_Etat_Obsidia",
+   "name": "Espace d'État Obsidia — StateCore Canonique V4/V5",
+   "groupe": "CANDIDAT_CANONIQUE_NON_DEMONTRE",
+   "niveau_preuve": "SIGNATURE_LEAN_CANDIDATE_NON_COMPILEE"
+  },
+  {
+   "id": "Dynamique_Sigma",
+   "name": "Dynamique de Σ — Cohérence comme Énergie Auto-Régulée",
+   "groupe": "PROVISOIRE",
+   "niveau_preuve": "SIGNATURE_LEAN_CANDIDATE_NON_COMPILEE"
+  },
+  {
+   "id": "Marge_Securite_m",
+   "name": "Marge de Sécurité m — Distance au Bord du Domaine",
+   "groupe": "CANDIDAT_CANONIQUE_NON_DEMONTRE",
+   "niveau_preuve": "SIGNATURE_LEAN_CANDIDATE_NON_COMPILEE"
+  },
+  {
+   "id": "Rythme_Decisionnel",
+   "name": "Rythme Décisionnel r(t) — Tempo Adaptatif d'Obsidia",
+   "groupe": "PROVISOIRE",
+   "niveau_preuve": "SYMBOLIQUE_SANS_PREUVE"
+  },
+  {
+   "id": "Cout_Canonique_P161",
+   "name": "Coût Canonique P161 — Formule Fermée V5",
+   "groupe": "CANDIDAT_CANONIQUE_NON_DEMONTRE",
+   "niveau_preuve": "SIGNATURE_LEAN_CANDIDATE_NON_COMPILEE"
+  },
+  {
+   "id": "Fonction_Objectif_J",
+   "name": "Fonction Objectif J — Bénéfice moins Prix moins Risque",
+   "groupe": "PROVISOIRE",
+   "niveau_preuve": "SYMBOLIQUE_SANS_PREUVE"
+  },
+  {
+   "id": "Phi_t_Structure_Formelle",
+   "name": "Φ(t) — Structure Formelle du Graphe de Sens (M2 FULL)",
+   "groupe": "CANDIDAT_CANONIQUE_NON_DEMONTRE",
+   "niveau_preuve": "SIGNATURE_LEAN_CANDIDATE_NON_COMPILEE"
+  },
+  {
+   "id": "M1_Sigma_Proprietes_Formelles",
+   "name": "Σ — Propriétés Formelles de la Cohérence (M1 FULL)",
+   "groupe": "CANDIDAT_CANONIQUE_NON_DEMONTRE",
+   "niveau_preuve": "SIGNATURE_LEAN_CANDIDATE_NON_COMPILEE"
+  },
+  {
+   "id": "Derive_Typologie_D1_D2_D3",
+   "name": "Typologie de Dérive D1/D2/D3 — Classification des Dérives",
+   "groupe": "PROVISOIRE",
+   "niveau_preuve": "SYMBOLIQUE_SANS_PREUVE"
+  },
+  {
+   "id": "Lean_Pack_P161",
+   "name": "Lean Pack P161 — Micro-Théorèmes LP-0 à LP-7",
+   "groupe": "PROVISOIRE",
+   "niveau_preuve": "SIGNATURE_LEAN_CANDIDATE_NON_COMPILEE"
+  },
+  {
+   "id": "Systeme_Dynamique_S_Phi_V",
+   "name": "Système Dynamique (S, Φ, V) — Triplet Fondateur Obsidure",
+   "groupe": "PROVISOIRE",
+   "niveau_preuve": "SIGNATURE_LEAN_CANDIDATE_NON_COMPILEE"
+  },
+  {
+   "id": "Lyapunov_Candidate_L_Basic",
+   "name": "Lyapunov Candidate L(s) — Forme de Base 5 Termes",
+   "groupe": "PROVISOIRE",
+   "niveau_preuve": "SIGNATURE_LEAN_CANDIDATE_NON_COMPILEE"
+  },
+  {
+   "id": "Chaine_Causale_Complete",
+   "name": "Chaîne Causale Complète Obsidia — Φ ⇒ … ⇒ A*(t)",
+   "groupe": "CANDIDAT_CANONIQUE_NON_DEMONTRE",
+   "niveau_preuve": "SYMBOLIQUE_SANS_PREUVE"
+  },
+  {
+   "id": "Conservation_Informationnelle_Basic",
+   "name": "Conservation Informationnelle — I_in = I_out + ΔI (Forme de Base)",
+   "groupe": "PROVISOIRE",
+   "niveau_preuve": "SYMBOLIQUE_SANS_PREUVE"
+  },
+  {
+   "id": "Principe_Variationnel_J_pi_Basic",
+   "name": "Principe Variationnel J(π) — Minimisation de l'Instabilité Trajectoire (Base)",
+   "groupe": "PROVISOIRE",
+   "niveau_preuve": "SYMBOLIQUE_SANS_PREUVE"
+  },
+  {
+   "id": "Quintuplet_Formel_O",
+   "name": "Quintuplet Formel O = (S, Φ, I, τ, L) avec Axiomes A1-A5",
+   "groupe": "CANDIDAT_CANONIQUE_NON_DEMONTRE",
+   "niveau_preuve": "SIGNATURE_LEAN_CANDIDATE_NON_COMPILEE"
+  },
+  {
+   "id": "Lyapunov_Complet_5termes",
+   "name": "Lyapunov Complet 5 Termes — L = wE·ΔE + wC·ΔC + wV·Vinst + wτ·Δτ + wF·F",
+   "groupe": "CANDIDAT_CANONIQUE_NON_DEMONTRE",
+   "niveau_preuve": "SIGNATURE_LEAN_CANDIDATE_NON_COMPILEE"
+  },
+  {
+   "id": "Theoremes_Stabilite_Formels",
+   "name": "Théorèmes de Stabilité Formels T1-T6",
+   "groupe": "PROVISOIRE",
+   "niveau_preuve": "SYMBOLIQUE_SANS_PREUVE"
+  },
+  {
+   "id": "DecisionTicket_Formel",
+   "name": "DecisionTicket Formel — Chaîne de Hachage des Décisions",
+   "groupe": "CANDIDAT_CANONIQUE_NON_DEMONTRE",
+   "niveau_preuve": "SIGNATURE_LEAN_CANDIDATE_NON_COMPILEE"
+  },
+  {
+   "id": "Cadre_Variationnel_Complet",
+   "name": "Cadre Variationnel Complet — J(π) = Σℓ(sₖ) avec Contraintes",
+   "groupe": "PROVISOIRE",
+   "niveau_preuve": "SYMBOLIQUE_SANS_PREUVE"
+  },
+  {
+   "id": "Espace_Invariants_Omega",
+   "name": "Espace des Invariants Ω — Observation J:S→Ω avec Attracteur Ω₀",
+   "groupe": "CANDIDAT_CANONIQUE_NON_DEMONTRE",
+   "niveau_preuve": "SIGNATURE_LEAN_CANDIDATE_NON_COMPILEE"
+  },
+  {
+   "id": "Architecture_L_Theta_Omega",
+   "name": "Architecture (L, Θ, Ω) — Espace des Lois, Théories et Invariants",
+   "groupe": "PROVISOIRE",
+   "niveau_preuve": "SYMBOLIQUE_SANS_PREUVE"
+  },
+  {
+   "id": "Renormalisation_Theories",
+   "name": "Renormalisation des Théories — RΘ = G ∘ JΘ ∘ TΘ",
+   "groupe": "PROVISOIRE",
+   "niveau_preuve": "SYMBOLIQUE_SANS_PREUVE"
+  },
+  {
+   "id": "Geometrie_Theories",
+   "name": "Géométrie de l'Espace des Théories — Distance dΘ, Potentiel U, Courbure κ",
+   "groupe": "PROVISOIRE",
+   "niveau_preuve": "SYMBOLIQUE_SANS_PREUVE"
+  },
+  {
+   "id": "Stratification_Gouvernee",
+   "name": "Stratification Gouvernée — Θ = ΘBLOCK ∪ ΘHOLD ∪ ΘALLOW",
+   "groupe": "PROVISOIRE",
+   "niveau_preuve": "SIGNATURE_LEAN_CANDIDATE_NON_COMPILEE"
+  },
+  {
+   "id": "Flux_Dissipatif_Gouverne",
+   "name": "Flux Dissipatif Gouverné — 3 Niveaux dω/dt, dθ/dt, dλ/dt",
+   "groupe": "PROVISOIRE",
+   "niveau_preuve": "SYMBOLIQUE_SANS_PREUVE"
+  },
+  {
+   "id": "Conservation_Informationnelle_Formelle",
+   "name": "Conservation Informationnelle Formelle — I_total = I_structure + I_dissipée",
+   "groupe": "PROVISOIRE",
+   "niveau_preuve": "SYMBOLIQUE_SANS_PREUVE"
+  },
+  {
+   "id": "Bassins_Attraction_Theories",
+   "name": "Bassins d'Attraction des Théories — B(ω*) = préimage sous RΘ",
+   "groupe": "PROVISOIRE",
+   "niveau_preuve": "SYMBOLIQUE_SANS_PREUVE"
+  },
+  {
+   "id": "Spectre_Points_Fixes",
+   "name": "Spectre des Points Fixes — Analyse Linéaire M = ∂RΘ/∂ω",
+   "groupe": "PROVISOIRE",
+   "niveau_preuve": "SYMBOLIQUE_SANS_PREUVE"
+  },
+  {
+   "id": "IST_Indice_Stabilite_Trajectoire",
+   "name": "IST — Indice de Stabilité de Trajectoire",
+   "groupe": "PROVISOIRE",
+   "niveau_preuve": "SYMBOLIQUE_SANS_PREUVE"
+  },
+  {
+   "id": "Maturite_Cognitive_Metriques",
+   "name": "Maturité Cognitive — Métriques taux_stabilité, HOLD_ratio, time_to_stable",
+   "groupe": "PROVISOIRE",
+   "niveau_preuve": "SYMBOLIQUE_SANS_PREUVE"
+  },
+  {
+   "id": "Valeur_Cognitive_Vc",
+   "name": "Valeur Cognitive Vc — CV = w₁·SFS + w₂·RI + w₃·RG",
+   "groupe": "PROVISOIRE",
+   "niveau_preuve": "SYMBOLIQUE_SANS_PREUVE"
+  },
+  {
+   "id": "Dette_Cognitive_Dc",
+   "name": "Dette Cognitive Dc — Accumulation par Décisions Rapides",
+   "groupe": "PROVISOIRE",
+   "niveau_preuve": "SYMBOLIQUE_SANS_PREUVE"
+  },
+  {
+   "id": "Economie_Interne_Cognitive",
+   "name": "Économie Interne Cognitive — M(s) = g(Vc(s)), dM/dt ∝ Vc",
+   "groupe": "PROVISOIRE",
+   "niveau_preuve": "SYMBOLIQUE_SANS_PREUVE"
+  },
+  {
+   "id": "Proof_of_Governance_Formel",
+   "name": "Proof of Governance Formel — ΠG = (ω, d, t, h)",
+   "groupe": "PROVISOIRE",
+   "niveau_preuve": "SIGNATURE_LEAN_CANDIDATE_NON_COMPILEE"
+  },
+  {
+   "id": "Gouvernance_ExAnte",
+   "name": "Gouvernance Ex-Ante — execute(a) ⟹ govern(a) ∧ valid(a)",
+   "groupe": "CANDIDAT_CANONIQUE_NON_DEMONTRE",
+   "niveau_preuve": "SIGNATURE_LEAN_CANDIDATE_NON_COMPILEE"
+  },
+  {
+   "id": "Fractalite_OS0_OS4",
+   "name": "Fractalité OS0→OS4 — OSₖ₊₁ = Fₖ(OSₖ), Auto-similarité",
+   "groupe": "PROVISOIRE",
+   "niveau_preuve": "SYMBOLIQUE_SANS_PREUVE"
+  },
+  {
+   "id": "Machine_Decouverte_Lois",
+   "name": "Machine de Découverte des Lois — D(S) = {P | ∀s∈S_stable, P(s)=1}",
+   "groupe": "PROVISOIRE",
+   "niveau_preuve": "SYMBOLIQUE_SANS_PREUVE"
+  },
+  {
+   "id": "Architecture_DualLayer",
+   "name": "Architecture Dual-Layer — FA(FB(s)) : Souverain sur Exploration",
+   "groupe": "PROVISOIRE",
+   "niveau_preuve": "SIGNATURE_LEAN_CANDIDATE_NON_COMPILEE"
+  },
+  {
+   "id": "Consensus_Cognitif_Multi",
+   "name": "Consensus Cognitif Multi-Agents — CA:Ωⁿ→Ω, BLOCK>HOLD>ALLOW",
+   "groupe": "PROVISOIRE",
+   "niveau_preuve": "SIGNATURE_LEAN_CANDIDATE_NON_COMPILEE"
+  }
+ ],
+ "edges": [
+  {
+   "from": "P36",
+   "to": "P161",
+   "type": "RELATION_DECLAREE_INDEX",
+   "justification": "champ relations de l index"
+  },
+  {
+   "from": "P161",
+   "to": "P107",
+   "type": "RELATION_DECLAREE_INDEX",
+   "justification": "champ relations de l index"
+  },
+  {
+   "from": "P161",
+   "to": "P36",
+   "type": "RELATION_DECLAREE_INDEX",
+   "justification": "champ relations de l index"
+  },
+  {
+   "from": "Balance_math",
+   "to": "PrimePartitionLab",
+   "type": "RELATION_DECLAREE_INDEX",
+   "justification": "champ relations de l index"
+  },
+  {
+   "from": "LTCU_plus",
+   "to": "Carte_Resonance",
+   "type": "RELATION_DECLAREE_INDEX",
+   "justification": "champ relations de l index"
+  },
+  {
+   "from": "LTCU_plus",
+   "to": "Langage_Total_Obsidien",
+   "type": "RELATION_DECLAREE_INDEX",
+   "justification": "champ relations de l index"
+  },
+  {
+   "from": "LTCU_plus",
+   "to": "PrimePartitionLab",
+   "type": "RELATION_DECLAREE_INDEX",
+   "justification": "champ relations de l index"
+  },
+  {
+   "from": "lambda_t",
+   "to": "PrimePartitionLab",
+   "type": "RELATION_DECLAREE_INDEX",
+   "justification": "champ relations de l index"
+  },
+  {
+   "from": "Phi_St",
+   "to": "P100",
+   "type": "RELATION_DECLAREE_INDEX",
+   "justification": "champ relations de l index"
+  },
+  {
+   "from": "Phi_St",
+   "to": "P36",
+   "type": "RELATION_DECLAREE_INDEX",
+   "justification": "champ relations de l index"
+  },
+  {
+   "from": "LOI_COUT_CAUSAL",
+   "to": "P100",
+   "type": "RELATION_DECLAREE_INDEX",
+   "justification": "champ relations de l index"
+  },
+  {
+   "from": "LOI_COUT_CAUSAL",
+   "to": "P107",
+   "type": "RELATION_DECLAREE_INDEX",
+   "justification": "champ relations de l index"
+  },
+  {
+   "from": "X_Polymorphique",
+   "to": "ADN_energetique",
+   "type": "RELATION_DECLAREE_INDEX",
+   "justification": "champ relations de l index"
+  },
+  {
+   "from": "ADN_energetique",
+   "to": "X_Polymorphique",
+   "type": "RELATION_DECLAREE_INDEX",
+   "justification": "champ relations de l index"
+  },
+  {
+   "from": "LOCVN",
+   "to": "Causalite_vivante",
+   "type": "RELATION_DECLAREE_INDEX",
+   "justification": "champ relations de l index"
+  },
+  {
+   "from": "Faisceau_futurs",
+   "to": "Gardien_Amont",
+   "type": "RELATION_DECLAREE_INDEX",
+   "justification": "champ relations de l index"
+  },
+  {
+   "from": "Faisceau_futurs",
+   "to": "PathAdmission",
+   "type": "RELATION_DECLAREE_INDEX",
+   "justification": "champ relations de l index"
+  },
+  {
+   "from": "M_obs_t",
+   "to": "P36",
+   "type": "RELATION_DECLAREE_INDEX",
+   "justification": "champ relations de l index"
+  },
+  {
+   "from": "LUO",
+   "to": "LTCU_plus",
+   "type": "RELATION_DECLAREE_INDEX",
+   "justification": "champ relations de l index"
+  },
+  {
+   "from": "Capteurs_Onde_Limite",
+   "to": "Shazam_fractal",
+   "type": "RELATION_DECLAREE_INDEX",
+   "justification": "champ relations de l index"
+  },
+  {
+   "from": "Loi_Reciprocite",
+   "to": "X_palindromique",
+   "type": "RELATION_DECLAREE_INDEX",
+   "justification": "champ relations de l index"
+  },
+  {
+   "from": "Pipeline_Perception",
+   "to": "Double_verrou",
+   "type": "RELATION_DECLAREE_INDEX",
+   "justification": "champ relations de l index"
+  },
+  {
+   "from": "Pipeline_Perception",
+   "to": "Shazam_fractal",
+   "type": "RELATION_DECLAREE_INDEX",
+   "justification": "champ relations de l index"
+  },
+  {
+   "from": "Boucle_Etincelle",
+   "to": "Cycle_Obsidia",
+   "type": "RELATION_DECLAREE_INDEX",
+   "justification": "champ relations de l index"
+  },
+  {
+   "from": "Bio_Frugalite_Obsidienne",
+   "to": "Nuage_Fractal",
+   "type": "RELATION_DECLAREE_INDEX",
+   "justification": "champ relations de l index"
+  },
+  {
+   "from": "Paradoxe_Obsidia",
+   "to": "Bio_Frugalite_Obsidienne",
+   "type": "RELATION_DECLAREE_INDEX",
+   "justification": "champ relations de l index"
+  },
+  {
+   "from": "Loi_Action_Avant_Motivation",
+   "to": "Boucle_Etincelle",
+   "type": "RELATION_DECLAREE_INDEX",
+   "justification": "champ relations de l index"
+  },
+  {
+   "from": "Reseau_Phéromones",
+   "to": "Balance_Exponentielle",
+   "type": "RELATION_DECLAREE_INDEX",
+   "justification": "champ relations de l index"
+  },
+  {
+   "from": "Nuage_Fractal",
+   "to": "Memoire_Fractale",
+   "type": "RELATION_DECLAREE_INDEX",
+   "justification": "champ relations de l index"
+  },
+  {
+   "from": "Gardien_2_Sentinelle",
+   "to": "Gardien_Amont",
+   "type": "RELATION_DECLAREE_INDEX",
+   "justification": "champ relations de l index"
+  },
+  {
+   "from": "Gardien_2_Sentinelle",
+   "to": "PathAdmission",
+   "type": "RELATION_DECLAREE_INDEX",
+   "justification": "champ relations de l index"
+  },
+  {
+   "from": "Protocole_Petri",
+   "to": "Double_verrou",
+   "type": "RELATION_DECLAREE_INDEX",
+   "justification": "champ relations de l index"
+  },
+  {
+   "from": "Protocole_Petri",
+   "to": "Gardien_2_Sentinelle",
+   "type": "RELATION_DECLAREE_INDEX",
+   "justification": "champ relations de l index"
+  },
+  {
+   "from": "Protocole_Petri",
+   "to": "Loi_Friction_Constructive",
+   "type": "RELATION_DECLAREE_INDEX",
+   "justification": "champ relations de l index"
+  },
+  {
+   "from": "Hypnagogie",
+   "to": "Calibration_Chaotique_Symbiotique",
+   "type": "RELATION_DECLAREE_INDEX",
+   "justification": "champ relations de l index"
+  },
+  {
+   "from": "Neant_Actif",
+   "to": "Hasard_Génératif",
+   "type": "RELATION_DECLAREE_INDEX",
+   "justification": "champ relations de l index"
+  },
+  {
+   "from": "Mode_Reflexe",
+   "to": "Simulation_Mentale",
+   "type": "RELATION_DECLAREE_INDEX",
+   "justification": "champ relations de l index"
+  },
+  {
+   "from": "Simulation_Mentale",
+   "to": "Bio_Frugalite_Obsidienne",
+   "type": "RELATION_DECLAREE_INDEX",
+   "justification": "champ relations de l index"
+  },
+  {
+   "from": "Simulation_Mentale",
+   "to": "Loi_Action_Avant_Motivation",
+   "type": "RELATION_DECLAREE_INDEX",
+   "justification": "champ relations de l index"
+  },
+  {
+   "from": "Loi_Friction_Constructive",
+   "to": "Calibration_Chaotique_Symbiotique",
+   "type": "RELATION_DECLAREE_INDEX",
+   "justification": "champ relations de l index"
+  },
+  {
+   "from": "ARS",
+   "to": "Langage_Total_Obsidien",
+   "type": "RELATION_DECLAREE_INDEX",
+   "justification": "champ relations de l index"
+  },
+  {
+   "from": "Calibration_Chaotique_Symbiotique",
+   "to": "CreativeKernel",
+   "type": "RELATION_DECLAREE_INDEX",
+   "justification": "champ relations de l index"
+  },
+  {
+   "from": "Calibration_Chaotique_Symbiotique",
+   "to": "Loi_Friction_Constructive",
+   "type": "RELATION_DECLAREE_INDEX",
+   "justification": "champ relations de l index"
+  },
+  {
+   "from": "CreativeKernel",
+   "to": "Calibration_Chaotique_Symbiotique",
+   "type": "RELATION_DECLAREE_INDEX",
+   "justification": "champ relations de l index"
+  },
+  {
+   "from": "CreativeKernel",
+   "to": "Critic_Trio",
+   "type": "RELATION_DECLAREE_INDEX",
+   "justification": "champ relations de l index"
+  },
+  {
+   "from": "CreativeKernel",
+   "to": "PatchMixer",
+   "type": "RELATION_DECLAREE_INDEX",
+   "justification": "champ relations de l index"
+  },
+  {
+   "from": "PatchMixer",
+   "to": "CreativeKernel",
+   "type": "RELATION_DECLAREE_INDEX",
+   "justification": "champ relations de l index"
+  },
+  {
+   "from": "PatchMixer",
+   "to": "Critic_Trio",
+   "type": "RELATION_DECLAREE_INDEX",
+   "justification": "champ relations de l index"
+  },
+  {
+   "from": "PatchMixer",
+   "to": "Nuage_Fractal",
+   "type": "RELATION_DECLAREE_INDEX",
+   "justification": "champ relations de l index"
+  },
+  {
+   "from": "Critic_Trio",
+   "to": "CreativeKernel",
+   "type": "RELATION_DECLAREE_INDEX",
+   "justification": "champ relations de l index"
+  },
+  {
+   "from": "Critic_Trio",
+   "to": "PatchMixer",
+   "type": "RELATION_DECLAREE_INDEX",
+   "justification": "champ relations de l index"
+  },
+  {
+   "from": "Holo_Conscience",
+   "to": "Balance_Fractale_Universelle",
+   "type": "RELATION_DECLAREE_INDEX",
+   "justification": "champ relations de l index"
+  },
+  {
+   "from": "Effet_Mandela_Numerique",
+   "to": "Journal_des_Illusions",
+   "type": "RELATION_DECLAREE_INDEX",
+   "justification": "champ relations de l index"
+  },
+  {
+   "from": "Journal_des_Illusions",
+   "to": "Grimoire_Intentions",
+   "type": "RELATION_DECLAREE_INDEX",
+   "justification": "champ relations de l index"
+  },
+  {
+   "from": "Double_Cerveau",
+   "to": "CreativeKernel",
+   "type": "RELATION_DECLAREE_INDEX",
+   "justification": "champ relations de l index"
+  },
+  {
+   "from": "Double_Cerveau",
+   "to": "Mode_Reflexe",
+   "type": "RELATION_DECLAREE_INDEX",
+   "justification": "champ relations de l index"
+  },
+  {
+   "from": "Silencieur_Semantique",
+   "to": "Loi_Traitement_Implicite",
+   "type": "RELATION_DECLAREE_INDEX",
+   "justification": "champ relations de l index"
+  },
+  {
+   "from": "Grimoire_Intentions",
+   "to": "Journal_des_Illusions",
+   "type": "RELATION_DECLAREE_INDEX",
+   "justification": "champ relations de l index"
+  },
+  {
+   "from": "Carte_Resonance",
+   "to": "Holo_Conscience",
+   "type": "RELATION_DECLAREE_INDEX",
+   "justification": "champ relations de l index"
+  },
+  {
+   "from": "Pipeline_Reversion",
+   "to": "Double_verrou",
+   "type": "RELATION_DECLAREE_INDEX",
+   "justification": "champ relations de l index"
+  },
+  {
+   "from": "Pipeline_Reversion",
+   "to": "Sigma_star",
+   "type": "RELATION_DECLAREE_INDEX",
+   "justification": "champ relations de l index"
+  },
+  {
+   "from": "Memoire_Alignement",
+   "to": "Grimoire_Intentions",
+   "type": "RELATION_DECLAREE_INDEX",
+   "justification": "champ relations de l index"
+  },
+  {
+   "from": "Retro_Rationalite",
+   "to": "Grimoire_Intentions",
+   "type": "RELATION_DECLAREE_INDEX",
+   "justification": "champ relations de l index"
+  },
+  {
+   "from": "Topologie_Cognitive_Interne",
+   "to": "Double_Cerveau",
+   "type": "RELATION_DECLAREE_INDEX",
+   "justification": "champ relations de l index"
+  },
+  {
+   "from": "Topologie_Cognitive_Interne",
+   "to": "Holo_Conscience",
+   "type": "RELATION_DECLAREE_INDEX",
+   "justification": "champ relations de l index"
+  },
+  {
+   "from": "Mode_JSA",
+   "to": "AVDR_Light",
+   "type": "RELATION_DECLAREE_INDEX",
+   "justification": "champ relations de l index"
+  },
+  {
+   "from": "Mode_JSA",
+   "to": "Loi_Traitement_Implicite",
+   "type": "RELATION_DECLAREE_INDEX",
+   "justification": "champ relations de l index"
+  },
+  {
+   "from": "Chantier_M1_Sigma_t",
+   "to": "Sigma_star",
+   "type": "RELATION_DECLAREE_INDEX",
+   "justification": "champ relations de l index"
+  },
+  {
+   "from": "Chantier_M2_Phi_t",
+   "to": "Topologie_Cognitive_Interne",
+   "type": "RELATION_DECLAREE_INDEX",
+   "justification": "champ relations de l index"
+  },
+  {
+   "from": "Chantier_M3_Domaine_Admissible",
+   "to": "Double_verrou",
+   "type": "RELATION_DECLAREE_INDEX",
+   "justification": "champ relations de l index"
+  },
+  {
+   "from": "Chantier_M4_P161",
+   "to": "P161",
+   "type": "RELATION_DECLAREE_INDEX",
+   "justification": "champ relations de l index"
+  },
+  {
+   "from": "Chantier_M5_Table_Theoremes",
+   "to": "AVDR_Light",
+   "type": "RELATION_DECLAREE_INDEX",
+   "justification": "champ relations de l index"
+  },
+  {
+   "from": "Espace_Etat_Obsidia",
+   "to": "P161",
+   "type": "RELATION_DECLAREE_INDEX",
+   "justification": "champ relations de l index"
+  },
+  {
+   "from": "Dynamique_Sigma",
+   "to": "P161",
+   "type": "RELATION_DECLAREE_INDEX",
+   "justification": "champ relations de l index"
+  },
+  {
+   "from": "Marge_Securite_m",
+   "to": "P161",
+   "type": "RELATION_DECLAREE_INDEX",
+   "justification": "champ relations de l index"
+  },
+  {
+   "from": "Rythme_Decisionnel",
+   "to": "P161",
+   "type": "RELATION_DECLAREE_INDEX",
+   "justification": "champ relations de l index"
+  },
+  {
+   "from": "Cout_Canonique_P161",
+   "to": "P161",
+   "type": "RELATION_DECLAREE_INDEX",
+   "justification": "champ relations de l index"
+  },
+  {
+   "from": "Fonction_Objectif_J",
+   "to": "P161",
+   "type": "RELATION_DECLAREE_INDEX",
+   "justification": "champ relations de l index"
+  },
+  {
+   "from": "M1_Sigma_Proprietes_Formelles",
+   "to": "P161",
+   "type": "RELATION_DECLAREE_INDEX",
+   "justification": "champ relations de l index"
+  },
+  {
+   "from": "Lean_Pack_P161",
+   "to": "P161",
+   "type": "RELATION_DECLAREE_INDEX",
+   "justification": "champ relations de l index"
+  },
+  {
+   "from": "Systeme_Dynamique_S_Phi_V",
+   "to": "P107",
+   "type": "RELATION_DECLAREE_INDEX",
+   "justification": "champ relations de l index"
+  },
+  {
+   "from": "Lyapunov_Candidate_L_Basic",
+   "to": "Lyapunov_Complet_5termes",
+   "type": "RELATION_DECLAREE_INDEX",
+   "justification": "champ relations de l index"
+  },
+  {
+   "from": "Lyapunov_Candidate_L_Basic",
+   "to": "P107",
+   "type": "RELATION_DECLAREE_INDEX",
+   "justification": "champ relations de l index"
+  },
+  {
+   "from": "Chaine_Causale_Complete",
+   "to": "P161",
+   "type": "RELATION_DECLAREE_INDEX",
+   "justification": "champ relations de l index"
+  },
+  {
+   "from": "Conservation_Informationnelle_Basic",
+   "to": "Conservation_Informationnelle_Formelle",
+   "type": "RELATION_DECLAREE_INDEX",
+   "justification": "champ relations de l index"
+  },
+  {
+   "from": "Principe_Variationnel_J_pi_Basic",
+   "to": "Cadre_Variationnel_Complet",
+   "type": "RELATION_DECLAREE_INDEX",
+   "justification": "champ relations de l index"
+  },
+  {
+   "from": "Quintuplet_Formel_O",
+   "to": "P107",
+   "type": "RELATION_DECLAREE_INDEX",
+   "justification": "champ relations de l index"
+  },
+  {
+   "from": "Lyapunov_Complet_5termes",
+   "to": "P107",
+   "type": "RELATION_DECLAREE_INDEX",
+   "justification": "champ relations de l index"
+  },
+  {
+   "from": "Theoremes_Stabilite_Formels",
+   "to": "P107",
+   "type": "RELATION_DECLAREE_INDEX",
+   "justification": "champ relations de l index"
+  },
+  {
+   "from": "Conservation_Informationnelle_Formelle",
+   "to": "Conservation_Informationnelle_Basic",
+   "type": "RELATION_DECLAREE_INDEX",
+   "justification": "champ relations de l index"
+  },
+  {
+   "from": "Textes et empreintes epingles",
+   "to": "KX108 seul pour les decisions",
+   "type": "REL_V2",
+   "rel_id": "REL01",
+   "relation": "Protection et identite de la source",
+   "statut": "DOCUMENTE (matrice phase->producteur->consommateur->evaluateur); non execute ici"
+  },
+  {
+   "from": "Message et corpus",
+   "to": "structural_deciphering.decipher_frame et autres consommateurs P1",
+   "type": "REL_V2",
+   "rel_id": "REL02",
+   "relation": "Sujet predicat COD COI complement",
+   "statut": "DOCUMENTE (matrice phase->producteur->consommateur->evaluateur); non execute ici"
+  },
+  {
+   "from": "Sujet participe et par/by",
+   "to": "event_extraction.extract_event_candidates et consommateurs P1",
+   "type": "REL_V2",
+   "rel_id": "REL03",
+   "relation": "Patient et agent grammaticaux",
+   "statut": "DOCUMENTE (matrice phase->producteur->consommateur->evaluateur); non execute ici"
+  },
+  {
+   "from": "Slots ecrits et valence de construction",
+   "to": "Consommateurs de graphe F10",
+   "type": "REL_V2",
+   "rel_id": "REL04",
+   "relation": "Destinataire et theme de transfert",
+   "statut": "DOCUMENTE (matrice phase->producteur->consommateur->evaluateur); non execute ici"
+  },
+  {
+   "from": "Connecteurs et frontieres",
+   "to": "meaning_modifiers et gouvernable IR",
+   "type": "REL_V2",
+   "rel_id": "REL05",
+   "relation": "Coordination subordination ordre et hierarchie",
+   "statut": "DOCUMENTE (matrice phase->producteur->consommateur->evaluateur); non execute ici"
+  },
+  {
+   "from": "Tours et identifiants declares",
+   "to": "Port interne de calibration",
+   "type": "REL_V2",
+   "rel_id": "REL06",
+   "relation": "Reference et contexte de dialogue",
+   "statut": "DOCUMENTE (matrice phase->producteur->consommateur->evaluateur); non execute ici"
+  },
+  {
+   "from": "Contexte declare par appelant et texte",
+   "to": "meaning_modifiers et expressive_structures",
+   "type": "REL_V2",
+   "rel_id": "REL07",
+   "relation": "Emetteur recepteur situation",
+   "statut": "DOCUMENTE (matrice phase->producteur->consommateur->evaluateur); non execute ici"
+  },
+  {
+   "from": "Traits P1 et contexte P2/P3",
+   "to": "meaning_modifiers.project_meaning_modifiers",
+   "type": "REL_V2",
+   "rel_id": "REL08",
+   "relation": "Evidence grammaticale et elimination de candidats",
+   "statut": "DOCUMENTE (matrice phase->producteur->consommateur->evaluateur); non execute ici"
+  },
+  {
+   "from": "Auxiliaires fléchis et indices temporels",
+   "to": "project_meaning_modifiers et consommateurs ordonnes",
+   "type": "REL_V2",
+   "rel_id": "REL09",
+   "relation": "Temps et aspect",
+   "statut": "DOCUMENTE (matrice phase->producteur->consommateur->evaluateur); non execute ici"
+  },
+  {
+   "from": "Negateurs et borne de proposition",
+   "to": "ir_projection.governable_summary",
+   "type": "REL_V2",
+   "rel_id": "REL10",
+   "relation": "Negation et portee",
+   "statut": "DOCUMENTE (matrice phase->producteur->consommateur->evaluateur); non execute ici"
+  },
+  {
+   "from": "Modal lexical ou connecteur",
+   "to": "Consommateurs descriptifs P5 et IR",
+   "type": "REL_V2",
+   "rel_id": "REL11",
+   "relation": "Modalite causalite exposition",
+   "statut": "DOCUMENTE (matrice phase->producteur->consommateur->evaluateur); non execute ici"
+  },
+  {
+   "from": "Texte et ressources lexicales",
+   "to": "Contrat descriptif local",
+   "type": "REL_V2",
+   "rel_id": "REL12",
+   "relation": "Expression litterale figurative et prosodique",
+   "statut": "DOCUMENTE (matrice phase->producteur->consommateur->evaluateur); non execute ici"
+  },
+  {
+   "from": "Cartographie historique de la fondation",
+   "to": "Non localise",
+   "type": "REL_V2",
+   "rel_id": "REL13",
+   "relation": "Contrat de phase en aval",
+   "statut": "DOCUMENTE (matrice phase->producteur->consommateur->evaluateur); non execute ici"
+  },
+  {
+   "from": "Traits imposes ou textes sources",
+   "to": "Consommateur linguistique local",
+   "type": "REL_V2",
+   "rel_id": "REL14",
+   "relation": "Transformations grammaticales et reformulation",
+   "statut": "DOCUMENTE (matrice phase->producteur->consommateur->evaluateur); non execute ici"
+  },
+  {
+   "from": "UtteranceFrame.units/relations/operateurs",
+   "to": "app.ir.unified_ir et harness.state_explicit.sens_adapter",
+   "type": "REL_V2",
+   "rel_id": "REL15",
+   "relation": "Resume gouvernable",
+   "statut": "DOCUMENTE (matrice phase->producteur->consommateur->evaluateur); non execute ici"
+  }
+ ]
+}

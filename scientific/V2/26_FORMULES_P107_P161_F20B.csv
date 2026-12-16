@@ -1,0 +1,85 @@
+﻿FORMULA_ID,ORIGINAL_NAME,ORIGINAL_EXPRESSION,FORMAL_CANDIDATE,SOURCE,STATUS_INDEX,MISSING_DEPENDENCIES,LIMITATIONS,EVIDENCE_LEVEL,GENERATION
+P107,Stabilité Lyapunov δ-ε,"∀ε>0, ∃δ>0: ‖x₀‖ < δ → ‖x(t)‖ < ε — stabilité au sens de Lyapunov","axiom P107_lyapunov_delta_epsilon (ds : DomainState) (h : ∀ s, ds.level (ds.step s) ≤ ds.level s) : ∀ ε : Float, 0 < ε → ∃ δ : Float, 0 < δ ∧ ...",periphery/pepites_search_algo/P107__Stabilite_Lyapunov.md,PROVISIONAL,norm : DomainState → Float — pas défini dans les sources lisibles;iterate : DomainState → Nat → Nat — pas défini dans les sources lisibles,À_PROUVER dans le registre. Scaffold axiomatique fourni (HYPOTHESE_TEMPORAIRE). Ne peut pas être prouvé sans norm et iterate. Un scaffold Lean existe déjà dans peripheral/ avec une preuve partielle sur DomainState simplifié.,"FORMALIZED_CANDIDATE (index); non execute, non prouve ici",index generated_at 2026-06-25 ; source primaire = .txt formalisation_math (lignes citees) non relu
+Lyapunov_Complet_5termes,Lyapunov Complet 5 Termes — L = wE·ΔE + wC·ΔC + wV·Vinst + wτ·Δτ + wF·F,"Fonction de Lyapunov complète à 5 termes : L(s) = wE·ΔE(s) + wC·ΔC(s) + wV·Vinst(s) + wτ·Δτ(s) + wF·F(s). Détail : ΔE = max(0, E_out - E_in) (déséquilibre énergétique), ΔC = max(0, C* - coh(s)) avec C*=0.6 (dette cohérence), Vinst = instabilité instantanée (violations actives), Δτ = max(0, τ - elapsed) (dérive temporelle), F = 1_{control_flag ≠ OK} (flag de contrôle). Propriété centrale : L(Φ(s)) ≤ L(s). Version définitive — remplace la forme de base à 5 termes avec pondération α/β/γ/δ/κ.","-- L(s) = wE·ΔE(s) + wC·ΔC(s) + wV·Vinst(s) + wτ·Δτ(s) + wF·F(s)
+-- ΔE(s) = max(0, E_out(s) - E_in(s))
+-- ΔC(s) = max(0, C* - coh(s)), C* = 0.6
+-- Vinst(s) = nombre violations actives / instabilité
+-- Δτ(s) = max(0, τ - elapsed(s))
+-- F(s) = 1_{control_flag(s) ≠ OK}
+-- Propriété : L(Φ(s)) ≤ L(s) ∀ s ∈ S",algo protocole ect math formalisation obsidure .txt — lignes 40014-41500,CANONICAL_CANDIDATE,"valeurs wE, wC, wV, wτ, wF;preuve de L_phi_dissipative (= P107);définition formelle de Vinst",CANONICAL_CANDIDATE. Version complète et définitive de la fonction de Lyapunov. La propriété L(Φ(s))≤L(s) est l'objectif P107 (À_PROUVER). Tous les théorèmes T1-T6 reposent sur cette définition.,"FORMALIZED_CANDIDATE (index); non execute, non prouve ici",index generated_at 2026-06-25 ; source primaire = .txt formalisation_math (lignes citees) non relu
+Lyapunov_Candidate_L_Basic,Lyapunov Candidate L(s) — Forme de Base 5 Termes,"Fonction de Lyapunov candidate de base : L(s) = α·ΔE + β·Vinst + γ·ΔC + δ·(irr·Δτ) + κ·I_control. Termes : ΔE = déséquilibre énergétique, Vinst = instabilité instantanée, ΔC = dette de cohérence (max(0, C*-coh(s)) avec C*=0.6), Δτ = dérive temporelle (pondérée par irr = flag irréversibilité), I_control = indicateur contrôle (1 si control_flag≠OK). Lemmes A/B/C : A) L(s) ≥ 0 toujours, B) L(s) = 0 ⟺ état stable, C) L(Φ(s)) ≤ L(s) (à prouver).","-- L(s) = α·ΔE(s) + β·Vinst(s) + γ·ΔC(s) + δ·(irr(s)·Δτ(s)) + κ·I_control(s)
+-- ΔE(s) = max(0, E_out - E_in)
+-- Vinst(s) = instabilité instantanée
+-- ΔC(s) = max(0, C* - coh(s)), C* = 0.6
+-- Δτ(s) = max(0, τ - elapsed)
+-- irr(s) ∈ {0,1} (flag irréversibilité)
+-- I_control(s) = 1_{control_flag ≠ OK}
+-- Lemme A : L(s) ≥ 0
+-- Lemme B : L(s) = 0 ↔ s stable
+-- Lemme C (objectif) : L(Φ(s)) ≤ L(s)",algo protocole ect math formalisation obsidure .txt — lignes 35000-35865,PROVISIONAL,"valeurs α, β, γ, δ, κ;définition formelle de Vinst;preuve du Lemme C (P107)",PROVISIONAL. Forme de base de L — précède Lyapunov_Complet_5termes (version avec poids wE/wC/wV/wτ/wF). Lemme C est l'objectif central = P107 (À_PROUVER). Lemmes A et B sont accessibles en Lean.,"FORMALIZED_CANDIDATE (index); non execute, non prouve ici",index generated_at 2026-06-25 ; source primaire = .txt formalisation_math (lignes citees) non relu
+Theoremes_Stabilite_Formels,Théorèmes de Stabilité Formels T1-T6,"Six théorèmes formels sur la stabilité d'Obsidia : T1 = Stabilité structurelle (invariants satisfaits + causalité + L décroissante ⟹ stable), T2 = Convergence vers point fixe (L strictement décroissante ⟹ ∃s* tel que Φ(s*)=s*), T3 = Filtrage invariant (violation Iᵢ ⟹ rejet de l'action), T4 = Robustesse consensus (∃ agent BLOCK ⟹ BLOCK global), T5 = Conservation informationnelle (ΔE=0 pour toutes transitions ⟹ conservation), T6 = Stabilité Lyapunov globale (L≤0 partout ⟹ stabilité globale).","-- T1 : (∀i,s : Iᵢ(s)=1) ∧ causal ∧ (L(Φ(s))≤L(s)) ⟹ stable
+-- T2 : (∀s≠s* : L(Φ(s)) < L(s)) ⟹ ∃s* : Φ(s*)=s*
+-- T3 : ∃i : Iᵢ(s)=0 ⟹ action rejetée
+-- T4 : ∃ agent : decision=BLOCK ⟹ consensus=BLOCK
+-- T5 : ∀ transitions : ΔE=0 ⟹ I_total conservée
+-- T6 : L(s) ≤ 0 ∀s ⟹ stabilité globale",algo protocole ect math formalisation obsidure .txt — lignes 40014-40800,PROVISIONAL,preuve de T2 (convergence) dépend de L strictement décroissante;T4 déjà couvert par Consensus.lean — vérifier alignement;T5 : définition formelle de conservation,"PROVISIONAL. T1-T6 sont des énoncés formels — pas des preuves Lean compilées. T4 a un analogue dans Consensus.lean (aggregate4_fail_closed). T2 est la convergence vers point fixe (dépend de P107). Statut : énoncés à formaliser, pas des théorèmes prouvés.","FORMALIZED_CANDIDATE (index); non execute, non prouve ici",index generated_at 2026-06-25 ; source primaire = .txt formalisation_math (lignes citees) non relu
+P161,Calibration énergétique temporelle — loi finale,"Coût(A,t) = f(M(t), Rc(t), dM/dt, contexte_humain(t)) — loi de coût énergétique","-- structure CanonicalState (esquisse P161)
+structure CanonicalState where
+  S   : Float
+  Phi : Nat → Nat
+  I   : Nat
+  tau : Nat
+  L   : Nat → Float",periphery/pepites_search_algo/P161__Calibration_energetique_temporelle_loi_finale.md,PROVISIONAL,Time : type — pas défini dans les sources lisibles;Memory : type M(t) — pas défini;Rc(t) : ressource cognitive — pas défini;dM/dt : dérivée temporelle — non formalisée,À_PROUVER dans le registre. La structure CanonicalState esquissée est la base de DomainState dans la sandbox. Les dépendances temporelles et de ressources bloquent la preuve complète.,"FORMALIZED_CANDIDATE (index); non execute, non prouve ici",index generated_at 2026-06-25 ; source primaire = .txt formalisation_math (lignes citees) non relu
+Cout_Canonique_P161,Coût Canonique P161 — Formule Fermée V5,"Formule fermée canonique du coût P161 (V5, version définitive testable). Coût(A,t) = κ(A) · (1+‖Ṁ(t)‖) · q(U(t)) / Rc(t). Variables : κ(A) = complexité intrinsèque de l'action (table ou fonction), ‖Ṁ(t)‖ = a·(1-Σ) + b·λ + c·‖U‖ = instabilité cognitive, q(U) = 1+γ·‖U‖ = facteur de prudence contextuel, Rc(t) = capacité disponible. Propriétés : Rc↓ ⇒ coût↑, ‖Ṁ‖↑ ⇒ coût↑, q(U)↑ ⇒ coût↑. P161 GATE Python : EXEC si Coût ≤ Θ, PROTO si hors bornes, BLOCK si sur ∂D.","-- V5 formule fermée (testable) :
+-- Coût(A,t) = κ(A) · (1+‖Ṁ(t)‖) · q(U(t)) / Rc(t)
+-- où :
+--   κ(A) ≥ 0 : complexité intrinsèque de l'action
+--   ‖Ṁ(t)‖ = a(1-Σ(t)) + bλ(t) + c‖U(t)‖  (a,b,c > 0)
+--   q(U) = 1 + γ‖U‖  avec ‖U‖ = s + u + (1-c_user)
+--   Rc(t) > 0 : capacité disponible
+-- Θ(t,x) = m(x,t) / (k·q(U(t)))  (seuil admissible)
+-- P161 GATE :
+--   Coût(A,t) ≤ Θ → EXEC
+--   Coût(A,t) > Θ et x ∉ ∂D → PROTO (fractionnement/report)
+--   Coût(A,t) > Θ et x ∈ ∂D → BLOCK (inadmissible)
+-- Python: def cost(action, state): return KAPPA[action]*(1+dotM(state))*qU(state.U)/state.Rc","algo protocole ect math formalisation obsidure .txt (2026-06-25) — lignes 25902-25929, 27215",CANONICAL_CANDIDATE,"valeurs des paramètres a, b, c, γ, k (calibration empirique);table κ(A) pour les types d'actions (comment mesurer la complexité ?);preuve de monotonie : κ(A) ≥ 0 et Rc > 0 → coût > 0;forme de f définitive (la formule V5 est-elle la forme canonique finale ?)","CANONICAL_CANDIDATE. Coût_Canonique_P161 = formule fermée issue de V5. Toutes les variables sont définies et liées : κ (table actions), ‖Ṁ‖ = couplage Σ/λ/U (Lemme L2), q(U) = facteur humain. La formule est testable sur des données numériques (cf. Test A avec Σ=0.98, λ=0.2, etc.). Implémentation Python fournie (fonction cost). Lean-candidat : cost_positive. Cette formule ferme la chaîne D ⇒ Σ ⇒ Φ ⇒ P161 en donnant à P161 une forme calculable.","FORMALIZED_CANDIDATE (index); non execute, non prouve ici",index generated_at 2026-06-25 ; source primaire = .txt formalisation_math (lignes citees) non relu
+Marge_Securite_m,Marge de Sécurité m — Distance au Bord du Domaine,"Fonction de marge m(x,t) = min_i(-Ci(x)) qui mesure 'ce qu'il reste avant de violer le domaine'. m > 0 : strictement dans D. m = 0 : frontière (sens strict). La région de bord ∂D = {x ∈ D : m(x,t) ≤ m_crit} est le régime FORTE. Le seuil admissible P161 est construit via la marge : Θ(t,x) = m(x,t) / (k·q(U(t))). Avec ψ(c) = kc (linéaire), le lien coût-consommation devient : Δ(x,A,t) ≥ k·Coût(A,t). Forme V3 canonique : m(x,t) = min{-CE(x), -CR(x), -CΣ(x), -Cλ(x)}.","-- m(x,t) := min_i(-Ci(x)) = min{-CE(x), -CR(x), -CΣ(x), -Cλ(x)}
+--   -CE(x) = E(t) - E_min
+--   -CR(x) = Rc(t) - Rc_min
+--   -CΣ(x) = Σ(t) - Σ_min
+--   -Cλ(x) = λ_max - λ(t)
+-- Propriétés : m(x,t) > 0 ↔ x ∈ intérieur(D)
+-- Région de bord : ∂D = {x ∈ D : m(x,t) ≤ m_crit}
+-- Seuil P161 : Θ(t,x) = m(x,t) / (k · q(U(t)))
+-- Lien coût→consommation : Δ(x,A,t) ≥ k·Coût(A,t)
+-- Thm-F' : Coût(A,t) > m/k ⇒ Δ > m ⇒ m(U(x,A,t)) < 0 ⇒ x(t+) ∉ D
+-- Python: def margin(state) = min(E-E_MIN, Rc-RC_MIN, Sigma-SIGMA_MIN, LAMBDA_MAX-lambda)","algo protocole ect math formalisation obsidure .txt (2026-06-25) — lignes 24675-24716, 24748-24761, 25030-25113, 27212",CANONICAL_CANDIDATE,"valeurs numériques de E_min, Rc_min, Σ_min, λ_max, m_crit, k;choix de ψ définitive (linéaire kc est provisoire);définition de la fonction de consommation Δ(x,A,t) (quelle forme?)","CANONICAL_CANDIDATE. Marge_Securite = interface entre les contraintes de domaine et le seuil P161. Fonction de marge m = min des marges partielles sur E, Rc, Σ, λ. Implémentation Python fournie (fonction margin). Théorème clé (Thm-F'/V3) : dépassement de m/k ⇒ sortie de domaine — preuve directe via marge+consommation. Lean-candidat : margin_positive_iff_in_domain. Permet de dériver le seuil Θ sans l'axiomatiser.","FORMALIZED_CANDIDATE (index); non execute, non prouve ici",index generated_at 2026-06-25 ; source primaire = .txt formalisation_math (lignes citees) non relu
+Chantier_M4_P161,Chantier M4 — P161 : Calibration Énergétique Temporelle des Flux,"P161 — Loi de calibration énergétique temporelle des flux. Formulation canonique (v1 cano.docx) : 'Le coût énergétique d'une action dépend du moment, de l'état du système et de la dynamique en cours ; une même action peut être soutenable, coûteuse ou nocive selon la phase temporelle.' Formalisation doc : Coût(A,t) = f(M(t), Rc(t), Ṁ(t)). P161 ne dicte aucune décision — elle ajuste les conditions de possibilité des décisions. Méta-régulation transversale : module en temps réel l'intensité des optimisations autorisées, les seuils de tolérance des protocoles, le rythme décisionnel et l'interaction humain. Variables : A=action, t=temps, M(t)=état/mémoire interne, Rc(t)=ressources/capacité courante, Ṁ(t)=dynamique d'état, λ(t)=charge utilisateur, χ(t)=validité contexte. Trichotomie de statut : soutenable (Coût≤α), coûteuse (α<Coût<β), nocive (Coût≥β).","-- P161 (canon v1 cano.docx) :
+-- Coût(A, t) = f(M(t), Rc(t), Ṁ(t))  [doc-court]
+-- Coût(A, t) = f(M(t), Rc(t), Ṁ(t), Contexte_utilisateur(t))  [extension]
+-- Type : Coût : A × T × X → R≥0
+-- Admissible(A,t) ⟺ Coût(A,t) ≤ Θ(t,x(t))  (seuil admissible)
+-- Valide(A,t) ⟺ Coût(A,t) ≤ E(t) ∧ χ(t)=1 ∧ Σ(t) ≥ ε
+-- Trichotomie : soutenable si Coût≤α, coûteuse si α<Coût<β, nocive si Coût≥β
+-- Politique optimale : u(t) ∈ argmin_{u∈U} J(u;t) s.c. {x(t)∈D, Coût(t)≤B(t), K(t) respectée}
+-- Familles de preuves : P(structurel), A(admissibilité), T(trichotomie), D(dérive), R(robustesse)
+-- Thm-P161-1 : non-trivialité — ∃ A, t1≠t2 : Coût(A,t1,x(t1)) ≠ Coût(A,t2,x(t2))
+-- Thm-P161-2 : trichotomie — Statut(A,t) ∈ {soutenable, coûteuse, nocive} (partition si α<β)
+-- Thm-P161-3 : méta-régulation — Admissible(A,t) ⟺ Coût(A,t,x(t)) ≤ Θ(t,x(t))","algo protocole ect math formalisation obsidure .txt (2026-06-25) — lignes 22312-22334, 22421-22438, 22561-22576, 23110-23200, 23340-23630;v1 cano.docx (extrait canonique P161)",PROVISIONAL,"définition formelle de 'coût' d'une décision (quelle métrique ?);relation entre C(t) et l'énergie thermodynamique E_c(t) des preuves P76-P79;algorithme de politique optimale (quel solveur ?);formalisation de 'ambition' (comment la mesurer et la réduire ?);stabilisation de M1, M2, M3 avant de formaliser M4","PROVISIONAL — CHANTIER OUVERT (résoudre après M3, M1, M2). P161 est déjà référencé dans THEOREMES_LEAN4_TLA_BRUTS.md comme 'P161_energy_calibration : ∀ (t : Time) (E : Energy), calibrated E t ↔ |E t - E_ref| < ε'. Chantier M4 étend cette idée aux décisions sous contraintes budgétaires. Lien fort avec le scoring de gouvernance (L(x) Lyapunov) : coût C(t) ~ déséquilibre énergétique ΔE dans L(x). Lean-candidat micro-théorème : 'contrainte de coût → pas d'action magique'.","FORMALIZED_CANDIDATE (index); non execute, non prouve ici",index generated_at 2026-06-25 ; source primaire = .txt formalisation_math (lignes citees) non relu
+Lean_Pack_P161,Lean Pack P161 — Micro-Théorèmes LP-0 à LP-7,Ensemble de 8 micro-théorèmes Lean candidats pour formaliser P161. LP-0 : cost_positive (coût > 0 si Rc > 0). LP-1 : forte_boundary (m ≤ m_crit ⇒ BLOCK). LP-2 : soft_fraction (D1 ⇒ action fractionnée admissible). LP-3 : sigma_monotone (Σ↑ ⇒ coût↓). LP-4 : forced_action_causes_drift (action forcée hors A_adm ⇒ dérive à terme). LP-5 : cost_increases_at_boundary. LP-6 : hold_preserves_domain. LP-7 : theta_above_zero (Θ > 0 si m > 0 et Rc > 0).,"-- LP-0 : ∀ a x, x.Rc > 0 → cost a x > 0
+-- LP-1 : is_boundary x → decision = BLOCK
+-- LP-2 : drift_type x = D1 → ∃ k, fractioned_action_admissible x k
+-- LP-3 : sigma1 > sigma2 → cost a t sigma1 < cost a t sigma2
+-- LP-4 : ∀ policy, repeatedly_chooses_inadmissible policy → eventually_exits_domain policy
+-- LP-5 : m x ≤ m_crit → cost a x ≥ cost_boundary_min
+-- LP-6 : decision = HOLD → m (next_state x) ≥ m x
+-- LP-7 : m x > 0 → x.Rc > 0 → theta x > 0",algo protocole ect math formalisation obsidure .txt — lignes 32000-34000,PROVISIONAL,stabilisation de la formule Coût V5 avant de fixer LP-0;définition formelle de fractioned_action pour LP-2,"PROVISIONAL. LP-0 à LP-7 sont des micro-théorèmes candidats Lean, non encore rédigés en .lean. Priorité : LP-0 (cost_positive), LP-3 (sigma_monotone), LP-7 (theta_above_zero). LP-4 est le plus ambitieux (politique répétitive ⇒ sortie de domaine). Ne pas confondre avec les 57 preuves scellées du kernel.","FORMALIZED_CANDIDATE (index); non execute, non prouve ici",index generated_at 2026-06-25 ; source primaire = .txt formalisation_math (lignes citees) non relu
+P36,Quintuplet canonique,"(S, Φ, I, τ, L) — quintuplet d'état canonique",structure DomainState where score : Float; step : Nat → Nat; input : Nat; tau : Nat; level : Nat → Float,periphery/pepites_search_algo/P36__Quintuplet_detat_canonique_S_I_L.md,CANONICAL_CANDIDATE,définition formelle de Metrics dans la sandbox — Basic.lean est scellé,Statut À_PROUVER dans le registre. Structure esquissée dans P161. La sandbox périphérique utilise DomainState comme analogue.,"FORMALIZED_CANDIDATE (index); non execute, non prouve ici",index generated_at 2026-06-25 ; source primaire = .txt formalisation_math (lignes citees) non relu
+Quintuplet_Formel_O,"Quintuplet Formel O = (S, Φ, I, τ, L) avec Axiomes A1-A5","Axiomatisation formelle complète du système Obsidia. O = (S, Φ, I, τ, L) : S = espace des états, Φ : S→S = transformation, I = {I₁,...,Iₖ} invariants booléens (Iᵢ:S→{0,1}), τ = contrainte temporelle minimale, L : S→ℝ≥0 = fonction d'instabilité. Axiomes : A1) S non vide et Φ bien défini, A2) I fermé par Φ (si Iᵢ(s)=1 alors Iᵢ(Φ(s))=1), A3) L(Φ(s)) ≤ L(s) ∀s (dissipativité), A4) contrainte temporelle : elapsed ≥ τ avant toute action ACT, A5) L(s)=0 ⟺ s est point fixe stable. Dynamique : s_{n+1} = Φ(s_n).","-- O = (S, Φ, I, τ, L)
+-- A1 : S ≠ ∅, Φ : S → S
+-- A2 : ∀ i, s : Iᵢ(s) = 1 → Iᵢ(Φ(s)) = 1  (invariants conservés)
+-- A3 : ∀ s : L(Φ(s)) ≤ L(s)  (dissipativité)
+-- A4 : ∀ s : elapsed(s) < τ → decision(s) ≠ ACT
+-- A5 : ∀ s : L(s) = 0 ↔ Φ(s) = s  (point fixe stable)
+-- Dynamique : s_{n+1} = Φ(s_n)",algo protocole ect math formalisation obsidure .txt — lignes 40014-40800,CANONICAL_CANDIDATE,preuve de A3 (dépend de la définition concrète de Φ et L);choix du nombre k d'invariants,CANONICAL_CANDIDATE. Axiomatisation formelle du système. A3 = P107 reformulé. A2 = filtrage d'invariants. A4 = verrou temporel X-108. A5 = définition des points fixes. Base pour tous les théorèmes T1-T6.,"FORMALIZED_CANDIDATE (index); non execute, non prouve ici",index generated_at 2026-06-25 ; source primaire = .txt formalisation_math (lignes citees) non relu
+F20B,(non trouve dans MATH_MEMORY_INDEX),,,,NOT_FOUND_IN_INDEX,,hits disque = faux positifs (ex. AppData Facebook.InstagramBeta); qualification restante,MISSING_SOURCE,—

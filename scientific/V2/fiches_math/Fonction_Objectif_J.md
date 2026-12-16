@@ -1,0 +1,41 @@
+# Fonction_Objectif_J — Fonction Objectif J — Bénéfice moins Prix moins Risque
+
+- **type** : algorithm
+- **status_index** : PROVISIONAL
+- **groupe** : PROVISOIRE
+- **expression_formelle_index** :
+```
+-- J(A,t) = B(A,t) - η·Coût(A,t) - ρ·R(A,t)
+--   B(A,t) : bénéfice (mission, utilité, progrès)
+--   Coût(A,t) : coût énergétique (P161, formule V5)
+--   R(A,t) : risque (P(dérive | A, état))
+--   η, ρ ≥ 0 : poids (peuvent dépendre de t)
+-- Loi de décision : A*(t) ∈ argmax_{A ∈ A_adm(t)} J(A,t)
+-- Ensemble admissible : A_adm(t) = {A ∈ A : Admissible(A,t)}
+-- Admissible(A,t) ⟺ Coût(A,t) ≤ Θ(t,x(t))
+-- Lemme M4-4 : ∀ politique qui choisit A ∉ A_adm(t) répétitivement ⇒ sortie de domaine à terme
+```
+- **expression_source_latex** : NON_FOURNI_PAR_SOURCE
+- **definition** : Forme générale de la fonction objectif d'Obsidia : J(A,t) = B(A,t) - η·Coût(A,t) - ρ·R(A,t) où B = bénéfice (mission, utilité, progrès), Coût = coût énergétique (P161), R = risque (probabilité de dérive, instabilité, casse structurelle), η,ρ ≥ 0 = poids (peuvent dépendre du temps). Loi de décision canonique : A*(t) ∈ argmax_{A ∈ A_adm(t)} J(A,t). C'est-à-dire : parmi les actions admissibles (Coût ≤ Θ), choisir celle qui maximise le bénéfice net ajusté du risque.
+- **signature_lean** : NON_FOURNI_PAR_SOURCE
+- **code_source** : NON_FOURNI_PAR_SOURCE
+- **variables** : Cout_Canonique_P161;Chantier_M4_P161;Marge_Securite_m;AVDR
+- **hypotheses** : NON_FOURNI_PAR_SOURCE
+- **contraintes** : NON_FOURNI_PAR_SOURCE
+- **domaine** : MATH_RESEARCH;OBSIDURE
+- **statut_source** : NON_FOURNI_PAR_SOURCE
+- **bloc_principal** : NON_FOURNI_PAR_SOURCE
+- **dependances_manquantes** : définition formelle de B(A,t) (comment mesurer le bénéfice ?) | définition formelle de R(A,t) (probabilité de dérive ? calcul ?) | valeurs de η, ρ (fixes ou adaptatifs ?) | algorithme pour résoudre argmax dans A_adm(t) (tractabilité ?)
+- **source_declaree** : algo protocole ect math formalisation obsidure .txt (2026-06-25) — lignes 26833-26882
+- **source_resolue** : NON
+- **source_locale** : NON_FOURNI_PAR_SOURCE
+- **source_sha256** : NON_FOURNI_PAR_SOURCE
+- **index_sha256** : 1e03d58122962cfc969fe26d514aa6b6ecf5abb48b0e2f9b8c176933783bc937
+- **index_generated_at** : 2026-06-25
+- **index_source_root** : C:\Users\User\Desktop\formalisation_math
+- **relations** : P161
+- **implementation_lean** : NON
+- **consommateurs_declares** : OBSIDURE;MATH_RESEARCH;OBSIDURE
+- **niveau_preuve** : SYMBOLIQUE_SANS_PREUVE
+- **utilisable_preuve** : False
+- **notes** : PROVISIONAL. Fonction_Objectif_J = forme générale de la décision optimale sous contrainte P161. Ne prescrit pas les valeurs de B, η, ρ, R — définit la structure. Lien direct avec P161 : admissibilité = filtre primaire, J = critère secondaire parmi les actions admissibles. Lemme M4-4 (Clay style) : violer répétitivement l'admissibilité ⇒ dérive à terme. NE PAS confondre J avec un score de gain simple — le terme de risque R est distinct du coût P161.

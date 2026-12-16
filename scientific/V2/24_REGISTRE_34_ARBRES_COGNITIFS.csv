@@ -1,0 +1,35 @@
+﻿id,name,folder,family,non_decision,needs_human_validation,in_variant_0b9af809,diff_variant,sha_main,statut
+01,Arbre de l’Humain,ARBRE_01__Arbre_de_l_Humain,I_FONDAMENTAUX,True,False,True,False,766d2e4a8c32,DOCUMENTE_CANON_(nom/famille/dossier) ; noeuds/aretes NON trouves ici
+02,Arbre de la Conscience,ARBRE_02__Arbre_de_la_Conscience,I_FONDAMENTAUX,True,False,True,False,766d2e4a8c32,DOCUMENTE_CANON_(nom/famille/dossier) ; noeuds/aretes NON trouves ici
+03,Arbre de la Perception,ARBRE_03__Arbre_de_la_Perception,I_FONDAMENTAUX,True,False,True,False,766d2e4a8c32,DOCUMENTE_CANON_(nom/famille/dossier) ; noeuds/aretes NON trouves ici
+04,Arbre du Sens,ARBRE_04__Arbre_du_Sens,I_FONDAMENTAUX,True,False,True,False,766d2e4a8c32,DOCUMENTE_CANON_(nom/famille/dossier) ; noeuds/aretes NON trouves ici
+05,Arbre de l’Identité,ARBRE_05__Arbre_de_l_Identite,I_FONDAMENTAUX,True,False,True,False,766d2e4a8c32,DOCUMENTE_CANON_(nom/famille/dossier) ; noeuds/aretes NON trouves ici
+06,Arbre de la Compréhension,ARBRE_06__Arbre_de_la_Comprehension,II_COGNITIFS,True,False,True,False,766d2e4a8c32,DOCUMENTE_CANON_(nom/famille/dossier) ; noeuds/aretes NON trouves ici
+07,Arbre de l’Organisation,ARBRE_07__Arbre_de_l_Organisation,II_COGNITIFS,True,False,True,False,766d2e4a8c32,DOCUMENTE_CANON_(nom/famille/dossier) ; noeuds/aretes NON trouves ici
+08,Arbre de la Pensée,ARBRE_08__Arbre_de_la_Pensee,II_COGNITIFS,True,False,True,False,766d2e4a8c32,DOCUMENTE_CANON_(nom/famille/dossier) ; noeuds/aretes NON trouves ici
+09,Arbre de l’Intelligence,ARBRE_09__Arbre_de_l_Intelligence,II_COGNITIFS,True,False,True,False,766d2e4a8c32,DOCUMENTE_CANON_(nom/famille/dossier) ; noeuds/aretes NON trouves ici
+10,Arbre du Langage,ARBRE_10__Arbre_du_Langage,II_COGNITIFS,True,False,True,False,766d2e4a8c32,DOCUMENTE_CANON_(nom/famille/dossier) ; noeuds/aretes NON trouves ici
+11,Arbre de la Science,ARBRE_11__Arbre_de_la_Science,III_CONNAISSANCE,True,False,True,False,766d2e4a8c32,DOCUMENTE_CANON_(nom/famille/dossier) ; noeuds/aretes NON trouves ici
+12,Arbre de la Technique,ARBRE_12__Arbre_de_la_Technique,III_CONNAISSANCE,True,False,True,False,766d2e4a8c32,DOCUMENTE_CANON_(nom/famille/dossier) ; noeuds/aretes NON trouves ici
+13,Arbre de l’Art,ARBRE_13__Arbre_de_l_Art,III_CONNAISSANCE,True,False,True,False,766d2e4a8c32,DOCUMENTE_CANON_(nom/famille/dossier) ; noeuds/aretes NON trouves ici
+14,Arbre de la Philosophie,ARBRE_14__Arbre_de_la_Philosophie,III_CONNAISSANCE,True,False,True,False,766d2e4a8c32,DOCUMENTE_CANON_(nom/famille/dossier) ; noeuds/aretes NON trouves ici
+15,Arbre de la Spiritualité,ARBRE_15__Arbre_de_la_Spiritualite,III_CONNAISSANCE,True,False,True,False,766d2e4a8c32,DOCUMENTE_CANON_(nom/famille/dossier) ; noeuds/aretes NON trouves ici
+16,Arbre de la Relation,ARBRE_16__Arbre_de_la_Relation,IV_RELATIONNELS_SOCIAUX,True,False,True,False,766d2e4a8c32,DOCUMENTE_CANON_(nom/famille/dossier) ; noeuds/aretes NON trouves ici
+17,Arbre du Collectif,ARBRE_17__Arbre_du_Collectif,IV_RELATIONNELS_SOCIAUX,True,False,True,False,766d2e4a8c32,DOCUMENTE_CANON_(nom/famille/dossier) ; noeuds/aretes NON trouves ici
+18,Arbre de la Transmission,ARBRE_18__Arbre_de_la_Transmission,IV_RELATIONNELS_SOCIAUX,True,False,True,False,766d2e4a8c32,DOCUMENTE_CANON_(nom/famille/dossier) ; noeuds/aretes NON trouves ici
+19,Arbre de la Culture,ARBRE_19__Arbre_de_la_Culture,IV_RELATIONNELS_SOCIAUX,True,False,True,False,766d2e4a8c32,DOCUMENTE_CANON_(nom/famille/dossier) ; noeuds/aretes NON trouves ici
+20,Arbre de l’Action,ARBRE_20__Arbre_de_l_Action,V_ACTION_TRANSFORMATION,True,False,True,False,766d2e4a8c32,DOCUMENTE_CANON_(nom/famille/dossier) ; noeuds/aretes NON trouves ici
+21,Arbre de la Création,ARBRE_21__Arbre_de_la_Creation,V_ACTION_TRANSFORMATION,True,False,True,False,766d2e4a8c32,DOCUMENTE_CANON_(nom/famille/dossier) ; noeuds/aretes NON trouves ici
+22,Arbre de la Transformation,ARBRE_22__Arbre_de_la_Transformation,V_ACTION_TRANSFORMATION,True,False,True,False,766d2e4a8c32,DOCUMENTE_CANON_(nom/famille/dossier) ; noeuds/aretes NON trouves ici
+23,Arbre du Temps,ARBRE_23__Arbre_du_Temps,VI_TEMPORELS_MEMORIELS,True,False,True,False,766d2e4a8c32,DOCUMENTE_CANON_(nom/famille/dossier) ; noeuds/aretes NON trouves ici
+24,Arbre de la Mémoire,ARBRE_24__Arbre_de_la_Memoire,VI_TEMPORELS_MEMORIELS,True,False,True,False,766d2e4a8c32,DOCUMENTE_CANON_(nom/famille/dossier) ; noeuds/aretes NON trouves ici
+25,Arbre de l’Histoire,ARBRE_25__Arbre_de_l_Histoire,VI_TEMPORELS_MEMORIELS,True,False,True,False,766d2e4a8c32,DOCUMENTE_CANON_(nom/famille/dossier) ; noeuds/aretes NON trouves ici
+26,Arbre de la Cohérence,ARBRE_26__Arbre_de_la_Coherence,VII_META_STRUCTURELS,True,False,True,False,766d2e4a8c32,DOCUMENTE_CANON_(nom/famille/dossier) ; noeuds/aretes NON trouves ici
+27,Arbre de la Vérité,ARBRE_27__Arbre_de_la_Verite,VII_META_STRUCTURELS,True,False,True,False,766d2e4a8c32,DOCUMENTE_CANON_(nom/famille/dossier) ; noeuds/aretes NON trouves ici
+28,Arbre de la Valeur,ARBRE_28__Arbre_de_la_Valeur,VII_META_STRUCTURELS,True,False,True,False,766d2e4a8c32,DOCUMENTE_CANON_(nom/famille/dossier) ; noeuds/aretes NON trouves ici
+29,Arbre de la Finalité,ARBRE_29__Arbre_de_la_Finalite,VII_META_STRUCTURELS,True,False,True,False,766d2e4a8c32,DOCUMENTE_CANON_(nom/famille/dossier) ; noeuds/aretes NON trouves ici
+30,Arbre Cognitif Global,ARBRE_30__Arbre_Cognitif_Global,VIII_OBSIDIA_AGI,True,False,True,False,766d2e4a8c32,DOCUMENTE_CANON_(nom/famille/dossier) ; noeuds/aretes NON trouves ici
+31,Arbre des Flux,ARBRE_31__Arbre_des_Flux,VIII_OBSIDIA_AGI,True,False,True,False,766d2e4a8c32,DOCUMENTE_CANON_(nom/famille/dossier) ; noeuds/aretes NON trouves ici
+32,Arbre des Connexions,ARBRE_32__Arbre_des_Connexions,VIII_OBSIDIA_AGI,True,False,True,False,766d2e4a8c32,DOCUMENTE_CANON_(nom/famille/dossier) ; noeuds/aretes NON trouves ici
+33,Arbre de l’Optimisation,ARBRE_33__Arbre_de_l_Optimisation,VIII_OBSIDIA_AGI,True,False,True,False,766d2e4a8c32,DOCUMENTE_CANON_(nom/famille/dossier) ; noeuds/aretes NON trouves ici
+34,Arbre de la Stabilité,ARBRE_34__Arbre_de_la_Stabilite,VIII_OBSIDIA_AGI,True,False,True,False,766d2e4a8c32,DOCUMENTE_CANON_(nom/famille/dossier) ; noeuds/aretes NON trouves ici

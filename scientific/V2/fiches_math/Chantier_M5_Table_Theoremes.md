@@ -1,0 +1,41 @@
+# Chantier_M5_Table_Theoremes — Chantier M5 — Table des Théorèmes Cibles (Liste, Pas Preuves)
+
+- **type** : open_problem
+- **status_index** : PROVISIONAL
+- **groupe** : PROVISOIRE
+- **expression_formelle_index** :
+```
+-- Table_Theoremes M5 = {T_i : (énoncé, chantier_associé, Lean_candidat)}
+-- ∣Table_M5∣ ≤ 10 dans V0
+-- Types d'énoncés :
+-- (1) Stabilité : 'Σ reste bornée dans D sous action A'
+-- (2) Impossibilité : 'Obsidia ne peut pas produire réponse magique (coût=0)'
+-- (3) Garantie : 'AVDR_Light assure au moins N vérifications avant sortie'
+-- (4) Invariant : 'Φ reste structuré si Σ > seuil_min'
+-- (5) Dérive : 'dérive destructive détectable avant t_max'
+-- Lean-candidats prioritaires : micro-théorèmes issus des cartes-contrats
+```
+- **expression_source_latex** : NON_FOURNI_PAR_SOURCE
+- **definition** : Chantier méta-mathématique : constituer une bibliothèque finie de théorèmes cibles pour Obsidia. Énoncés visés (style) : 'stabilité sous conditions X', 'impossibilité de comportement Y', 'garantie minimale Z'. Ces énoncés ne sont PAS des preuves — seulement la liste des propriétés qu'Obsidia devrait satisfaire une fois formalisée. Chaque énoncé doit être associé à M1–M4 et marqué comme Lean-candidat ou non. Résultat : 'une table des théorèmes, pas une thèse'. Maximum 10 énoncés dans un premier temps.
+- **signature_lean** : NON_FOURNI_PAR_SOURCE
+- **code_source** : NON_FOURNI_PAR_SOURCE
+- **variables** : Chantier_M1_Sigma_t;Chantier_M2_Phi_t;Chantier_M3_Domaine_Admissible;Chantier_M4_P161
+- **hypotheses** : NON_FOURNI_PAR_SOURCE
+- **contraintes** : NON_FOURNI_PAR_SOURCE
+- **domaine** : MATH_RESEARCH;OBSIDURE;LEAN_TLA_PROOF
+- **statut_source** : NON_FOURNI_PAR_SOURCE
+- **bloc_principal** : NON_FOURNI_PAR_SOURCE
+- **dependances_manquantes** : stabilisation de M1–M4 avant de rédiger les énoncés définitifs | sélection des 10 énoncés prioritaires (critère : falsifiables + Lean-candidats) | association formelle entre chaque énoncé et son chantier source | processus de validation des énoncés (AVDR appliqué aux théorèmes ?)
+- **source_declaree** : algo protocole ect math formalisation obsidure .txt (2026-06-25) — lignes 22336-22344, 22440-22448, 22578-22588, 22671-22681
+- **source_resolue** : NON
+- **source_locale** : NON_FOURNI_PAR_SOURCE
+- **source_sha256** : NON_FOURNI_PAR_SOURCE
+- **index_sha256** : 1e03d58122962cfc969fe26d514aa6b6ecf5abb48b0e2f9b8c176933783bc937
+- **index_generated_at** : 2026-06-25
+- **index_source_root** : C:\Users\User\Desktop\formalisation_math
+- **relations** : AVDR_Light
+- **implementation_lean** : NON
+- **consommateurs_declares** : AUCUN;MATH_RESEARCH;OBSIDURE;LEAN_TLA_PROOF
+- **niveau_preuve** : SYMBOLIQUE_SANS_PREUVE
+- **utilisable_preuve** : False
+- **notes** : PROVISIONAL — CHANTIER OUVERT (dernier dans l'ordre canonique). M5 = table des théorèmes cibles, pas leur démonstration. Sans cette liste, on 'prouve dans le vide'. Résolution : M3 → M1 → M2 → M4 → M5. Lean-candidats identifiés dans M1–M4 : 'monotonicité Σ', 'composition traductions stable', 'condition sortie ⇒ type dérive', 'contrainte coût → pas de magie'. Ces micro-théorèmes sont les graines de M5.

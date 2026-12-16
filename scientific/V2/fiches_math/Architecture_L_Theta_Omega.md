@@ -1,0 +1,41 @@
+# Architecture_L_Theta_Omega — Architecture (L, Θ, Ω) — Espace des Lois, Théories et Invariants
+
+- **type** : structure
+- **status_index** : PROVISIONAL
+- **groupe** : PROVISOIRE
+- **expression_formelle_index** :
+```
+-- L = {λ : lois individuelles}
+-- Θ = {θ = {λ₁,...,λₖ} : théories}
+-- Ω = {ω = (I,m) : états observés}
+-- JΘ : Θ → Ω  (projection)
+-- RΘ : Θ → Θ  (renormalisation = G∘JΘ∘TΘ)
+-- ≻ : ordre partiel sur Θ (gouvernance)
+-- D : Θ → Θ  (découverte)
+-- X : Ω → Ω, Y : Θ → Θ, Z : L → L  (champs dynamiques)
+-- Couplage : λ → θ={λᵢ} → ω=JΘ(θ)
+```
+- **expression_source_latex** : NON_FOURNI_PAR_SOURCE
+- **definition** : Structure mathématique triplement couplée (L, Θ, Ω) : L = espace des lois individuelles {λ₁,...,λₖ}, Θ = espace des théories θ={λ₁,...,λₖ} (ensembles de lois), Ω = espace des invariants observés. Opérateurs : JΘ:Θ→Ω (projection théorie→invariants), RΘ:Θ→Θ (renormalisation), ≻ = ordre de gouvernance sur Θ, D:Θ→Θ (découverte de nouvelles théories), X/Y/Z = champs dynamiques sur Ω/Θ/L. Structure complète : (L, Θ, Ω, JΘ, RΘ, ℓ, ≻, D, X, Y, Z).
+- **signature_lean** : NON_FOURNI_PAR_SOURCE
+- **code_source** : NON_FOURNI_PAR_SOURCE
+- **variables** : Espace_Invariants_Omega;Renormalisation_Theories;Machine_Decouverte_Lois
+- **hypotheses** : NON_FOURNI_PAR_SOURCE
+- **contraintes** : NON_FOURNI_PAR_SOURCE
+- **domaine** : MATH_RESEARCH;OBSIDURE
+- **statut_source** : NON_FOURNI_PAR_SOURCE
+- **bloc_principal** : NON_FOURNI_PAR_SOURCE
+- **dependances_manquantes** : définition formelle de ≻ | type concret pour λ (qu'est-ce qu'une loi ?) | relation entre D et la découverte empirique
+- **source_declaree** : algo protocole ect math formalisation obsidure .txt — lignes 42800-43800
+- **source_resolue** : NON
+- **source_locale** : NON_FOURNI_PAR_SOURCE
+- **source_sha256** : NON_FOURNI_PAR_SOURCE
+- **index_sha256** : 1e03d58122962cfc969fe26d514aa6b6ecf5abb48b0e2f9b8c176933783bc937
+- **index_generated_at** : 2026-06-25
+- **index_source_root** : C:\Users\User\Desktop\formalisation_math
+- **relations** : NON_FOURNI_PAR_SOURCE
+- **implementation_lean** : NON
+- **consommateurs_declares** : AUCUN;MATH_RESEARCH;OBSIDURE
+- **niveau_preuve** : SYMBOLIQUE_SANS_PREUVE
+- **utilisable_preuve** : False
+- **notes** : PROVISIONAL. Architecture de haut niveau — vue 'cosmique' du moteur. L/Θ/Ω forment une hiérarchie : lois → théories → observations. Structure conceptuelle, pas encore implémentée concrètement. Lien avec la machine de découverte scientifique.

@@ -1,0 +1,733 @@
+{
+ "archive": "OBSIDIA_PATRIMOINE_SCIENTIFIQUE_PRE_X138_V2_AUDIT_GPT.zip",
+ "cible": "AUDIT_GPT",
+ "nb_fichiers": 181,
+ "invariants": "FREEZE=HOLD;RELEASE=HOLD;KX108_AUTHORITY=UNCHANGED;CANONICAL_PROMOTION=FALSE;NO_PUSH;NO_PUBLICATION;NO_EXTERNAL_SEND",
+ "note": "la clôture documentaire ne vaut pas validation scientifique extérieure",
+ "files": {
+  "00_ETAT_ART_PRE_X138_INTEGRAL.md": {
+   "bytes": 6411,
+   "sha256": "c1d1dfa945a3ca974b9290c6a061f664b5b8e37dc4818adf29905e2b5398adf0"
+  },
+  "01_REGISTRE_92_CATEGORIES.csv": {
+   "bytes": 15646,
+   "sha256": "516218a8b3c73898d855b206b0addd4351ccb25ee6d16df931ab6acbd88a26a1"
+  },
+  "02_DICTIONNAIRE_EXHAUSTIF_METRIQUES.csv": {
+   "bytes": 161820,
+   "sha256": "c131382915830cf444f90812d35d6e7a06d211fde207f6ff6697042e3317b2b4"
+  },
+  "03_REGISTRE_FORMULES_MATHEMATIQUES.csv": {
+   "bytes": 140254,
+   "sha256": "6c6ddae2439a7030f8775842bc893e596b9254062452561adaed9e26febb1d90"
+  },
+  "04_ALGORITHMES_ET_METHODES.csv": {
+   "bytes": 4519791,
+   "sha256": "6d75f4ffb461bef5ec9ef485b685465777ee2a91196ca84f6926e3ac2a09785a"
+  },
+  "05_FAMILLES_ET_SOUS_FAMILLES.csv": {
+   "bytes": 4400,
+   "sha256": "70cb2ed6fa4bd201c456a3dde417b8dc3430e85f127b1b97d73074675dbcd27e"
+  },
+  "06_PRODUITS_CROISES_AB_ABC.csv": {
+   "bytes": 29351,
+   "sha256": "9bccd2a490dd484a9705ef7a830128623de5bf2fca8e77de7d5645d1649f42cf"
+  },
+  "07_MATRICES_ET_CELLULES.csv": {
+   "bytes": 72070,
+   "sha256": "9f9c15a7fc9d22a3818d2e3f74b9ee8e4b2dadc5bf17627a75619d0e6b6e2677"
+  },
+  "08_GRAPHES_AST_TOPOLOGIES.csv": {
+   "bytes": 117020,
+   "sha256": "85daa9b205ac22c6ed2ec60d03ca6cbb6388db386b42ee37ad30db09ccfacc81"
+  },
+  "09_ORACLES_ET_CONTRATS.csv": {
+   "bytes": 251093,
+   "sha256": "3fafaa8b5131774064be20216633a9cdacd72761648c9a268289788c8961eea1"
+  },
+  "10_PRODUCTEURS_CONSOMMATEURS_IO.csv": {
+   "bytes": 48340,
+   "sha256": "72cded5c4d528e856193bfcb11de6644583fddfc49e29d922dc1c017004a20c5"
+  },
+  "11_METRIQUES_DIFFERENTIELLES.csv": {
+   "bytes": 1565057,
+   "sha256": "619349faaa477695c077750c548645019e26e227c0ef64f27f6059759b0c88b9"
+  },
+  "12_APPRENTISSAGE_ET_TRANSFERT.csv": {
+   "bytes": 419503,
+   "sha256": "ffe31a2a34ad5ed6c53d9a60de0f02778f203f25dbc0cf5633d72af77c0c1e17"
+  },
+  "13_CAMPAGNES_EXPERIMENTALES.csv": {
+   "bytes": 14741,
+   "sha256": "099d0706b94fb0fab8477048ba0aa5a6afa11e9d1b56891acaae318577aaa912"
+  },
+  "14_CHRONOLOGIE_SCIENTIFIQUE.csv": {
+   "bytes": 8830,
+   "sha256": "56b5d78285f955273e93024de99d40aad12aee4a19be4bac91e60c70112fa99c"
+  },
+  "15_MATRICE_GENERATIONS_CATEGORIES.csv": {
+   "bytes": 44957,
+   "sha256": "93dd5cdac20d3fabc7849ddb4ad39a265507fbe2b8c8da795fd26aeb91605b56"
+  },
+  "16_PREUVES_ET_REPRODUCTIBILITE.csv": {
+   "bytes": 1312,
+   "sha256": "b75a55f46d38184d3e4aa3b2fce8c49f5e336c1465cbc2a74ad1f7a3566727e2"
+  },
+  "17_INCOHERENCES_ET_RESOLUTIONS.csv": {
+   "bytes": 1931,
+   "sha256": "f79315078c658b42900f7d14caafc4403a9d3e873d51d654ee209dd0a61847a4"
+  },
+  "18_PATRIMOINE_NON_RETROUVE.csv": {
+   "bytes": 1284,
+   "sha256": "5e7fce5513757b347558eb7fc661d0af1e58dffea438b4b8b168041b94f7641c"
+  },
+  "19_PROVENANCE_ET_EMPREINTES.csv": {
+   "bytes": 3407446,
+   "sha256": "91d1ea96ba88b51d38748752d15e8d1c92c8e9924a77b1e854dd272aaf3ade94"
+  },
+  "20_ATLAS_SCIENTIFIQUE_PRE_X138.html": {
+   "bytes": 15716366,
+   "sha256": "3a75edb0b1709824ea7307ea48b678597bccadbc0e44ed839504957255bd8f8e"
+  },
+  "21_RAPPORT_CONTRADICTOIRE.md": {
+   "bytes": 1331,
+   "sha256": "668c8e0dfc63f68d693e1446d052f88d6e244ffce3b0a406dd3431757692953c"
+  },
+  "22_LIMITES_ET_AFFIRMATIONS_AUTORISEES.md": {
+   "bytes": 2047,
+   "sha256": "302037e2834c1a617ba5db4efffc5ca811a7551d8c08659197b759f6e6a3b330"
+  },
+  "23_MANIFEST_SHA256.json": {
+   "bytes": 3853,
+   "sha256": "93381cf24cf25b996cae76c80d7b4cd46d4c9b23bf73de2f947fe0fafa966810"
+  },
+  "24_REGISTRE_34_ARBRES_COGNITIFS.csv": {
+   "bytes": 6225,
+   "sha256": "532369b258bbe4203332380c11146e1793dc64417377640ed3258a74a0dd2be0"
+  },
+  "25_MEMOIRE_MATHEMATIQUE_NATIVE.csv": {
+   "bytes": 228494,
+   "sha256": "97150203faad4999edafec8fd70c18948fca84319cb74019c15154955a93c62a"
+  },
+  "26_FORMULES_P107_P161_F20B.csv": {
+   "bytes": 18126,
+   "sha256": "a257ea3bc5f0209f51965e4f66cd01a8465857f5908c191867104988abfaed8f"
+  },
+  "27_RELATIONS_INTER_OBJETS.csv": {
+   "bytes": 6395,
+   "sha256": "e877793f6eeb28b6b64503645f08f37e3f5eb30d7e42cc0bed496a1c3e3e98a4"
+  },
+  "28_GRAPHE_GENEALOGIQUE.json": {
+   "bytes": 45126,
+   "sha256": "570592cb88f2b31d7aa8d034f2b73c59b0c2f626f341d629b3d1714d86fb10e9"
+  },
+  "29_COMPOSITIONS_ET_CARDINALITES.csv": {
+   "bytes": 4533,
+   "sha256": "f2d10c83baeab5d18013944e7f56b43150ef662155b7dec805bc6eda694913fc"
+  },
+  "30_MATRICE_PREUVES_PAR_MECANISME.csv": {
+   "bytes": 413,
+   "sha256": "47c3360ab9450de0ee45c1cdcb0033f6e45974781bfc6f92abd6341c4aa4948a"
+  },
+  "31_DEDUPLICATION_SCIENTIFIQUE.csv": {
+   "bytes": 907807,
+   "sha256": "6e141921158f084584d5297ce9d004c2ae4627fb1fc952abcd05214af55291cf"
+  },
+  "32_FRONTIERE_HISTORIQUE_X138.csv": {
+   "bytes": 143,
+   "sha256": "ef405dc262fd08fbeee55d06995581959fff89ffdf6ac7574348a0a1d78bdfd0"
+  },
+  "33_DELTA_MISSION2_V1_V2.md": {
+   "bytes": 1774,
+   "sha256": "205c4b825682fd231d1f4a3ac9a04a034acf8b5122066ce869f0192180560468"
+  },
+  "34_ATLAS_PATRIMOINE_SCIENTIFIQUE.html": {
+   "bytes": 342566,
+   "sha256": "6f8a1accf74d7c76c77c1dbbf9cdc5bc5674374ed68d78d98bcb460bbdd30bcc"
+  },
+  "35_SOURCES_MANQUANTES_QUALIFIEES.csv": {
+   "bytes": 34614,
+   "sha256": "e9d40b249f542f692711cab6e042c4632c7c13f84b06d4e75c17cad3833433ba"
+  },
+  "36_FAMILLES_LINGUISTIQUES_F10.csv": {
+   "bytes": 4092,
+   "sha256": "2a4c6b7c3c1990610004bcd3013dc33ac6a08508e63f49304a4a3d5d225ad169"
+  },
+  "37_COMPOSITIONS_CROISEES_NATIF.csv": {
+   "bytes": 2200,
+   "sha256": "644d5849462c5a219f6889b21705afb4c8a7cfd631b56b0d0d6b98501056c416"
+  },
+  "38_ARBRES_34_CONTENU_REEL.csv": {
+   "bytes": 13784,
+   "sha256": "557867fdc0985dde7584d6f95a7e7e498f28841439bd770e5ca496a3c7fbc58f"
+  },
+  "39_DIFF_JSON_ARBRES_34.md": {
+   "bytes": 1633,
+   "sha256": "f78a11b9e8ff56b07f6fa40be31a6ac7d1b0cd84185158c80dce0cc418f74bf9"
+  },
+  "40_MEMOIRE_MATH_134_FICHES.csv": {
+   "bytes": 244318,
+   "sha256": "0eba35190c5a5bf7695518ab011428b901a868297fe2502cd3f7939ac08fa529"
+  },
+  "41_ARBRES_RUNTIME_COMPLEMENT.md": {
+   "bytes": 2722,
+   "sha256": "4b651bf5d7af9f0b13d705f361cb62f1dd0c6000621148495087b8d64eb7fd9a"
+  },
+  "42_ANOMALIES_RUNTIME_QUALIFIEES.md": {
+   "bytes": 1512,
+   "sha256": "e513718077fe2b5ae79a9b746d6065381460311c3e8fd342a77818242f45c2ef"
+  },
+  "43_RAPPORT_CONTRADICTOIRE_V2.md": {
+   "bytes": 862,
+   "sha256": "76784dd9607054b1d5380e67727bf1a5e418bcd11320a86bcc5d2ab338bad587"
+  },
+  "45_CONCORDANCE_V2.csv": {
+   "bytes": 1099,
+   "sha256": "8ad6a38433a8c6acd04f86564625f209593c4e591d95985f146dc9032ba501e4"
+  },
+  "_columns.csv": {
+   "bytes": 102927,
+   "sha256": "c973be5f6b48f4e44082fb1e178f73e1617af5c2692ca696776a00133acfe0d8"
+  },
+  "_hdr_inventory.csv": {
+   "bytes": 600207,
+   "sha256": "570ce8181b3c5a56b706a768b5da390a9475eb2d01c7e1bdf05b70c0638076f0"
+  },
+  "fiches_math/ACP.md": {
+   "bytes": 2765,
+   "sha256": "9b5f6c06e5d91a07f07e440c049678075e301b1bd50c67744bb91261cdc68d9a"
+  },
+  "fiches_math/ADN_energetique.md": {
+   "bytes": 2187,
+   "sha256": "57ee5966f955514f19cc8ba7a8b3af1f4e959e5a46122ee50960726ed9804768"
+  },
+  "fiches_math/ARS.md": {
+   "bytes": 2806,
+   "sha256": "57d5664810d0468db061da16ceff9f65e10c2f1799937c52d7bd000916b20f16"
+  },
+  "fiches_math/AVDR.md": {
+   "bytes": 3117,
+   "sha256": "3cbf018d30ab379ca60404cfca591d023454d921697f119b4c670d67638e80e9"
+  },
+  "fiches_math/AVDR_Light.md": {
+   "bytes": 2936,
+   "sha256": "086dce5ec651056a910f8ab9f2bc2eecadd09c18cf9834c6c077150b65dd72f7"
+  },
+  "fiches_math/Agents_Types_Obsidia.md": {
+   "bytes": 3564,
+   "sha256": "b28f8b0a7dce02a997566030e1e755fb6687de8c40dbdc8354a4b84e5ea96aeb"
+  },
+  "fiches_math/Algorithme_Balance.md": {
+   "bytes": 3793,
+   "sha256": "c37977ba6b8ba9c202f5da2d31c32bca54794ef805d57b99fddb792f71dd9efc"
+  },
+  "fiches_math/Architecture_DualLayer.md": {
+   "bytes": 2390,
+   "sha256": "1ade6484a27b78cdc32fa0225aaeb4990a95576a863dc3b671c04c33c4e4fe58"
+  },
+  "fiches_math/Architecture_L_Theta_Omega.md": {
+   "bytes": 2621,
+   "sha256": "571cf38bace617cb3cd27a82a7af5466bea063a7044fcff8b7ff8340213b4b3a"
+  },
+  "fiches_math/BALMA.md": {
+   "bytes": 1535,
+   "sha256": "83328d4a4ec7b45d901ae1727296d4fa3f485ca417f3c159813d4d76f7ad91c6"
+  },
+  "fiches_math/Balance_Exponentielle.md": {
+   "bytes": 3037,
+   "sha256": "68425ee7b8ca35ea984d7c2e6d682530ccafe93ace78aadc4243878346081599"
+  },
+  "fiches_math/Balance_Fractale_Universelle.md": {
+   "bytes": 2374,
+   "sha256": "2209caf7adb94804efdc3b98563212904961f552f0cdf6039c57f908c912bab3"
+  },
+  "fiches_math/Balance_math.md": {
+   "bytes": 3484,
+   "sha256": "ed361ed704ee189330941c8c39d6972e542c78f20c131e88ff18124535c76b46"
+  },
+  "fiches_math/Bassins_Attraction_Theories.md": {
+   "bytes": 2327,
+   "sha256": "b80ec8f279331f288fe6ea81104cde4e2699757244eea157d8f9434c5257f360"
+  },
+  "fiches_math/Bio_Frugalite_Obsidienne.md": {
+   "bytes": 3253,
+   "sha256": "f84a798642b97a91b3c8824f6eb066d56190e65bc74dc0dc6e72ae53f9a59160"
+  },
+  "fiches_math/Boucle_Etincelle.md": {
+   "bytes": 2442,
+   "sha256": "0126194a2cb8278fc54b5df8cc0d662138768be51c83b78c9551c8c30c58d2f2"
+  },
+  "fiches_math/Cadre_Variationnel_Complet.md": {
+   "bytes": 2415,
+   "sha256": "8d29616708472f3c4871f08dcff4325f3d7e86984ec5436bb67bb6f2e8f56766"
+  },
+  "fiches_math/Calibration_Chaotique_Symbiotique.md": {
+   "bytes": 2998,
+   "sha256": "c00c0eccbe4f4ae85fc136034edcb317244fb3387e899c7121dd6323a2703fc2"
+  },
+  "fiches_math/Capteurs_Onde_Limite.md": {
+   "bytes": 2478,
+   "sha256": "f073e0bf5c4d34952220641b28169a0165848af15b9cefca35bcee0ae247b35f"
+  },
+  "fiches_math/Carte_Resonance.md": {
+   "bytes": 2501,
+   "sha256": "41bb3c338c03c74e0b112c234ec155ee5fb15c58ad521e4aad7c19fc6e8eecf8"
+  },
+  "fiches_math/Causalite_vivante.md": {
+   "bytes": 1995,
+   "sha256": "44d7ea89807a95e6d1d021ebf1665c80683fa8143d22e5b233a801b3fa17e1b8"
+  },
+  "fiches_math/Chaine_Causale_Complete.md": {
+   "bytes": 2542,
+   "sha256": "6ac64c0697bccbc2e22d4808d8b4a2ff2d338fe08176a3cd9901eb963fac1baf"
+  },
+  "fiches_math/Chantier_M1_Sigma_t.md": {
+   "bytes": 3055,
+   "sha256": "804a60a25125e70752e59013055d0f3955699eab8e7dbd0eac1f98d444be7b94"
+  },
+  "fiches_math/Chantier_M2_Phi_t.md": {
+   "bytes": 3333,
+   "sha256": "f4f0c9a8ac5c2019850b3be582035bc375f86a8be9880484ea71f6b09e777e2a"
+  },
+  "fiches_math/Chantier_M3_Domaine_Admissible.md": {
+   "bytes": 3458,
+   "sha256": "8ccd5bb0b67dcd8d49a5885cb9b06de6971461703569830ad1534e36d8932d93"
+  },
+  "fiches_math/Chantier_M4_P161.md": {
+   "bytes": 4601,
+   "sha256": "8324bfd8d38df11cf527425d7e0ffcb8298c05736803adb6e44a588f0fddb7e2"
+  },
+  "fiches_math/Chantier_M5_Table_Theoremes.md": {
+   "bytes": 3251,
+   "sha256": "7506dff98c974c2c369c55f554d6ac63f4f52ed2728c587e26fe710b7dcabf6e"
+  },
+  "fiches_math/Clio_Network.md": {
+   "bytes": 2727,
+   "sha256": "a97b917315adcd905c07b6483e633cf1aefdeb6b7873a08458439e855ba9f450"
+  },
+  "fiches_math/Coherence_phase.md": {
+   "bytes": 1976,
+   "sha256": "9bcdf3c402dc2f6348d897096192cc58d6c5b709b7b9ab99368e5f69e474434b"
+  },
+  "fiches_math/Consensus_Cognitif_Multi.md": {
+   "bytes": 2606,
+   "sha256": "f42a754cfe1ff899c6adec193cda9d326ac46d6bca6de001f1547c9d23268e65"
+  },
+  "fiches_math/Conservation_Informationnelle_Basic.md": {
+   "bytes": 2264,
+   "sha256": "4193724e52d562163f81255d5f36906db885581fec3748f9203c7c16189bf334"
+  },
+  "fiches_math/Conservation_Informationnelle_Formelle.md": {
+   "bytes": 2393,
+   "sha256": "c7f7264a20c2f7f0b2640ef7a9e7da350096dfd7834b9d39a6a5c5f031ba2a76"
+  },
+  "fiches_math/Cout_Canonique_P161.md": {
+   "bytes": 3640,
+   "sha256": "a91c1f239397ae7ba9f18b695678937201ebb14ab3d6be6ba3c55c6f3eb6701d"
+  },
+  "fiches_math/CreativeKernel.md": {
+   "bytes": 2788,
+   "sha256": "b747537a0b2a8455dab0e32aac7c7b3e057ca3d2141706231915caee47b2d2d6"
+  },
+  "fiches_math/Critic_Trio.md": {
+   "bytes": 2713,
+   "sha256": "990db91a6f8a4775fbca2d207546b48a50eace6c943a55a2fcac188bd0179b98"
+  },
+  "fiches_math/Cycle_Obsidia.md": {
+   "bytes": 2130,
+   "sha256": "b147db3f2be15329f179b708d694a777d1ab0eec9f497535dc5e54dd46e0a450"
+  },
+  "fiches_math/DecisionTicket_Formel.md": {
+   "bytes": 2866,
+   "sha256": "4367f6327ed40602aeb4e36c4e050713321954802e9392b6df7bd7abc75fcb3d"
+  },
+  "fiches_math/Derive_Typologie_D1_D2_D3.md": {
+   "bytes": 2595,
+   "sha256": "6854ad4f345393c1f9f991e082c0a3d3fa02b4f3bf45ab516ac6255507eab26d"
+  },
+  "fiches_math/Dette_Cognitive_Dc.md": {
+   "bytes": 2251,
+   "sha256": "0de72753f190ae4ae4669d82c02db95dc05ac127d513bceb7a4ec3daa7187de0"
+  },
+  "fiches_math/Double_Cerveau.md": {
+   "bytes": 3077,
+   "sha256": "f8493bb0d34d9d7f96534b8ef132b908f3448042a5ab88da56c4b9c3f7605b89"
+  },
+  "fiches_math/Double_verrou.md": {
+   "bytes": 2482,
+   "sha256": "f6ecf2eb4357d790a0c0365d7400bf3e66985265642c60170c4e7bb480ac4245"
+  },
+  "fiches_math/Dynamique_Sigma.md": {
+   "bytes": 3389,
+   "sha256": "c5f011085aaea5b61ab6fcb9dcf6219ee613b9a6d8f83048b83835b3fca8d3d7"
+  },
+  "fiches_math/Economie_Interne_Cognitive.md": {
+   "bytes": 2163,
+   "sha256": "69598bf91ec36ca5b9e85aff21e44cd93763e055f83d59c7ede8fe7a329d252b"
+  },
+  "fiches_math/Effet_Mandela_Numerique.md": {
+   "bytes": 2796,
+   "sha256": "bfda235fbc8111f4f3d114d307336bc0ae715b001035c88e0abf4aaf0b540088"
+  },
+  "fiches_math/Espace_Etat_Obsidia.md": {
+   "bytes": 3430,
+   "sha256": "c2ba817a20e4e991ab9aed5fdf26c8909b1d2e32d31a7147a30d2d18581dba4e"
+  },
+  "fiches_math/Espace_Invariants_Omega.md": {
+   "bytes": 2939,
+   "sha256": "986474e4ae20b92bc76be550bf1ff5eef678ce0c63ff2bd5848909559fe96fc1"
+  },
+  "fiches_math/Faisceau_futurs.md": {
+   "bytes": 2182,
+   "sha256": "d89112dfcd7af2cd50799bfe5c811ad86a6a02bdef061484ba456c5b5861b33e"
+  },
+  "fiches_math/Flux_Dissipatif_Gouverne.md": {
+   "bytes": 2314,
+   "sha256": "be1cd71179b32dcaa97ebdbdf714ebacd4a1e4af59abf84ac50d7477c196e4f1"
+  },
+  "fiches_math/Fonction_Objectif_J.md": {
+   "bytes": 3077,
+   "sha256": "c0b2036e4b2d26e59097211103970c502378a42eb405050a9186c3befdc95dae"
+  },
+  "fiches_math/Formule_principale_Obsidia.md": {
+   "bytes": 1971,
+   "sha256": "6b8dba9f147612d2f38a6b1b30e9fbd2bd9d04d7171e444c046021785e8b313a"
+  },
+  "fiches_math/Fractalite_OS0_OS4.md": {
+   "bytes": 2361,
+   "sha256": "7a67aa9c60a52fd6a427d1f2b3d2ed05bad7b2e8278d1984b920be7231792ec2"
+  },
+  "fiches_math/Gardien_2_Sentinelle.md": {
+   "bytes": 2776,
+   "sha256": "d8da18d71c427ecaa28b440dd4333f0f2c9f95c79a07d45f9ea25f7bea18a5a7"
+  },
+  "fiches_math/Gardien_Amont.md": {
+   "bytes": 2220,
+   "sha256": "6315b3a48c0a981492614ba34a49652c605626e56ecc54fb1c65b289ec765e25"
+  },
+  "fiches_math/Geometrie_Theories.md": {
+   "bytes": 2442,
+   "sha256": "2df1950fab3552e7acc3fc6f6d0f8aafdddeb551c862bb3bc13cb8ca73cda7d6"
+  },
+  "fiches_math/Gouvernance_ExAnte.md": {
+   "bytes": 2387,
+   "sha256": "bc416764a83c27985337eb873c84c9cc129a1001262694097a382af87f1457b8"
+  },
+  "fiches_math/Grimoire_Intentions.md": {
+   "bytes": 2569,
+   "sha256": "efa2576b3884bf620c1a3d498ad8196bae1e9d2fab9b2b472bc8197e646f148e"
+  },
+  "fiches_math/Hasard_G_n_ratif.md": {
+   "bytes": 2733,
+   "sha256": "3d93af28de2d427ab45478471a66a8a81b44dc51039b0ec170cfcc3823e85f28"
+  },
+  "fiches_math/Holo_Conscience.md": {
+   "bytes": 2642,
+   "sha256": "42376fc6b21b25c379489c3bafb010c87a7a7f2ee2f2c6895e4fb4d808431a73"
+  },
+  "fiches_math/Hypnagogie.md": {
+   "bytes": 2622,
+   "sha256": "662ac15ca823a0b4e600f23df193503e614be80624b6f1a71e554e05b0f83f44"
+  },
+  "fiches_math/IST_Indice_Stabilite_Trajectoire.md": {
+   "bytes": 2641,
+   "sha256": "7d7d6d3a55fd2e5068d4ca3f3d7f7cbaa7b1eadb9908d908e439e9047268ef31"
+  },
+  "fiches_math/Information_cause.md": {
+   "bytes": 1900,
+   "sha256": "1cf05c0570a3552abd9b1ba5be63cdede8bfc32e4fd7e07bcb72d4dce3e74b4f"
+  },
+  "fiches_math/Journal_des_Illusions.md": {
+   "bytes": 2620,
+   "sha256": "b7c853112fd0ffd92f147d83430e8a48347f0c4fed0d07a7a38a6db98c9de41e"
+  },
+  "fiches_math/LERU.md": {
+   "bytes": 2871,
+   "sha256": "523813901277c2f59d7e762e7ae3093519ead024e976b675cd366850e823e2fb"
+  },
+  "fiches_math/LEVU.md": {
+   "bytes": 2342,
+   "sha256": "020535b7f57ba65549fae97d6ffa5b2c74b1f65a0e9a2f4bd9be5db8cc82cd77"
+  },
+  "fiches_math/LOCVN.md": {
+   "bytes": 2159,
+   "sha256": "5fb8fbef612734460aa8cc016f5ec1bf3fa4a49ac02ec78476504efaddaa04be"
+  },
+  "fiches_math/LOEG.md": {
+   "bytes": 2060,
+   "sha256": "e74b4aa3594abed10c04812aa26d7ad6fa90b181c556d02e0fb896b0d0efbe8c"
+  },
+  "fiches_math/LOI_COUT_CAUSAL.md": {
+   "bytes": 2003,
+   "sha256": "10afae4d5a3d41401544ae8fdf7821e64f8ae1c6ab784be8ca0cbe6e15f3ab30"
+  },
+  "fiches_math/LTCU_plus.md": {
+   "bytes": 5165,
+   "sha256": "bbc889063e4460f5d2ec9327aeec8a614b33f791d59704101d708c203ce18d0d"
+  },
+  "fiches_math/LUO.md": {
+   "bytes": 2366,
+   "sha256": "84a62d487e1704c815179da467b429396914c44fe877427380f26b0057dae933"
+  },
+  "fiches_math/Langage_Total_Obsidien.md": {
+   "bytes": 3195,
+   "sha256": "37e52089ccfcd4037a5255a350389c02a3fc975c0916d8cd46658c8644427fcd"
+  },
+  "fiches_math/Lean_Pack_P161.md": {
+   "bytes": 2989,
+   "sha256": "a19ca43bcb71ee378e2d738a714dfb7a7f79006ef20b6c4916c669c2604ef783"
+  },
+  "fiches_math/Local_update.md": {
+   "bytes": 1680,
+   "sha256": "ae182ac410a73b8509ec735eab56b7fe53a5e4431d8c206c57127c86e38449cf"
+  },
+  "fiches_math/Loi_Acceleration_Maitrisee.md": {
+   "bytes": 2336,
+   "sha256": "65cc19654d529b9e8da543b9db977bef228a4ce505b5295681789af9cb0d5268"
+  },
+  "fiches_math/Loi_Action_Avant_Motivation.md": {
+   "bytes": 2800,
+   "sha256": "e56ae79fb65048e52da6a341dd7b7b06a81ee3535aeb29fafa0b63a2a8109775"
+  },
+  "fiches_math/Loi_Deux_Mondes.md": {
+   "bytes": 2493,
+   "sha256": "6628e2367ba6722c00f59c43d340c790e03ba7e73c9b6d40035e61d79ae9be8a"
+  },
+  "fiches_math/Loi_Friction_Constructive.md": {
+   "bytes": 2850,
+   "sha256": "a5f4c7adf8957a06f632341d8e375d983279c7a86b02d9bfac4795cbb1a2e8a6"
+  },
+  "fiches_math/Loi_Reciprocite.md": {
+   "bytes": 2514,
+   "sha256": "bd262b91d91fe13c7097681c98a8ec0bffe2ebbed75a7218aba611ccb14e9b30"
+  },
+  "fiches_math/Loi_Traitement_Implicite.md": {
+   "bytes": 2587,
+   "sha256": "765c7bfab9360a98bc0a7095931254455ddce669eef4f08c973a5368250e04d6"
+  },
+  "fiches_math/Lyapunov_Candidate_L_Basic.md": {
+   "bytes": 2820,
+   "sha256": "0a31f8f890a6c54e61c3327c1db2f6fec08d68d1cbaa3d3362d4e6d7a0871758"
+  },
+  "fiches_math/Lyapunov_Complet_5termes.md": {
+   "bytes": 2896,
+   "sha256": "22d813d30753fcd0896b6f85ff3ed613cbc42c12b6d6fefcb491bf4bcf792639"
+  },
+  "fiches_math/M1_Sigma_Proprietes_Formelles.md": {
+   "bytes": 2610,
+   "sha256": "6b05b8d7e79e17e931ac4cc48fc77f654e78da202d5b2a1517303863ffd2dd85"
+  },
+  "fiches_math/M_obs_t.md": {
+   "bytes": 2593,
+   "sha256": "1233ff2011aa3ee6d24820d5ff52ee0b9cafcb1f4491671de1c911520334a848"
+  },
+  "fiches_math/Machine_Decouverte_Lois.md": {
+   "bytes": 2510,
+   "sha256": "de0d1fb2ebc2bc7d688312be13796acc8c3cec763a2e578c21f4b5c53f2b23af"
+  },
+  "fiches_math/Marge_Securite_m.md": {
+   "bytes": 3364,
+   "sha256": "b829d4f493bacc88d5a9f45d3f171656e05c051b25bd8e41a107d0fcf9544c0f"
+  },
+  "fiches_math/Maturite_Cognitive_Metriques.md": {
+   "bytes": 2408,
+   "sha256": "30b9621154a6951ebd49ca40d5aee09f449be2df0296bb94eae86ca05c3961e4"
+  },
+  "fiches_math/Memoire_404.md": {
+   "bytes": 2452,
+   "sha256": "809add465debf254159a46798115f824a5293925fca85b93f67c57672e1a2aaa"
+  },
+  "fiches_math/Memoire_Alignement.md": {
+   "bytes": 2722,
+   "sha256": "a16ccc2871bc4b33ade46e9993b19eb240a647becc4f72dcccfbe3f1d822b4a7"
+  },
+  "fiches_math/Memoire_Fractale.md": {
+   "bytes": 3306,
+   "sha256": "1012aabc6d8e243ae7185b88a7ca58e937cfd254fb21f90a154d80e99aa4fd88"
+  },
+  "fiches_math/Mode_JSA.md": {
+   "bytes": 2978,
+   "sha256": "343672d6d748a4216eca6a2b16da480fe9d77685d743d1ef5cfbf7cb651b2e57"
+  },
+  "fiches_math/Mode_Reflexe.md": {
+   "bytes": 2772,
+   "sha256": "38928bd5d28ff375d9b74378f7bcad32ab50220e258978db77b79097cebfaefb"
+  },
+  "fiches_math/Neant_Actif.md": {
+   "bytes": 2487,
+   "sha256": "a285fe4c0e4a259f7444de95b0408e7f34dcc893957c236d22f8c38d794b329e"
+  },
+  "fiches_math/Neopsidia.md": {
+   "bytes": 2230,
+   "sha256": "e0a6f16783887cacbf65cdbc5ad67cbdffc89052b185d3f189e564dd586c9e60"
+  },
+  "fiches_math/Nuage_Fractal.md": {
+   "bytes": 2869,
+   "sha256": "9eb6f99fb9dd6fd4091e246c4d17c018680faf0195e24f680a330b3807bd1db6"
+  },
+  "fiches_math/OBAN.md": {
+   "bytes": 2261,
+   "sha256": "77fc78b1f14c3dc9b95a4699c4c773e0b8a8249d98fbe40f2e3bcbfffd28a431"
+  },
+  "fiches_math/P100.md": {
+   "bytes": 1977,
+   "sha256": "0be2a5ba131934cf8844750bffcf08b43d482c122fb8d0332c9ef9642a312a25"
+  },
+  "fiches_math/P107.md": {
+   "bytes": 2349,
+   "sha256": "aaf6bb10d85bc6b8b0ad8c4d7e4ef71fb2929fe47e80cd7b620860b11c232117"
+  },
+  "fiches_math/P161.md": {
+   "bytes": 2706,
+   "sha256": "1205e09789910af5d211566d7188b1259b671f040487162974347c9a0cd8e7dd"
+  },
+  "fiches_math/P36.md": {
+   "bytes": 1938,
+   "sha256": "aa78a43e25d0c61377e4001435a45ca530e7fdd1e3024e6ba9512694a8d27a31"
+  },
+  "fiches_math/P42.md": {
+   "bytes": 1904,
+   "sha256": "1b8168a7e39431f048ff30b482e4405f39068e066254c60f17582dfdeb0358d1"
+  },
+  "fiches_math/P88.md": {
+   "bytes": 1756,
+   "sha256": "9cd420c68ce74d8ba46c650361f9c253442d06a7dfe03e30cc7e703e465fbb68"
+  },
+  "fiches_math/PF_infini.md": {
+   "bytes": 2309,
+   "sha256": "873c601cee12ed3c16a9f5ad2d05a2a7aacf9b1598db61b73e9793be0af522fa"
+  },
+  "fiches_math/Paradoxe_Obsidia.md": {
+   "bytes": 2931,
+   "sha256": "f019363cab1d2135a6f8b28adec6a3ee7d68fe2aad4e5b4673cc90022cd7641c"
+  },
+  "fiches_math/PatchMixer.md": {
+   "bytes": 2776,
+   "sha256": "1fcf0e4e984cb2e6ad8339ba74736ec04cef13f6154b649714a822511c61b4cd"
+  },
+  "fiches_math/PathAdmission.md": {
+   "bytes": 1912,
+   "sha256": "cb71022509886713a8b5539792c6f187642190f92945ffe428961f71d61ba688"
+  },
+  "fiches_math/Phi_St.md": {
+   "bytes": 1769,
+   "sha256": "664c2662a2cc28be6f80f20d8018e5eeeb9c330fb77029ed8fe24d46a2dcb18a"
+  },
+  "fiches_math/Phi_t_Structure_Formelle.md": {
+   "bytes": 2842,
+   "sha256": "b07e1fd31658c8737b75fb5dbeeb2c16030eb1fbcee80c1966c08cb3d6b18073"
+  },
+  "fiches_math/Pipeline_Perception.md": {
+   "bytes": 3070,
+   "sha256": "4f6e5c5e2fababf667462f60a15af75f2bb309004a1957f5b9069d4af24a1959"
+  },
+  "fiches_math/Pipeline_Reversion.md": {
+   "bytes": 3161,
+   "sha256": "5264471e7164e3201f3a2c9ea60852ac67f744990976c0c2569cb0cb9818ad75"
+  },
+  "fiches_math/PrimePartitionLab.md": {
+   "bytes": 3479,
+   "sha256": "b603f2ab11bdac5f26f16a65ab1c34e308cf564b8a92260e2800b759f9965609"
+  },
+  "fiches_math/Principe_Variationnel_J_pi_Basic.md": {
+   "bytes": 2226,
+   "sha256": "1b18fdafcc921b4ab2d5cfee63cfbb22d425fa45fc8b9e36230f3537112686d7"
+  },
+  "fiches_math/Proof_of_Governance_Formel.md": {
+   "bytes": 2627,
+   "sha256": "933e905b87bbb48c59a46ff5764eafff86a0417c6c8af82fa2e192cdd73f64d8"
+  },
+  "fiches_math/Protocole_Petri.md": {
+   "bytes": 2795,
+   "sha256": "694e3e86054b1c446128fa07e09642390702541446525b366daebd995536ee36"
+  },
+  "fiches_math/Quintuplet_Formel_O.md": {
+   "bytes": 2774,
+   "sha256": "cd86118b6320052fea550bda7b9ba5bfa95ba6fc863ae65fccfe8ba677804589"
+  },
+  "fiches_math/RC_AK.md": {
+   "bytes": 2131,
+   "sha256": "79ae34b94d09c31b4bad0cc10306bae75e54bfd569a6ba8d90f18c3726d40d30"
+  },
+  "fiches_math/ROM.md": {
+   "bytes": 2994,
+   "sha256": "abe70f10b2cd08bb8c4a074710f8e19ecaed2641b1af7c6a4f4b1040e2aa0a1e"
+  },
+  "fiches_math/Renormalisation_Theories.md": {
+   "bytes": 2344,
+   "sha256": "12a3daf4d0de9d6596a1cb67d57fbdf7f309d092c7a85e27e48d9d7e13b6aa18"
+  },
+  "fiches_math/Reseau_Ph_romones.md": {
+   "bytes": 2822,
+   "sha256": "66519ba861b0855e3735979f8466a2eeb3ad140c0eebe94daa3821d0e5785b13"
+  },
+  "fiches_math/Retro_Rationalite.md": {
+   "bytes": 2808,
+   "sha256": "bfeb4140e8213a47c1d92aa433194995e676fdcbd919e922c43eb0f9d85e3832"
+  },
+  "fiches_math/Rythme_Decisionnel.md": {
+   "bytes": 2818,
+   "sha256": "96d0dfe42acc2e7c78f5c280379f28b6511cbb581a377a72817655da9c382ee7"
+  },
+  "fiches_math/SYRIQ.md": {
+   "bytes": 1424,
+   "sha256": "ae96161955178a9269c095886d5fca3b44060bd1ab23fdaed4e2a3c288b6ef54"
+  },
+  "fiches_math/Shazam_fractal.md": {
+   "bytes": 2638,
+   "sha256": "8931d54fdce69cd354bb3c98f1b61d2e0bac2a3cb803cf2d7064f1cc697d39da"
+  },
+  "fiches_math/Sigma_star.md": {
+   "bytes": 2531,
+   "sha256": "113b70b7f4db1bc45b94a32181f0b766d8ab92de662491908d29ceef7ed10f96"
+  },
+  "fiches_math/Sigma_t.md": {
+   "bytes": 2262,
+   "sha256": "629bf3bee4215c84c85e9a85d751e6ab6e37a057ea63483c4af01b646b294065"
+  },
+  "fiches_math/Silencieur_Semantique.md": {
+   "bytes": 2565,
+   "sha256": "1a242391595bea42ead552b23f7be834fb952c022af40eddde7cc15971d985f6"
+  },
+  "fiches_math/Simulation_Mentale.md": {
+   "bytes": 2596,
+   "sha256": "5f5046880b90de2798d57647b79580b5cd976315c78729fcb34df04ff58bf87f"
+  },
+  "fiches_math/Spectre_Points_Fixes.md": {
+   "bytes": 2277,
+   "sha256": "3ce6f5c966956588c2abfad863e533dda1488fc818e87cb51477dd9af3d888fd"
+  },
+  "fiches_math/Stratification_Gouvernee.md": {
+   "bytes": 2530,
+   "sha256": "a56c872354f9f32d05017a024b61862658df415542087ba62bbca8b2a60e1eb7"
+  },
+  "fiches_math/Systeme_Dynamique_S_Phi_V.md": {
+   "bytes": 2444,
+   "sha256": "b1d867c9b7f27c40c777e61f2629951e1094949882dccfc489164630364f9010"
+  },
+  "fiches_math/Theoremes_Stabilite_Formels.md": {
+   "bytes": 2629,
+   "sha256": "953394804afb34f4009c8676a82774e0fbefbda5c3da4e673e4c57d8dbad01ef"
+  },
+  "fiches_math/Topologie_Cognitive_Interne.md": {
+   "bytes": 2841,
+   "sha256": "33375e1a86d0d0a199c498f6d98b31fe327d71564358cac74dba89892608a7ba"
+  },
+  "fiches_math/Valeur_Cognitive_Vc.md": {
+   "bytes": 2426,
+   "sha256": "2068cbff16d4e9c671fd74384ab207586ee5cf4ce0b9f520485d176430d2f986"
+  },
+  "fiches_math/X_Polymorphique.md": {
+   "bytes": 2386,
+   "sha256": "123139f170d6c8efdd45b6c7c425b2c86b6b482b091fdea9ce326fd257214e87"
+  },
+  "fiches_math/X_palindromique.md": {
+   "bytes": 2456,
+   "sha256": "4128f8e726a7ca6a41eb957c8e709fa6a08e1a35195f15c5623af0485e6cafb0"
+  },
+  "fiches_math/lambda_t.md": {
+   "bytes": 3934,
+   "sha256": "9604977c3be9c99adf534655c174e4cd42f6a39916259358bf9ecb2a9bd83f56"
+  }
+ }
+}

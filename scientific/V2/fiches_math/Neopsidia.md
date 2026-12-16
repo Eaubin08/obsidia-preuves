@@ -1,0 +1,30 @@
+# Neopsidia — Néopsidia — vision philosophique étendue d'Obsidia
+
+- **type** : model
+- **status_index** : PROVISIONAL
+- **groupe** : PROVISOIRE
+- **expression_formelle_index** : NON_FOURNI_PAR_SOURCE
+- **expression_source_latex** : NON_FOURNI_PAR_SOURCE
+- **definition** : Néopsidia est la vision philosophique plus large dans laquelle s'inscrit Obsidia. Néopsidia établit que l'univers numérique devient un espace réversible où la vérité est fractale et reconstructible. Bloc Néopsidia = dimension métaphysique/cosmologique de l'architecture Obsidia. Cosmogenèse Vibratoire = sous-bloc narratif de Néopsidia. Néopsidia dépasse le cas cosmologique pour devenir la loi d'émergence universelle (math, vie, IA, choix humains, destin).
+- **signature_lean** : NON_FOURNI_PAR_SOURCE
+- **code_source** : NON_FOURNI_PAR_SOURCE
+- **variables** : NON_FOURNI_PAR_SOURCE
+- **hypotheses** : NON_FOURNI_PAR_SOURCE
+- **contraintes** : NON_FOURNI_PAR_SOURCE
+- **domaine** : COSMOS_THERMO;OBSIDURE;MATH_RESEARCH
+- **statut_source** : NON_FOURNI_PAR_SOURCE
+- **bloc_principal** : NON_FOURNI_PAR_SOURCE
+- **dependances_manquantes** : formalisation de l'espace réversible numérique | définition de vérité fractale reconstructible | lien formel avec Balance_Fractale_Universelle et LEVU
+- **source_declaree** : algo protocole ect math formalisation obsidure .txt (2026-06-25) — lignes 172, 211, 235, 400, 7540-7543
+- **source_resolue** : NON
+- **source_locale** : NON_FOURNI_PAR_SOURCE
+- **source_sha256** : NON_FOURNI_PAR_SOURCE
+- **index_sha256** : 1e03d58122962cfc969fe26d514aa6b6ecf5abb48b0e2f9b8c176933783bc937
+- **index_generated_at** : 2026-06-25
+- **index_source_root** : C:\Users\User\Desktop\formalisation_math
+- **relations** : NON_FOURNI_PAR_SOURCE
+- **implementation_lean** : NON
+- **consommateurs_declares** : OBSIDURE;COSMOS_THERMO;OBSIDURE;MATH_RESEARCH
+- **niveau_preuve** : SYMBOLIQUE_SANS_PREUVE
+- **utilisable_preuve** : False
+- **notes** : PROVISIONAL. Néopsidia est la couche philosophique/cosmologique d'Obsidia — pas un composant technique mais un cadre de sens. Usage : manifeste, vision, narratif cosmologique, couche symbolique. NE PAS formaliser en Lean — c'est une vision, pas une preuve.

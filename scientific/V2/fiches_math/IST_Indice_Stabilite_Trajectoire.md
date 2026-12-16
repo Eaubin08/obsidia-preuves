@@ -1,0 +1,42 @@
+# IST_Indice_Stabilite_Trajectoire — IST — Indice de Stabilité de Trajectoire
+
+- **type** : algorithm
+- **status_index** : PROVISIONAL
+- **groupe** : PROVISOIRE
+- **expression_formelle_index** :
+```
+-- IST(C) = f(invariants(C), contradictions(C), friction(C), constance_temps(C), alternatives(C))
+-- IST ∈ [0,1] ou [0,∞)
+-- IST élevé ↔ trajectoire stable sous perturbations
+-- IST bas ↔ trajectoire fragile, susceptible de dériver
+-- Composantes :
+--   invariants(C) : proportion d'invariants satisfaits
+--   contradictions(C) : nombre / intensité contradictions supportées
+--   friction(C) : résistance au changement non justifié
+--   constance_temps(C) : cohérence décisionnelle dans le temps
+--   alternatives(C) : richesse des alternatives explorées
+```
+- **expression_source_latex** : NON_FOURNI_PAR_SOURCE
+- **definition** : IST(C) = f(invariants(C), contradictions(C), friction(C), constance_temps(C), alternatives(C)). Mesure la stabilité d'une trajectoire de conversation/décision C sous 5 dimensions : invariants satisfaits, niveau de contradiction supporté, friction (résistance au changement), constance temporelle (décisions stables dans le temps), alternatives explorées. Système mature : IST élevé sous contradiction persistante sur durée. IST est la métrique de robustesse de trajectoire.
+- **signature_lean** : NON_FOURNI_PAR_SOURCE
+- **code_source** : NON_FOURNI_PAR_SOURCE
+- **variables** : Maturite_Cognitive_Metriques;Espace_Invariants_Omega;Systeme_Dynamique_S_Phi_V
+- **hypotheses** : NON_FOURNI_PAR_SOURCE
+- **contraintes** : NON_FOURNI_PAR_SOURCE
+- **domaine** : OBSIDURE;MATH_RESEARCH
+- **statut_source** : NON_FOURNI_PAR_SOURCE
+- **bloc_principal** : NON_FOURNI_PAR_SOURCE
+- **dependances_manquantes** : forme concrète de f (somme pondérée ?) | normalisation des 5 composantes
+- **source_declaree** : algo protocole ect math formalisation obsidure .txt — lignes 38600-39350
+- **source_resolue** : NON
+- **source_locale** : NON_FOURNI_PAR_SOURCE
+- **source_sha256** : NON_FOURNI_PAR_SOURCE
+- **index_sha256** : 1e03d58122962cfc969fe26d514aa6b6ecf5abb48b0e2f9b8c176933783bc937
+- **index_generated_at** : 2026-06-25
+- **index_source_root** : C:\Users\User\Desktop\formalisation_math
+- **relations** : NON_FOURNI_PAR_SOURCE
+- **implementation_lean** : NON
+- **consommateurs_declares** : OBSIDURE;OBSIDURE;MATH_RESEARCH
+- **niveau_preuve** : SYMBOLIQUE_SANS_PREUVE
+- **utilisable_preuve** : False
+- **notes** : PROVISIONAL. IST = métrique de robustesse de trajectoire. Utilisé dans Φ = IST∘X108∘TRAD. Distingue trajectoires stables (IST élevé) des trajectoires fragiles.

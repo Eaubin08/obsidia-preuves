@@ -1,0 +1,14 @@
+objet,definition_native,source,statut
+bounds_exact,check_boundaries(): nb clauses CLAUSE observees == clause_content_spans; start dans [marker;left]; aucun alnum entre marker et start; end==right,cross_oracle.py (x32..x36),NATIF
+links_exact,_composition_check() de scorer: ensemble attendu {SUBORDINATION(1;0) si SUBORD_CHAIN sinon COORDINATION(i-1;i)} == ensemble observe (dependencies + clause_relations),scorer.py x30,NATIF
+both,int(bounds and links) par cellule famille|langue|serie,cross_oracle.py score(),NATIF
+local_polarity,scope_checks(): chaine verbale unique par tete et negative==polarite de reference,cross_oracle.py x33+,NATIF
+host_window,scope_checks(): alternative PREPOSED_TEMPORAL_SCOPE vs preposed_host_window,cross_oracle.py x33+,NATIF
+roles_v2.subtotal,all(subject;complement;aspect;bounds;hierarchy;polarity;passive!=False),cross_roles_v2.py,NATIF
+roles_v2.complements,OBJECT=la porte|the door; PP=près de la porte|near the door; PREDICATIVE=dernier mot jusqu'a la fin de clause,cross_roles_v2.py,NATIF
+roles_v2.aspect,PREDICATIVE realise toujours BE present => aspect SIMPLE; SIMPLE→PRESENT; PAST→COMPOUND_PAST|PAST; PERFECT→COMPOUND_PAST(fr)|PERFECT(en); PROGRESSIVE,cross_roles_v2.py,NATIF
+evolution_cross_oracle,x32 4326B (bounds+links) → x33 8850B (+scope_checks polarite/host/passif) → x34 x35 x36 8964B identiques; copie canonique x138 differe de x36 (cmp),hash/taille,MESURE
+evolution_REQUIRED,scorer.py trouve seulement en x30 (REQUIRED = x21_evaluate_v3); pas de copie dans x36/x40; evolution non reconstituable au-dela,inventaire,PARTIEL
+reconciliation_HOLD_9_vs_10,x19 CONTRACT: 9 HOLD (inclut coordination_subordination; noun_groups et objects_recipients DIAGNOSTIC) ; x21 v3/x29: 10 HOLD (noun_groups objects_recipients ajoutes; coordination_subordination SCORABLE),x19_evaluate.py;x21_evaluate_v3.py,RECONCILIE
+AB_ABC,aucun produit AB/ABC nomme dans le code: composition = echantillon de depth familles composables (rng.sample) en chaine COORD/SUBORD; profondeurs 2;3;4 (4 => 4-6 clauses),generate_x29_suite.make_cross,NATIF_SANS_FORMULE_AB
+cardinalite,18*2*3*100=10800 individuelles; 3*2*3*100=1800 croisees; total 12600,generate_x29_suite.py,VERIFIE
