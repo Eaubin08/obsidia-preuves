@@ -1,4 +1,4 @@
-﻿# OBSIDIA - Scientific Heritage
+# OBSIDIA - Scientific Heritage
 
 ## Scientific repository
 
@@ -37,3 +37,15 @@ KX108_AUTHORITY = UNCHANGED
 - [20_ATLAS_SCIENTIFIQUE_PRE_X138.html](scientific/V1/20_ATLAS_SCIENTIFIQUE_PRE_X138.html)
 - [20_ATLAS_SCIENTIFIQUE_PRE_X138.html](scientific/V2/20_ATLAS_SCIENTIFIQUE_PRE_X138.html)
 - [34_ATLAS_PATRIMOINE_SCIENTIFIQUE.html](scientific/V2/34_ATLAS_PATRIMOINE_SCIENTIFIQUE.html)
+
+
+<!-- OBSIDIA_PORTAIL_V9_LINKS -->
+## Portail scientifique AuBin / Obsidia
+
+- [Présentation HTML et fichiers](docs/)
+- [Recalcul autonome (Python)](docs/OBSIDIA_RECALCUL_LOT_A.zip)
+- [Vérificateurs historiques et corpus autorisés](docs/OBSIDIA_VERIFICATION_LOT_A.zip)
+- [GitHub Pages (après activation)](https://eaubin08.github.io/obsidia-preuves/)
+
+Les paquets ne distribuent pas Brody natif. Les verdicts natifs par cas ne sont pas rejoués.
+<!-- /OBSIDIA_PORTAIL_V9_LINKS -->
