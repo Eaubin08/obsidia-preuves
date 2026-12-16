@@ -1,0 +1,8 @@
+﻿# OBSIDIA - PATRIMOINE SCIENTIFIQUE
+
+Missions 1, 2 V1 et 2 V2.
+Referentiel scientifique historique PRE-X138.
+
+FREEZE = HOLD
+RELEASE = HOLD
+KX108_AUTHORITY = UNCHANGED
