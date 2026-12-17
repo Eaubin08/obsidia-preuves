@@ -1,51 +1,43 @@
-# OBSIDIA - Scientific Heritage
+# OBSIDIA — Preuves et portail scientifique (AuBin)
 
-## Scientific repository
+Obsidia est un projet de recherche indépendant qui cherche à constituer une intelligence capable de comprendre, apprendre, explorer et évoluer, sans confondre intelligence et pouvoir.
 
-- [Mission 1 - Audit](audits/mission1/)
-- [Scientific heritage V1](scientific/V1/)
-- [Scientific heritage V2](scientific/V2/)
+Je ne cherche pas à construire le futur Large Language Model, ni le futur World Model. Ma recherche emprunte certaines dimensions à ces deux orientations, mais elle ne se définit par aucune d’entre elles. Le langage et la représentation du monde sont des facultés parmi d’autres, non la totalité de l’intelligence visée.
 
-## Original archives
+## 1. Changement de paradigme
 
-- [Mission 1](OBSIDIA_MISSION1_AUDIT_GPT.zip)
-- [Mission 2 V1](OBSIDIA_ETAT_ART_PRE_X138_AUDIT_GPT.zip)
-- [Mission 2 V2](OBSIDIA_PATRIMOINE_SCIENTIFIQUE_PRE_X138_V2_AUDIT_GPT.zip)
-- [SHA256](SHA256SUMS.txt)
+| Dimension | LLM | World Model | Vision Obsidia |
+| :--- | :--- | :--- | :--- |
+| **Objet central** | Langage | États et dynamiques du monde | Constitution de l’intelligence |
+| **Représentation** | Tokens, espaces latents | États, observations, espaces latents | Structures, relations, sens, dimensions |
+| **Apprentissage** | Principalement entraînement | Apprentissage des dynamiques | Expérience, discrimination, capitalisation |
+| **Langage** | Faculté centrale | Interface éventuelle | Faculté d’expression et de traduction |
+| **Connaissance** | Paramètres et mémoire auxiliaire | Représentations du monde | Patrimoine intellectuel exploitable |
+| **Raisonnement** | Inférence et mécanismes associés | Prédiction et planification | Composition, transformation, confrontation |
+| **Gouvernance** | Variable selon le système | Variable selon le système | Autorité constitutionnelle distincte |
+| **Finalité** | Modéliser et exploiter le langage | Modéliser le monde et ses évolutions | Constituer une intelligence évolutive |
 
-## Scientific scope
+## 2. Trois niveaux à distinguer
 
-- 92 scientific categories
-- 134 mathematical objects
-- 34 cognitive trees
-- 18 linguistic families
-- 126 experimental cells
+- **Obsidia** : l’organisme architectural global (accueil des domaines, circulation du sens, coopération des organes, continuité).
+- **Brody** : l’organe cognitif natif (compréhension, relations, exploration, expérience et capitalisation).
+- **Catégorie scientifique visée** : non figée à ce stade, construite autour de l’expérience, du sens, de la gouvernance et de l’omniscience des possibles.
 
-These figures describe the audited historical heritage.
-Independent scientific verification remains pending.
+## 3. Chantiers et questions fondamentales
 
-## Status
+| Chantier | Question fondamentale |
+| :--- | :--- |
+| **Brody / X138** | Comment comprendre ? |
+| **World Physique** | Comment comprendre les transformations du réel ? |
+| **Éducation** | Comment apprendre de l’expérience ? |
+| **Universal World Graph (V0.96)** | Comment acquérir, organiser et exploiter le savoir ? |
+| **Frise chronologique** | Comment comprendre l’évolution du monde dans le temps ? |
+| **P1 / KX108** | Comment gouverner l’ensemble ? |
 
-FREEZE = HOLD
+Pour **Universal World Graph**, la règle d’acquisition suivie est : lire temporairement lorsque l’accès est autorisé, structurer, capitaliser, conserver la provenance et ne pas conserver le texte intégral de l’œuvre originale. Les compteurs de la base V0.96 (`208 290` nœuds, `207 712` relations, `3 074` contrats, `480` tests réussis) indiquent l’échelle du patrimoine, non une découverte autonome démontrée.
 
-RELEASE = HOLD
+## 4. Accès et vérifications
 
-KX108_AUTHORITY = UNCHANGED
-
-## Scientific atlases
-
-- [20_ATLAS_SCIENTIFIQUE_PRE_X138.html](scientific/V1/20_ATLAS_SCIENTIFIQUE_PRE_X138.html)
-- [20_ATLAS_SCIENTIFIQUE_PRE_X138.html](scientific/V2/20_ATLAS_SCIENTIFIQUE_PRE_X138.html)
-- [34_ATLAS_PATRIMOINE_SCIENTIFIQUE.html](scientific/V2/34_ATLAS_PATRIMOINE_SCIENTIFIQUE.html)
-
-
-<!-- OBSIDIA_PORTAIL_V9_LINKS -->
-## Portail scientifique AuBin / Obsidia
-
-- [Présentation HTML et fichiers](docs/)
-- [Recalcul autonome (Python)](docs/OBSIDIA_RECALCUL_LOT_A.zip)
-- [Vérificateurs historiques et corpus autorisés](docs/OBSIDIA_VERIFICATION_LOT_A.zip)
-- [GitHub Pages (après activation)](https://eaubin08.github.io/obsidia-preuves/)
-
-Les paquets ne distribuent pas Brody natif. Les verdicts natifs par cas ne sont pas rejoués.
-<!-- /OBSIDIA_PORTAIL_V9_LINKS -->
+- **Portail scientifique en ligne** : https://eaubin08.github.io/obsidia-preuves/
+- **Dépôt Universal World Graph** : https://github.com/Eaubin08/universal-world-graph
+- **Statut de publication** : `FREEZE / RELEASE = HOLD` (vérification des pièces et périmètres autorisés).
