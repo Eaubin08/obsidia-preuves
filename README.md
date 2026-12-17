@@ -49,3 +49,12 @@ KX108_AUTHORITY = UNCHANGED
 
 Les paquets ne distribuent pas Brody natif. Les verdicts natifs par cas ne sont pas rejoués.
 <!-- /OBSIDIA_PORTAIL_V9_LINKS -->
+
+<!-- OBSIDIA_P1_GOUVERNANCE -->
+## OBSIDIA P1 - Gouvernance universelle
+
+- [Vitrine scientifique, architecturale et produit](P1_GOUVERNANCE/README.md)
+- Livre blanc et éléments de revue : sur demande, sous [charte de confidentialité](P1_GOUVERNANCE/legal/CHARTE_CONFIDENTIALITE_DRAFT.md)
+
+Tous droits réservés : lecture et test seulement. Statut : FREEZE = HOLD, RELEASE = HOLD.
+<!-- /OBSIDIA_P1_GOUVERNANCE -->

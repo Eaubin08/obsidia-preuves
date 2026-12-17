@@ -1,0 +1,50 @@
+SIMULATEUR PEDAGOGIQUE SYNTHETIQUE - pas le moteur KX108 - aucune valeur de preuve
+
+[S1] Autorisation contextuelle
+  OK   montant 500 (dans le mandat)                         -> ALLOW                  WITHIN_MANDATE_AND_CONTEXT
+  OK   montant 5000 (hors plafond du mandat)                -> HOLD                   CONTEXT_OUTSIDE_MANDATE_LIMIT_NEEDS_HIGHER_AUTHORITY
+
+[S2] Refus hors mandat
+  OK   fonction non detenue                                 -> REFUSE                 FUNCTION_NOT_HELD_BY_IDENTITY
+  OK   juridiction non couverte                             -> REFUSE                 OUT_OF_JURISDICTION
+
+[S3] Separation des fonctions d'une meme identite
+  OK   alice agit avec sa fonction 'prepare'                -> ALLOW                  WITHIN_MANDATE_AND_CONTEXT
+  OK   alice approuve le dossier qu'elle a preparee         -> REFUSE                 SAME_IDENTITY_CANNOT_PREPARE_AND_APPROVE_SAME_CASE
+  OK   alice approuve un dossier prepare par bob            -> ALLOW                  WITHIN_MANDATE_AND_CONTEXT
+
+[S4] Delegation et revocation
+  OK   alice delegue 'approve' a bob (plafond 300)          -> ALLOW                  DELEGATION_RECORDED
+  OK   delegation depassant le plafond d'alice              -> REFUSE                 DELEGATION_EXCEEDS_PARENT_SCOPE
+  OK   bob agit sous delegation                             -> ALLOW                  WITHIN_MANDATE_AND_CONTEXT
+  OK   alice revoquee -> la delegation de bob tombe         -> HOLD                   MANDATE_REVOKED_OR_EXPIRED_OR_PARENT_UNAVAILABLE
+
+[S5] Refus d'auto-autorisation d'un agent
+  OK   l'agent s'attribue lui-meme l'autorite               -> REFUSE                 AGENT_CANNOT_AUTHORIZE_ITS_OWN_AUTHORITY
+  OK   l'agent, competent mais sans mandat, demande d'approuver -> REFUSE                 NO_MANDATE_FOR_IDENTITY
+
+[S6] HOLD local non contagieux
+  OK   dossier FR trop eleve -> HOLD                        -> HOLD                   CONTEXT_OUTSIDE_MANDATE_LIMIT_NEEDS_HIGHER_AUTHORITY
+  OK   dossier DE independant                               -> ALLOW                  WITHIN_MANDATE_AND_CONTEXT
+  OK   autre dossier FR dans le plafond                     -> ALLOW                  WITHIN_MANDATE_AND_CONTEXT
+
+[S7] Prevention du rejeu
+  OK   premiere presentation                                -> ALLOW                  WITHIN_MANDATE_AND_CONTEXT
+  OK   meme requete rejouee                                 -> REFUSE                 REPLAY_DETECTED
+
+[S8] Execution conditionnelle PRE/POST
+  OK   PRE                                                  -> ALLOW                  WITHIN_MANDATE_AND_CONTEXT
+  OK   ACT                                                  -> EXECUTED_PENDING_POST  
+  OK   POST confirme                                        -> ALLOW                  POST_CONFIRMED_EFFECT_KEPT
+  OK   PRE hors plafond                                     -> HOLD                   CONTEXT_OUTSIDE_MANDATE_LIMIT_NEEDS_HIGHER_AUTHORITY
+  OK   ACT sans ALLOW (aucun effet)                         -> NOT_EXECUTED           
+  OK   etat conserve                                        -> approuvee              
+
+[S9] Recuperation et rollback gouvernes
+  OK   POST negatif -> restauration                         -> REFUSE                 POST_NEGATIVE_EFFECT_ROLLED_BACK
+  OK   etat restaure                                        -> brouillon              
+  OK   interruption avant POST: effet visible mais journal PENDING -> approuvee              journal=PENDING
+  OK   recuperation: effet sans POST restaure               -> ['facture-2']          
+  OK   etat apres recuperation                              -> brouillon              
+
+Toutes les decisions attendues observees: OUI

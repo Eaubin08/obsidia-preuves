@@ -1,0 +1,30 @@
+metric,scope,value,evidence_class,note
+Dispositions constitutionnelles - inventaire,Constitution,105,HISTORICAL_REPORT_NOT_RERUN,Matrice de 105 dispositions
+"Dispositions fonctionnellement démontrées (rapport S31, 12/12/2026)",Constitution,105/105,HISTORICAL_REPORT_NOT_RERUN,"Démonstration fonctionnelle, pas preuve formelle: preuves formelles 0; constitution non ratifiée"
+Qualifications fonctionnelles rejouées - S35-A,Sandbox fonctionnel,223/223 PASS,FRESH_REPLAY_RECOUNTED,JUnit/CSV existants recomptés
+Qualifications fonctionnelles rejouées - B1-B2G,Sandbox fonctionnel,187/187 PASS,FRESH_REPLAY_RECOUNTED,10+36+8+15+17+21+63+17
+Qualifications fonctionnelles rejouées - B2H,Sandbox fonctionnel,62/62 PASS,FRESH_REPLAY_RECOUNTED,
+Qualifications fonctionnelles - total,Sandbox fonctionnel,472/472 PASS; 0 FAIL/ERROR/SKIP,FRESH_REPLAY_RECOUNTED,Campagnes distinctes; total = somme de trois ensembles disjoints
+Identités natives historiques,Natif P1 gouvernance,856,EXACT_COMPARISON,= 732 PASS + 124 SKIP
+PASS natifs historiques,Natif P1 gouvernance,732,EXACT_COMPARISON,
+SKIP natifs historiques (retenus),Natif P1 gouvernance,124,EXACT_COMPARISON,Jamais convertis en PASS
+Sous-tests PASS (journal natif final),Natif P1 gouvernance,146,HISTORICAL_REPORT_NOT_RERUN,"Ligne '732 passed, 124 skipped, 146 subtests passed'; JUnit 1002 = 856 + 146; non recomptés dans cette campagne"
+Rejeu natif en SNAPSHOT incomplet - PASS identiques,Natif P1 gouvernance,663,SNAPSHOT_REPLAY,Environnement incomplet
+Rejeu natif en SNAPSHOT incomplet - SKIP identiques,Natif P1 gouvernance,124,SNAPSHOT_REPLAY,
+Rejeu natif en SNAPSHOT incomplet - divergences PASS->FAIL,Natif P1 gouvernance,69,SNAPSHOT_REPLAY,Réconciliées ci-dessous
+Divergences réconciliées - PASS (environnement isolé complet),Natif P1 gouvernance,68/69,ISOLATED_REPLAY_x2,Rejeux B et C concordants
+Divergences réconciliées - BLOCKED_MISSING_DEPENDENCY,Natif P1 gouvernance,1/69,ISOLATED_REPLAY_x2,"Dernier test: HMAC avec la clé noyau opérationnelle (secret opérationnel) requis; phase arrêtée, test non exécuté"
+Divergences réconciliées - FAIL_LOGIC_CONFIRMED,Natif P1 gouvernance,0/69,ISOLATED_REPLAY_x2,Aucune défaillance logique démontrée
+PASS natifs après réconciliation (composite),Natif P1 gouvernance,731/732,COMPOSITE_NOT_SINGLE_RUN,"663 (snapshot) + 68 (isolé): deux environnements, pas un rejeu unique"
+Tests supplémentaires hors périmètre historique,Additionnel,"521 (PASS 463, FAIL 47, SKIP 11)",SNAPSHOT_REPLAY,Campagne distincte; assertions communes possibles avec d'autres campagnes: ne pas additionner
+  dont P1 Gouvernance,Additionnel,6 (PASS 6),SNAPSHOT_REPLAY,Règle de classement par nom de suite
+  dont P1 Produit et administration,Additionnel,"248 (PASS 211, FAIL 37)",SNAPSHOT_REPLAY,Règle de classement par nom de suite
+  P1 Produit: 37 FAIL rejoués en isolation (diagnostic),Additionnel,37/37 PASS,ISOLATED_DIAGNOSTIC,Non substitué au rejeu officiel
+  dont Codex traducteur (non traité),Additionnel,"257 (PASS 238, FAIL 8, SKIP 11)",SNAPSHOT_REPLAY,Hors périmètre; aucun chantier ouvert
+  dont Autres composants,Additionnel,"10 (PASS 8, FAIL 2)",SNAPSHOT_REPLAY,
+Parcours conditionnels (SKIP natifs),Constitution conditionnelle,124,CONDITIONAL_MATRIX,Tous SKIP_RETAINED
+  correspondances nominales sandbox,Constitution conditionnelle,113,CONDITIONAL_MATRIX,"Correspondance de nom, pas équivalence"
+  correspondances complémentaires examinées,Constitution conditionnelle,11,CONDITIONAL_MATRIX,Examinées dans les sources; équivalence non démontrée
+  équivalence stricte intégrale démontrée,Constitution conditionnelle,NON,CONDITIONAL_MATRIX,
+Attestation indépendante C132 opérationnelle,Constitution conditionnelle,NON QUALIFIÉE,CONDITIONAL_MATRIX,Absente des preuves examinées
+Démonstrateur public synthétique - scénarios / étapes,Pédagogique,9 / 29 conformes,PEDAGOGICAL_SYNTHETIC_NOT_ENGINE_EVIDENCE,"Simulateur jouet, pas KX108"

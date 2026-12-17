@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="640" viewBox="0 0 1060 640" role="img" aria-labelledby="t d" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+<title id="t">Organisation humaine et artificielle</title>
+<desc id="d">Une organisation réunit humains, agents artificiels, logiciels et infrastructures. P1 modélise rôles et relations, attribue des mandats, puis gouverne l'action. Trois niveaux produit, de gouvernance à autonomie progressive.</desc>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8796a5"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<rect x="20" y="20" width="1020" height="250" rx="10" fill="#fafbfc" stroke="#8a96a3" stroke-width="1.5" stroke-dasharray="6,4"/>
+<text x="34" y="42" font-size="12.5" font-weight="bold" fill="#1f3a5f" text-anchor="start">ORGANISATION (cliente)</text>
+<rect x="40" y="60" width="300" height="120" rx="10" fill="#f1f3f5" stroke="#8a96a3" stroke-width="1.5"/>
+<text x="50" y="82" font-size="14" font-weight="bold" fill="#1f3a5f" text-anchor="start">Humains</text>
+<text x="50" y="102" font-size="12.5" font-weight="normal" fill="#1b2733" text-anchor="start">Direction, responsables, managers,</text>
+<text x="50" y="118.5" font-size="12.5" font-weight="normal" fill="#1b2733" text-anchor="start">employés, conseils, prestataires.</text>
+<rect x="380" y="60" width="300" height="120" rx="10" fill="#f1f3f5" stroke="#8a96a3" stroke-width="1.5"/>
+<text x="390" y="82" font-size="14" font-weight="bold" fill="#1f3a5f" text-anchor="start">Agents artificiels</text>
+<text x="390" y="102" font-size="12.5" font-weight="normal" fill="#1b2733" text-anchor="start">Agents du client et agents spécialisés.</text>
+<text x="390" y="118.5" font-size="12.5" font-weight="normal" fill="#1b2733" text-anchor="start">Compétents, non souverains.</text>
+<rect x="720" y="60" width="300" height="120" rx="10" fill="#f1f3f5" stroke="#8a96a3" stroke-width="1.5"/>
+<text x="730" y="82" font-size="14" font-weight="bold" fill="#1f3a5f" text-anchor="start">Logiciels et infrastructures</text>
+<text x="730" y="102" font-size="12.5" font-weight="normal" fill="#1b2733" text-anchor="start">Outils, systèmes, processus déjà</text>
+<text x="730" y="118.5" font-size="12.5" font-weight="normal" fill="#1b2733" text-anchor="start">utilisés par l'organisation.</text>
+<text x="40" y="215" font-size="12.5" font-weight="normal" fill="#5b6b7a" text-anchor="start">Les agents, logiciels et outils restent ceux du client : P1 les gouverne, il ne les remplace pas.</text>
+<rect x="40" y="295" width="300" height="110" rx="10" fill="#e6f0fb" stroke="#2f6db5" stroke-width="1.5"/>
+<text x="50" y="317" font-size="14" font-weight="bold" fill="#1f3a5f" text-anchor="start">Modèle d'organisation</text>
+<text x="50" y="337" font-size="12.5" font-weight="normal" fill="#1b2733" text-anchor="start">Rôles, relations, responsabilités,</text>
+<text x="50" y="353.5" font-size="12.5" font-weight="normal" fill="#1b2733" text-anchor="start">appartenances (Company Model).</text>
+<rect x="380" y="295" width="300" height="110" rx="10" fill="#e6f0fb" stroke="#2f6db5" stroke-width="1.5"/>
+<text x="390" y="317" font-size="14" font-weight="bold" fill="#1f3a5f" text-anchor="start">Mandats et délégations</text>
+<text x="390" y="337" font-size="12.5" font-weight="normal" fill="#1b2733" text-anchor="start">Droits bornés par fonction, juridiction</text>
+<text x="390" y="353.5" font-size="12.5" font-weight="normal" fill="#1b2733" text-anchor="start">et échéance; révocables.</text>
+<rect x="720" y="295" width="300" height="110" rx="10" fill="#e5f4ea" stroke="#2e8b57" stroke-width="1.5"/>
+<text x="730" y="317" font-size="14" font-weight="bold" fill="#1f3a5f" text-anchor="start">Gouvernance de l'action</text>
+<text x="730" y="337" font-size="12.5" font-weight="normal" fill="#1b2733" text-anchor="start">PRE, ACT, POST, récupération, preuve et</text>
+<text x="730" y="353.5" font-size="12.5" font-weight="normal" fill="#1b2733" text-anchor="start">audit.</text>
+<line x1="340" y1="350" x2="380" y2="350" stroke="#8796a5" stroke-width="2" marker-end="url(#ah)"/>
+<line x1="680" y1="350" x2="720" y2="350" stroke="#8796a5" stroke-width="2" marker-end="url(#ah)"/>
+<line x1="190" y1="270" x2="190" y2="295" stroke="#8a96a3" stroke-width="2" marker-end="url(#ah)"/>
+<line x1="530" y1="270" x2="530" y2="295" stroke="#8a96a3" stroke-width="2" marker-end="url(#ah)"/>
+<line x1="870" y1="270" x2="870" y2="295" stroke="#8a96a3" stroke-width="2" marker-end="url(#ah)"/>
+<rect x="40" y="450" width="320" height="150" rx="10" fill="#e5f4ea" stroke="#2e8b57" stroke-width="1.5"/>
+<text x="50" y="472" font-size="14" font-weight="bold" fill="#1f3a5f" text-anchor="start">Niveau 1 — Gouvernance universelle</text>
+<text x="50" y="492" font-size="12" font-weight="normal" fill="#1b2733" text-anchor="start">Diriger et gouverner infrastructures,</text>
+<text x="50" y="508" font-size="12" font-weight="normal" fill="#1b2733" text-anchor="start">logiciels, agents et processus existants,</text>
+<text x="50" y="524" font-size="12" font-weight="normal" fill="#1b2733" text-anchor="start">dans leurs permissions.</text>
+<text x="50" y="540" font-size="12" font-weight="normal" fill="#1b2733" text-anchor="start">Priorité de première sortie.</text>
+<rect x="370" y="450" width="320" height="150" rx="10" fill="#fff3dc" stroke="#c98a12" stroke-width="1.5"/>
+<text x="380" y="472" font-size="14" font-weight="bold" fill="#1f3a5f" text-anchor="start">Niveau 2 — Intelligence</text>
+<text x="380" y="490" font-size="14" font-weight="bold" fill="#1f3a5f" text-anchor="start">organisationnelle</text>
+<text x="380" y="510" font-size="12" font-weight="normal" fill="#1b2733" text-anchor="start">Comprendre l'organisation, diagnostiquer,</text>
+<text x="380" y="526" font-size="12" font-weight="normal" fill="#1b2733" text-anchor="start">proposer des améliorations, mesurer les</text>
+<text x="380" y="542" font-size="12" font-weight="normal" fill="#1b2733" text-anchor="start">résultats.</text>
+<text x="380" y="558" font-size="12" font-weight="normal" fill="#1b2733" text-anchor="start">Profondeur de démonstration progressive.</text>
+<rect x="700" y="450" width="320" height="150" rx="10" fill="#efe9f8" stroke="#6b4fa3" stroke-width="1.5"/>
+<text x="710" y="472" font-size="14" font-weight="bold" fill="#1f3a5f" text-anchor="start">Niveau 3 — Autonomie progressive</text>
+<text x="710" y="492" font-size="12" font-weight="normal" fill="#1b2733" text-anchor="start">Construire, maintenir et réparer certaines</text>
+<text x="710" y="508" font-size="12" font-weight="normal" fill="#1b2733" text-anchor="start">capacités avec la stack native.</text>
+<text x="710" y="524" font-size="12" font-weight="normal" fill="#1b2733" text-anchor="start">Construction initiale bornée; l'autonomie</text>
+<text x="710" y="540" font-size="12" font-weight="normal" fill="#1b2733" text-anchor="start">totale n'est pas un préalable.</text>
+<text x="40" y="625" font-size="12" font-weight="normal" fill="#5b6b7a" text-anchor="start">Statut : niveaux 1 et 2 cadrés pour la première sortie; niveau 3 envisagé. Voir la matrice de maturité des capacités.</text>
+</svg>

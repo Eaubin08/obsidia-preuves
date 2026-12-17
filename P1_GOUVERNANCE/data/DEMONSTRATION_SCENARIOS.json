@@ -1,0 +1,117 @@
+{
+  "schema": "P1_PUBLIC_DEMONSTRATION_SCENARIOS_V2",
+  "date": "2026-12-17",
+  "status": "DRAFT_LOCAL_PUBLICATION_HOLD",
+  "evidence_origins": {
+    "PEDAGOGICAL_SYNTHETIC": "Simulateur public jouet (demo/p1_public_demo.py). Aucune valeur de preuve sur le moteur. Rejouable par tout lecteur.",
+    "PROPRIETARY_ENGINE_SANDBOX": "Résultats de qualification du moteur propriétaire en laboratoire. Non rejouables publiquement; revue sous charte."
+  },
+  "pedagogical_synthetic": [
+    {
+      "id": "SYN-S1",
+      "demo": "S1",
+      "title": "Autorisation contextuelle",
+      "shows": "même identité et fonction: ALLOW dans le plafond, HOLD au-delà"
+    },
+    {
+      "id": "SYN-S2",
+      "demo": "S2",
+      "title": "Refus hors mandat",
+      "shows": "fonction ou juridiction non détenue: REFUSE"
+    },
+    {
+      "id": "SYN-S3",
+      "demo": "S3",
+      "title": "Séparation des fonctions d'une même identité",
+      "shows": "préparer et approuver le même dossier: REFUSE"
+    },
+    {
+      "id": "SYN-S4",
+      "demo": "S4",
+      "title": "Délégation et révocation",
+      "shows": "délégation bornée; révocation du parent: la délégation tombe (HOLD)"
+    },
+    {
+      "id": "SYN-S5",
+      "demo": "S5",
+      "title": "Refus d'auto-autorisation d'un agent",
+      "shows": "un agent ne s'attribue pas l'autorité; sans mandat: REFUSE"
+    },
+    {
+      "id": "SYN-S6",
+      "demo": "S6",
+      "title": "HOLD local non contagieux",
+      "shows": "un HOLD n'affecte pas les autres dossiers ni juridictions"
+    },
+    {
+      "id": "SYN-S7",
+      "demo": "S7",
+      "title": "Prévention du rejeu",
+      "shows": "même nonce rejoué: REFUSE"
+    },
+    {
+      "id": "SYN-S8",
+      "demo": "S8",
+      "title": "Exécution conditionnelle PRE/POST",
+      "shows": "aucun effet sans ALLOW; POST confirme l'effet"
+    },
+    {
+      "id": "SYN-S9",
+      "demo": "S9",
+      "title": "Récupération et rollback gouvernés",
+      "shows": "journal avant effet et restauration d'un effet resté sans POST — politique SIMPLIFIÉE de démonstration",
+      "note": "Ne reflète pas la sémantique du moteur : voir docs/10_RECUPERATION_GOUVERNEE.md (six cas, quarantaine)."
+    }
+  ],
+  "proprietary_engine_results": [
+    {
+      "id": "ENG-01",
+      "title": "PRE authentique HOLD: refus de l'exécution aval",
+      "level": "SANDBOX_QUALIFIED",
+      "limits": "fixtures natives correspondantes en SKIP; équivalence non démontrée"
+    },
+    {
+      "id": "ENG-02",
+      "title": "PRE falsifié en BLOCK ou HOLD: refus avant le noyau",
+      "level": "SANDBOX_QUALIFIED",
+      "limits": "BLOCK authentique non établi"
+    },
+    {
+      "id": "ENG-03",
+      "title": "Altération de l'identifiant d'approbation ou du hash d'autorité",
+      "level": "SANDBOX_QUALIFIED",
+      "limits": "—"
+    },
+    {
+      "id": "ENG-04",
+      "title": "Restauration sous POST négatif authentifié",
+      "level": "SANDBOX_QUALIFIED",
+      "limits": "différent du rollback historique; équivalence non démontrée"
+    },
+    {
+      "id": "ENG-05",
+      "title": "Échec de scellement: HOLD sans POST fabriqué",
+      "level": "SANDBOX_QUALIFIED",
+      "limits": "—"
+    },
+    {
+      "id": "ENG-06",
+      "title": "Garde candidat réservé au laboratoire",
+      "level": "SANDBOX_QUALIFIED",
+      "limits": "aucune autorité de production"
+    },
+    {
+      "id": "ENG-07",
+      "title": "BLOCK authentique",
+      "level": "NOT_ESTABLISHED",
+      "limits": "aucune preuve dans les éléments examinés"
+    },
+    {
+      "id": "ENG-08",
+      "title": "Autorisation opérationnelle avec attestation indépendante",
+      "level": "NOT_ESTABLISHED",
+      "limits": "attestation indépendante opérationnelle non qualifiée"
+    }
+  ],
+  "warning": "Un simulateur public n'est pas le véritable KX108. Les scénarios SYN-* illustrent; les résultats ENG-* sont les seuls à concerner le moteur."
+}

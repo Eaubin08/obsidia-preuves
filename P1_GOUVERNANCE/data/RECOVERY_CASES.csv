@@ -1,0 +1,7 @@
+case,name,authority_required,outcome,evidence_level
+1,Restauration autorisée et authentifiée,"POST HOLD/BLOCK authentique lié au PRE, à l'EAH, à la cible et aux scellés",restauration de l'état antérieur après revalidation,laboratoire
+2,Récupération après interruption selon l'état transactionnel,"PRE authentifié, ticket lié, journal authentifié écrit avant l'effet",récupération native sans POST fabriqué,profil de laboratoire détaché; reprise sous PRE authentique non démontrée
+3,Finalité déjà acquise,seul un POST HOLD/BLOCK authentique,pas de récupération automatique après publication de l'état de finalisation,laboratoire; restauration après ALLOW sans nouvelle autorité non démontrée
+4,État physique divergent,identité initiale du fichier vérifiée,"état conservé (HOLD ou quarantaine), rien n'est écrasé",laboratoire
+5,Absence d'autorité de restauration,aucune,pas de restauration,laboratoire
+6,Quarantaine,décision de réconciliation (à construire),état maintenu; un journal non résolu bloque un nouveau PRE; ce n'est pas une restauration réussie,laboratoire; pas de réconciliation autonome après redémarrage

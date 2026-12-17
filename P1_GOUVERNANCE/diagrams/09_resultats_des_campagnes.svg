@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="640" viewBox="0 0 1000 640" role="img" aria-labelledby="t d" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+<title id="t">Résultats des campagnes expérimentales</title>
+<desc id="d">Trois panneaux non additionnables: qualifications fonctionnelles sandbox (223, 187, 62), régression native historique (732 PASS, 124 SKIP) avec réconciliation des 69 divergences (68 PASS, 1 bloqué), démonstrateur pédagogique 29/29.</desc>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8796a5"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="40" y="34" font-size="14" font-weight="bold" fill="#1f3a5f" text-anchor="start">A · Qualifications fonctionnelles sandbox (472/472 PASS, 0 FAIL / ERROR / SKIP)</text>
+<text x="40" y="69" font-size="12.5" font-weight="normal" fill="#5b6b7a" text-anchor="start">S35-A (223)</text>
+<rect x="250" y="52" width="560" height="26" rx="3" fill="#e5f4ea" stroke="#2e8b57" stroke-width="1.5"/>
+<text x="818" y="70" font-size="13" font-weight="bold" fill="#1f3a5f" text-anchor="start">223</text>
+<text x="40" y="105" font-size="12.5" font-weight="normal" fill="#5b6b7a" text-anchor="start">B1 à B2G (187)</text>
+<rect x="250" y="88" width="469.596" height="26" rx="3" fill="#e5f4ea" stroke="#2e8b57" stroke-width="1.5"/>
+<text x="727.596" y="106" font-size="13" font-weight="bold" fill="#1f3a5f" text-anchor="start">187</text>
+<text x="40" y="141" font-size="12.5" font-weight="normal" fill="#5b6b7a" text-anchor="start">B2H (62)</text>
+<rect x="250" y="124" width="155.695" height="26" rx="3" fill="#e5f4ea" stroke="#2e8b57" stroke-width="1.5"/>
+<text x="413.695" y="142" font-size="13" font-weight="bold" fill="#1f3a5f" text-anchor="start">62</text>
+<text x="40" y="180" font-size="12" font-weight="normal" fill="#5b6b7a" text-anchor="start">Trois ensembles disjoints : 223 + 187 + 62 = 472.</text>
+<text x="40" y="222" font-size="14" font-weight="bold" fill="#1f3a5f" text-anchor="start">B · Régression native historique : 856 identités</text>
+<rect x="40" y="240" width="712.57" height="34" rx="2" fill="#e5f4ea" stroke="#2e8b57" stroke-width="1.5"/>
+<rect x="752.57" y="240" width="73.0841" height="34" rx="2" fill="#e5f4ea" stroke="#2e8b57" stroke-width="1.5"/>
+<rect x="825.654" y="240" width="3" height="34" rx="2" fill="#fde8e8" stroke="#c0392b" stroke-width="1.5"/>
+<rect x="828.654" y="240" width="133.271" height="34" rx="2" fill="#f1f3f5" stroke="#8a96a3" stroke-width="1.5"/>
+<text x="40" y="296" font-size="12" font-weight="normal" fill="#5b6b7a" text-anchor="start">663 PASS identiques au rejeu natif · 69 divergences (rejeu incomplet) réconciliées : 68 PASS + 1 bloqué · 124 SKIP conservés (jamais convertis en PASS)</text>
+<text x="40" y="316" font-size="12" font-weight="normal" fill="#5b6b7a" text-anchor="start">Le test bloqué exige un secret opérationnel (clé noyau) : non exécuté, statut maintenu.</text>
+<rect x="40" y="332" width="20" height="12" rx="2" fill="#e5f4ea" stroke="#2e8b57" stroke-width="1.5"/>
+<text x="66" y="343" font-size="11.5" font-weight="normal" fill="#5b6b7a" text-anchor="start">PASS</text>
+<rect x="120" y="332" width="20" height="12" rx="2" fill="#fde8e8" stroke="#c0392b" stroke-width="1.5"/>
+<text x="146" y="343" font-size="11.5" font-weight="normal" fill="#5b6b7a" text-anchor="start">bloqué</text>
+<rect x="210" y="332" width="20" height="12" rx="2" fill="#f1f3f5" stroke="#8a96a3" stroke-width="1.5"/>
+<text x="236" y="343" font-size="11.5" font-weight="normal" fill="#5b6b7a" text-anchor="start">SKIP conservé</text>
+<text x="40" y="392" font-size="14" font-weight="bold" fill="#1f3a5f" text-anchor="start">C · Démonstrateur pédagogique : 9 scénarios, 29 étapes conformes (hors preuve)</text>
+<rect x="250" y="410" width="560" height="26" rx="3" fill="#f1f3f5" stroke="#8a96a3" stroke-width="1.5" stroke-dasharray="5,4"/>
+<text x="260" y="428" font-size="12.5" font-weight="normal" fill="#5b6b7a" text-anchor="start">29 / 29 — simulateur synthétique, pas KX108</text>
+<rect x="40" y="470" width="920" height="140" rx="10" fill="#fff3dc" stroke="#c98a12" stroke-width="1.5"/>
+<text x="50" y="492" font-size="14" font-weight="bold" fill="#1f3a5f" text-anchor="start">Ne pas additionner</text>
+<text x="50" y="512" font-size="12" font-weight="normal" fill="#1b2733" text-anchor="start">Les panneaux A et B se recouvrent en partie : les 223 qualifications S35-A servent de sandbox aux 124 parcours natifs conditionnels.</text>
+<text x="50" y="528" font-size="12" font-weight="normal" fill="#1b2733" text-anchor="start">Ils ne s'ajoutent donc pas aux 856 identités natives.</text>
+<text x="50" y="544" font-size="12" font-weight="normal" fill="#1b2733" text-anchor="start">Le panneau C n'a aucune valeur de preuve sur le moteur.</text>
+<text x="50" y="560" font-size="12" font-weight="normal" fill="#1b2733" text-anchor="start">Provenance de chaque chiffre : data/CAMPAIGN_RESULTS.csv.</text>
+</svg>
