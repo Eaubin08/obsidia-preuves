@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="600" viewBox="0 0 1060 600" role="img" aria-labelledby="t d" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+<title id="t">Cycle PRE, ACT, POST et récupération</title>
+<desc id="d">Une proposition reçoit des avis consultatifs, puis une décision PRE de KX108. Seul ALLOW ouvre ACT. Après POST, l'effet est confirmé ou restauré si la restauration est autorisée et authentifiée. Après interruption, la suite dépend de l'état transactionnel; sinon quarantaine.</desc>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8796a5"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<rect x="20" y="40" width="170" height="112" rx="10" fill="#f1f3f5" stroke="#8a96a3" stroke-width="1.5"/>
+<text x="30" y="62" font-size="14" font-weight="bold" fill="#1f3a5f" text-anchor="start">Demande ou</text>
+<text x="30" y="80" font-size="14" font-weight="bold" fill="#1f3a5f" text-anchor="start">proposition</text>
+<text x="30" y="100" font-size="12.5" font-weight="normal" fill="#1b2733" text-anchor="start">D'un humain, d'un</text>
+<text x="30" y="116.5" font-size="12.5" font-weight="normal" fill="#1b2733" text-anchor="start">agent ou d'un</text>
+<text x="30" y="133" font-size="12.5" font-weight="normal" fill="#1b2733" text-anchor="start">logiciel.</text>
+<rect x="225" y="40" width="170" height="100" rx="10" fill="#fff3dc" stroke="#c98a12" stroke-width="1.5"/>
+<text x="235" y="62" font-size="14" font-weight="bold" fill="#1f3a5f" text-anchor="start">Avis consultatifs</text>
+<text x="235" y="82" font-size="12.5" font-weight="normal" fill="#1b2733" text-anchor="start">Sigma : mesures,</text>
+<text x="235" y="98.5" font-size="12.5" font-weight="normal" fill="#1b2733" text-anchor="start">avis. Aucun avis</text>
+<text x="235" y="115" font-size="12.5" font-weight="normal" fill="#1b2733" text-anchor="start">n'autorise.</text>
+<rect x="430" y="40" width="190" height="100" rx="10" fill="#e5f4ea" stroke="#2e8b57" stroke-width="1.5"/>
+<text x="440" y="62" font-size="14" font-weight="bold" fill="#1f3a5f" text-anchor="start">PRE — décision</text>
+<text x="440" y="82" font-size="12.5" font-weight="normal" fill="#1b2733" text-anchor="start">KX108 décide avant tout</text>
+<text x="440" y="98.5" font-size="12.5" font-weight="normal" fill="#1b2733" text-anchor="start">effet : ALLOW, HOLD ou</text>
+<text x="440" y="115" font-size="12.5" font-weight="normal" fill="#1b2733" text-anchor="start">BLOCK.</text>
+<line x1="190" y1="90" x2="225" y2="90" stroke="#8796a5" stroke-width="2" marker-end="url(#ah)"/>
+<line x1="395" y1="90" x2="430" y2="90" stroke="#8796a5" stroke-width="2" marker-end="url(#ah)"/>
+<rect x="660" y="20" width="190" height="60" rx="10" fill="#fde8e8" stroke="#c0392b" stroke-width="1.5"/>
+<text x="670" y="42" font-size="14" font-weight="bold" fill="#1f3a5f" text-anchor="start">BLOCK / REFUS</text>
+<text x="670" y="62" font-size="12.5" font-weight="normal" fill="#1b2733" text-anchor="start">Aucun effet.</text>
+<rect x="660" y="95" width="190" height="60" rx="10" fill="#fff3dc" stroke="#c98a12" stroke-width="1.5"/>
+<text x="670" y="117" font-size="14" font-weight="bold" fill="#1f3a5f" text-anchor="start">HOLD</text>
+<text x="670" y="137" font-size="12.5" font-weight="normal" fill="#1b2733" text-anchor="start">Arrêt local, traçable.</text>
+<rect x="660" y="170" width="190" height="60" rx="10" fill="#e5f4ea" stroke="#2e8b57" stroke-width="1.5"/>
+<text x="670" y="192" font-size="14" font-weight="bold" fill="#1f3a5f" text-anchor="start">ALLOW</text>
+<text x="670" y="212" font-size="12.5" font-weight="normal" fill="#1b2733" text-anchor="start">Ouvre l'exécution.</text>
+<line x1="620" y1="70" x2="660" y2="50" stroke="#8796a5" stroke-width="2" marker-end="url(#ah)"/>
+<line x1="620" y1="90" x2="660" y2="125" stroke="#8796a5" stroke-width="2" marker-end="url(#ah)"/>
+<line x1="620" y1="110" x2="660" y2="200" stroke="#8796a5" stroke-width="2" marker-end="url(#ah)"/>
+<text x="870" y="128" font-size="11.5" font-weight="normal" fill="#5b6b7a" text-anchor="start">un HOLD reste local :</text>
+<text x="870" y="144" font-size="11.5" font-weight="normal" fill="#5b6b7a" text-anchor="start">il ne bloque pas les</text>
+<text x="870" y="160" font-size="11.5" font-weight="normal" fill="#5b6b7a" text-anchor="start">autres dossiers</text>
+<rect x="430" y="290" width="190" height="110" rx="10" fill="#e6f0fb" stroke="#2f6db5" stroke-width="1.5"/>
+<text x="440" y="312" font-size="14" font-weight="bold" fill="#1f3a5f" text-anchor="start">ACT — exécution</text>
+<text x="440" y="332" font-size="12.5" font-weight="normal" fill="#1b2733" text-anchor="start">Bornée à ce que PRE a</text>
+<text x="440" y="348.5" font-size="12.5" font-weight="normal" fill="#1b2733" text-anchor="start">autorisé. Journal écrit</text>
+<text x="440" y="365" font-size="12.5" font-weight="normal" fill="#1b2733" text-anchor="start">avant l'effet.</text>
+<line x1="755" y1="230" x2="755" y2="345" stroke="#2e8b57" stroke-width="2"/>
+<line x1="755" y1="345" x2="622" y2="345" stroke="#2e8b57" stroke-width="2" marker-end="url(#ah)"/>
+<rect x="225" y="290" width="170" height="110" rx="10" fill="#e6f0fb" stroke="#2f6db5" stroke-width="1.5"/>
+<text x="235" y="312" font-size="14" font-weight="bold" fill="#1f3a5f" text-anchor="start">POST — contrôle</text>
+<text x="235" y="332" font-size="12.5" font-weight="normal" fill="#1b2733" text-anchor="start">Observe l'effet et</text>
+<text x="235" y="348.5" font-size="12.5" font-weight="normal" fill="#1b2733" text-anchor="start">lie son reçu.</text>
+<line x1="430" y1="345" x2="395" y2="345" stroke="#8796a5" stroke-width="2" marker-end="url(#ah)"/>
+<rect x="20" y="250" width="170" height="80" rx="10" fill="#e5f4ea" stroke="#2e8b57" stroke-width="1.5"/>
+<text x="30" y="272" font-size="14" font-weight="bold" fill="#1f3a5f" text-anchor="start">POST confirmé</text>
+<text x="30" y="292" font-size="12.5" font-weight="normal" fill="#1b2733" text-anchor="start">Effet conservé; reçu,</text>
+<text x="30" y="308.5" font-size="12.5" font-weight="normal" fill="#1b2733" text-anchor="start">audit, replay.</text>
+<rect x="20" y="345" width="170" height="160" rx="10" fill="#fde8e8" stroke="#c0392b" stroke-width="1.5"/>
+<text x="30" y="367" font-size="14" font-weight="bold" fill="#1f3a5f" text-anchor="start">POST négatif</text>
+<text x="30" y="385" font-size="14" font-weight="bold" fill="#1f3a5f" text-anchor="start">authentifié</text>
+<text x="30" y="405" font-size="12.5" font-weight="normal" fill="#1b2733" text-anchor="start">Restauration</text>
+<text x="30" y="421.5" font-size="12.5" font-weight="normal" fill="#1b2733" text-anchor="start">autorisée de l'état</text>
+<text x="30" y="438" font-size="12.5" font-weight="normal" fill="#1b2733" text-anchor="start">antérieur, si le lien</text>
+<text x="30" y="454.5" font-size="12.5" font-weight="normal" fill="#1b2733" text-anchor="start">au PRE, à la cible et</text>
+<text x="30" y="471" font-size="12.5" font-weight="normal" fill="#1b2733" text-anchor="start">aux scellés est</text>
+<text x="30" y="487.5" font-size="12.5" font-weight="normal" fill="#1b2733" text-anchor="start">authentique.</text>
+<line x1="225" y1="320" x2="190" y2="290" stroke="#8796a5" stroke-width="2" marker-end="url(#ah)"/>
+<line x1="225" y1="370" x2="190" y2="385" stroke="#8796a5" stroke-width="2" marker-end="url(#ah)"/>
+<rect x="225" y="450" width="520" height="130" rx="10" fill="#efe9f8" stroke="#6b4fa3" stroke-width="1.5"/>
+<text x="235" y="472" font-size="14" font-weight="bold" fill="#1f3a5f" text-anchor="start">Récupération après interruption, ou quarantaine</text>
+<text x="235" y="492" font-size="12.5" font-weight="normal" fill="#1b2733" text-anchor="start">La suite dépend de l'état transactionnel : restauration seulement si</text>
+<text x="235" y="508.5" font-size="12.5" font-weight="normal" fill="#1b2733" text-anchor="start">elle est autorisée et authentifiée. Finalité déjà acquise, état</text>
+<text x="235" y="525" font-size="12.5" font-weight="normal" fill="#1b2733" text-anchor="start">physique divergent ou autorité absente : quarantaine, jamais de</text>
+<text x="235" y="541.5" font-size="12.5" font-weight="normal" fill="#1b2733" text-anchor="start">restauration implicite. Un code d'échec non authentifié n'a aucune</text>
+<text x="235" y="558" font-size="12.5" font-weight="normal" fill="#1b2733" text-anchor="start">autorité de restauration.</text>
+<line x1="525" y1="400" x2="525" y2="450" stroke="#6b4fa3" stroke-width="2" stroke-dasharray="5,4" marker-end="url(#ah)"/>
+<text x="660" y="400" font-size="13" font-weight="bold" fill="#1f3a5f" text-anchor="start">Rien n'a lieu sans PRE.</text>
+<text x="660" y="422" font-size="12.5" font-weight="normal" fill="#5b6b7a" text-anchor="start">Un HOLD ou un refus ne produit aucun effet.</text>
+<text x="660" y="442" font-size="12.5" font-weight="normal" fill="#5b6b7a" text-anchor="start">Chaque étape laisse une trace vérifiable.</text>
+</svg>

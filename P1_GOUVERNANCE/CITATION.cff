@@ -1,0 +1,21 @@
+# Métadonnées de citation scientifique (version candidate, HOLD).
+# Volontairement incomplètes : aucun DOI ni affiliation institutionnelle n'est inventé.
+cff-version: 1.2.0
+message: "Si vous citez ce dossier, utilisez ces métadonnées et reproduisez les limites scientifiques (docs/06_LIMITES_SCIENTIFIQUES.md). Version candidate de publication : statut HOLD."
+title: "Obsidia P1 — Gouvernance universelle : vitrine scientifique, architecturale et produit"
+version: "V3.1"
+authors:
+  - family-names: "Aubin"
+    given-names: "Etienne"
+abstract: >-
+  Vision, architecture conceptuelle, résultats de qualification expérimentale en laboratoire,
+  limites scientifiques et démonstrateur pédagogique de P1, une gouvernance de l'action pour
+  organisations humaines et artificielles. Aucune implémentation propriétaire n'est incluse.
+  Les résultats sont des validations expérimentales de laboratoire, pas des preuves formelles,
+  et n'emportent aucune autorisation de production.
+keywords:
+  - gouvernance de l'action
+  - gouvernance d'agents d'IA
+  - séparation des pouvoirs
+  - autorité et mandats
+  - qualification expérimentale

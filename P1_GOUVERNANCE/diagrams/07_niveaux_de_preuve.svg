@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="600" viewBox="0 0 1000 600" role="img" aria-labelledby="t d" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+<title id="t">Preuve scientifique, qualification sandbox et autorisation opérationnelle</title>
+<desc id="d">Quatre niveaux distincts qui ne s'infèrent pas les uns des autres: preuve formelle (non établie), validation expérimentale sandbox (472/472), attestation indépendante (non qualifiée), autorisation opérationnelle (HOLD).</desc>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8796a5"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<rect x="40" y="20" width="920" height="100" rx="10" fill="#fde8e8" stroke="#c0392b" stroke-width="1.5"/>
+<text x="50" y="42" font-size="14" font-weight="bold" fill="#1f3a5f" text-anchor="start">1 · Preuve formelle (mathématique)</text>
+<text x="50" y="62" font-size="12.5" font-weight="normal" fill="#1b2733" text-anchor="start">Aucune des 105 dispositions n'est formellement prouvée (0/105). Un modèle formel candidat d'une frontière de langage existe; sa</text>
+<text x="50" y="78.5" font-size="12.5" font-weight="normal" fill="#1b2733" text-anchor="start">conformité au runtime n'est pas établie.</text>
+<rect x="40" y="150" width="920" height="100" rx="10" fill="#e5f4ea" stroke="#2e8b57" stroke-width="1.5"/>
+<text x="50" y="172" font-size="14" font-weight="bold" fill="#1f3a5f" text-anchor="start">2 · Validation expérimentale en laboratoire (sandbox)</text>
+<text x="50" y="192" font-size="12.5" font-weight="normal" fill="#1b2733" text-anchor="start">472/472 qualifications fonctionnelles, 105/105 dispositions fonctionnellement démontrées sur données synthétiques. Démontre un</text>
+<text x="50" y="208.5" font-size="12.5" font-weight="normal" fill="#1b2733" text-anchor="start">comportement observé, pas une propriété universelle.</text>
+<rect x="40" y="280" width="920" height="100" rx="10" fill="#fde8e8" stroke="#c0392b" stroke-width="1.5"/>
+<text x="50" y="302" font-size="14" font-weight="bold" fill="#1f3a5f" text-anchor="start">3 · Qualification indépendante</text>
+<text x="50" y="322" font-size="12.5" font-weight="normal" fill="#1b2733" text-anchor="start">Attestation indépendante opérationnelle (C132) : non qualifiée. Revue scientifique indépendante : préparée, sous charte, non</text>
+<text x="50" y="338.5" font-size="12.5" font-weight="normal" fill="#1b2733" text-anchor="start">réalisée.</text>
+<rect x="40" y="410" width="920" height="100" rx="10" fill="#fff3dc" stroke="#c98a12" stroke-width="1.5"/>
+<text x="50" y="432" font-size="14" font-weight="bold" fill="#1f3a5f" text-anchor="start">4 · Autorisation opérationnelle</text>
+<text x="50" y="452" font-size="12.5" font-weight="normal" fill="#1b2733" text-anchor="start">Production : HOLD. Ratification constitutionnelle, validation juridique, activation : en attente. Aucune n'est revendiquée.</text>
+<line x1="500" y1="120" x2="500" y2="150" stroke="#8796a5" stroke-width="2" stroke-dasharray="4,4" marker-end="url(#ah)"/>
+<line x1="500" y1="250" x2="500" y2="280" stroke="#8796a5" stroke-width="2" stroke-dasharray="4,4" marker-end="url(#ah)"/>
+<line x1="500" y1="380" x2="500" y2="410" stroke="#8796a5" stroke-width="2" stroke-dasharray="4,4" marker-end="url(#ah)"/>
+<text x="520" y="140" font-size="11.5" font-weight="normal" fill="#5b6b7a" text-anchor="start">ne s'infère pas</text>
+<text x="520" y="270" font-size="11.5" font-weight="normal" fill="#5b6b7a" text-anchor="start">ne s'infère pas</text>
+<text x="520" y="400" font-size="11.5" font-weight="normal" fill="#5b6b7a" text-anchor="start">ne s'infère pas</text>
+<rect x="40" y="535" width="920" height="50" rx="10" fill="#f1f3f5" stroke="#8a96a3" stroke-width="1.5"/>
+<text x="50" y="557" font-size="14" font-weight="bold" fill="#1f3a5f" text-anchor="start">Hors échelle : démonstrateur pédagogique (9 scénarios, 29 étapes)</text>
+</svg>

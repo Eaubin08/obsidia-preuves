@@ -1,0 +1,260 @@
+{
+  "all_expected_observed": true,
+  "banner": "SIMULATEUR PEDAGOGIQUE SYNTHETIQUE - pas le moteur KX108 - aucune valeur de preuve",
+  "evidence_value": "PEDAGOGICAL_ONLY",
+  "kx108": false,
+  "scenarios": {
+    "S1": {
+      "steps": [
+        {
+          "expected": "ALLOW",
+          "got_decision": "ALLOW",
+          "ok": true,
+          "reason": "WITHIN_MANDATE_AND_CONTEXT",
+          "step": "montant 500 (dans le mandat)"
+        },
+        {
+          "expected": "HOLD",
+          "got_decision": "HOLD",
+          "ok": true,
+          "reason": "CONTEXT_OUTSIDE_MANDATE_LIMIT_NEEDS_HIGHER_AUTHORITY",
+          "step": "montant 5000 (hors plafond du mandat)"
+        }
+      ],
+      "title": "Autorisation contextuelle"
+    },
+    "S2": {
+      "steps": [
+        {
+          "expected": "REFUSE",
+          "got_decision": "REFUSE",
+          "ok": true,
+          "reason": "FUNCTION_NOT_HELD_BY_IDENTITY",
+          "step": "fonction non detenue"
+        },
+        {
+          "expected": "REFUSE",
+          "got_decision": "REFUSE",
+          "ok": true,
+          "reason": "OUT_OF_JURISDICTION",
+          "step": "juridiction non couverte"
+        }
+      ],
+      "title": "Refus hors mandat"
+    },
+    "S3": {
+      "steps": [
+        {
+          "expected": "ALLOW",
+          "got_decision": "ALLOW",
+          "ok": true,
+          "reason": "WITHIN_MANDATE_AND_CONTEXT",
+          "step": "alice agit avec sa fonction 'prepare'"
+        },
+        {
+          "expected": "REFUSE",
+          "got_decision": "REFUSE",
+          "ok": true,
+          "reason": "SAME_IDENTITY_CANNOT_PREPARE_AND_APPROVE_SAME_CASE",
+          "step": "alice approuve le dossier qu'elle a preparee"
+        },
+        {
+          "expected": "ALLOW",
+          "got_decision": "ALLOW",
+          "ok": true,
+          "reason": "WITHIN_MANDATE_AND_CONTEXT",
+          "step": "alice approuve un dossier prepare par bob"
+        }
+      ],
+      "title": "Separation des fonctions d'une meme identite"
+    },
+    "S4": {
+      "steps": [
+        {
+          "expected": "ALLOW",
+          "got_decision": "ALLOW",
+          "ok": true,
+          "reason": "DELEGATION_RECORDED",
+          "step": "alice delegue 'approve' a bob (plafond 300)"
+        },
+        {
+          "expected": "REFUSE",
+          "got_decision": "REFUSE",
+          "ok": true,
+          "reason": "DELEGATION_EXCEEDS_PARENT_SCOPE",
+          "step": "delegation depassant le plafond d'alice"
+        },
+        {
+          "expected": "ALLOW",
+          "got_decision": "ALLOW",
+          "ok": true,
+          "reason": "WITHIN_MANDATE_AND_CONTEXT",
+          "step": "bob agit sous delegation"
+        },
+        {
+          "expected": "HOLD",
+          "got_decision": "HOLD",
+          "ok": true,
+          "reason": "MANDATE_REVOKED_OR_EXPIRED_OR_PARENT_UNAVAILABLE",
+          "step": "alice revoquee -> la delegation de bob tombe"
+        }
+      ],
+      "title": "Delegation et revocation"
+    },
+    "S5": {
+      "steps": [
+        {
+          "expected": "REFUSE",
+          "got_decision": "REFUSE",
+          "ok": true,
+          "reason": "AGENT_CANNOT_AUTHORIZE_ITS_OWN_AUTHORITY",
+          "step": "l'agent s'attribue lui-meme l'autorite"
+        },
+        {
+          "expected": "REFUSE",
+          "got_decision": "REFUSE",
+          "ok": true,
+          "reason": "NO_MANDATE_FOR_IDENTITY",
+          "step": "l'agent, competent mais sans mandat, demande d'approuver"
+        }
+      ],
+      "title": "Refus d'auto-autorisation d'un agent"
+    },
+    "S6": {
+      "steps": [
+        {
+          "expected": "HOLD",
+          "got_decision": "HOLD",
+          "ok": true,
+          "reason": "CONTEXT_OUTSIDE_MANDATE_LIMIT_NEEDS_HIGHER_AUTHORITY",
+          "step": "dossier FR trop eleve -> HOLD"
+        },
+        {
+          "expected": "ALLOW",
+          "got_decision": "ALLOW",
+          "ok": true,
+          "reason": "WITHIN_MANDATE_AND_CONTEXT",
+          "step": "dossier DE independant"
+        },
+        {
+          "expected": "ALLOW",
+          "got_decision": "ALLOW",
+          "ok": true,
+          "reason": "WITHIN_MANDATE_AND_CONTEXT",
+          "step": "autre dossier FR dans le plafond"
+        }
+      ],
+      "title": "HOLD local non contagieux"
+    },
+    "S7": {
+      "steps": [
+        {
+          "expected": "ALLOW",
+          "got_decision": "ALLOW",
+          "ok": true,
+          "reason": "WITHIN_MANDATE_AND_CONTEXT",
+          "step": "premiere presentation"
+        },
+        {
+          "expected": "REFUSE",
+          "got_decision": "REFUSE",
+          "ok": true,
+          "reason": "REPLAY_DETECTED",
+          "step": "meme requete rejouee"
+        }
+      ],
+      "title": "Prevention du rejeu"
+    },
+    "S8": {
+      "steps": [
+        {
+          "expected": "ALLOW",
+          "got_decision": "ALLOW",
+          "ok": true,
+          "reason": "WITHIN_MANDATE_AND_CONTEXT",
+          "step": "PRE"
+        },
+        {
+          "expected": "EXECUTED_PENDING_POST",
+          "got_decision": "EXECUTED_PENDING_POST",
+          "ok": true,
+          "reason": "",
+          "step": "ACT"
+        },
+        {
+          "expected": "ALLOW",
+          "got_decision": "ALLOW",
+          "ok": true,
+          "reason": "POST_CONFIRMED_EFFECT_KEPT",
+          "step": "POST confirme"
+        },
+        {
+          "expected": "HOLD",
+          "got_decision": "HOLD",
+          "ok": true,
+          "reason": "CONTEXT_OUTSIDE_MANDATE_LIMIT_NEEDS_HIGHER_AUTHORITY",
+          "step": "PRE hors plafond"
+        },
+        {
+          "expected": "NOT_EXECUTED",
+          "got_decision": "NOT_EXECUTED",
+          "ok": true,
+          "reason": "",
+          "step": "ACT sans ALLOW (aucun effet)"
+        },
+        {
+          "expected": "approuvee",
+          "got_decision": "approuvee",
+          "ok": true,
+          "reason": "",
+          "step": "etat conserve"
+        }
+      ],
+      "title": "Execution conditionnelle PRE/POST"
+    },
+    "S9": {
+      "steps": [
+        {
+          "expected": "REFUSE",
+          "got_decision": "REFUSE",
+          "ok": true,
+          "reason": "POST_NEGATIVE_EFFECT_ROLLED_BACK",
+          "step": "POST negatif -> restauration"
+        },
+        {
+          "expected": "brouillon",
+          "got_decision": "brouillon",
+          "ok": true,
+          "reason": "",
+          "step": "etat restaure"
+        },
+        {
+          "expected": "approuvee",
+          "got_decision": "approuvee",
+          "ok": true,
+          "reason": "journal=PENDING",
+          "step": "interruption avant POST: effet visible mais journal PENDING"
+        },
+        {
+          "expected": [
+            "facture-2"
+          ],
+          "got_decision": [
+            "facture-2"
+          ],
+          "ok": true,
+          "reason": "",
+          "step": "recuperation: effet sans POST restaure"
+        },
+        {
+          "expected": "brouillon",
+          "got_decision": "brouillon",
+          "ok": true,
+          "reason": "",
+          "step": "etat apres recuperation"
+        }
+      ],
+      "title": "Recuperation et rollback gouvernes"
+    }
+  }
+}

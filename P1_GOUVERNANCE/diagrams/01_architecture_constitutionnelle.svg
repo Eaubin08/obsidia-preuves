@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="800" viewBox="0 0 1040 800" role="img" aria-labelledby="t d" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+<title id="t">Architecture constitutionnelle globale de P1</title>
+<desc id="d">Schéma conceptuel: la constitution borne toutes les autorités; le noyau KX108 décide; Sigma, Brody et Obsidure proposent; Binder et Writer exécutent après ALLOW; les acteurs sont gouvernés par juridiction.</desc>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8796a5"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<rect x="20" y="16" width="1000" height="70" rx="10" fill="#efe9f8" stroke="#6b4fa3" stroke-width="1.5"/>
+<text x="520" y="38" font-size="14" font-weight="bold" fill="#1f3a5f" text-anchor="middle">CONSTITUTION</text>
+<text x="520" y="58" font-size="12.5" font-weight="normal" fill="#1b2733" text-anchor="middle">Limites opposables à toutes les autorités. Projet de texte V0.3, non ratifié à ce jour.</text>
+<rect x="20" y="112" width="320" height="92" rx="10" fill="#efe9f8" stroke="#6b4fa3" stroke-width="1.5"/>
+<text x="30" y="134" font-size="14" font-weight="bold" fill="#1f3a5f" text-anchor="start">Fondateur et autorités constituantes</text>
+<text x="30" y="154" font-size="12.5" font-weight="normal" fill="#1b2733" text-anchor="start">Constituent les autorités.</text>
+<rect x="360" y="112" width="320" height="92" rx="10" fill="#efe9f8" stroke="#6b4fa3" stroke-width="1.5"/>
+<text x="370" y="134" font-size="14" font-weight="bold" fill="#1f3a5f" text-anchor="start">Registraire</text>
+<text x="370" y="154" font-size="12.5" font-weight="normal" fill="#1b2733" text-anchor="start">Enregistrement des autorités (registres de</text>
+<text x="370" y="170.5" font-size="12.5" font-weight="normal" fill="#1b2733" text-anchor="start">mandats).</text>
+<rect x="700" y="112" width="320" height="92" rx="10" fill="#efe9f8" stroke="#6b4fa3" stroke-width="1.5"/>
+<text x="710" y="134" font-size="14" font-weight="bold" fill="#1f3a5f" text-anchor="start">Vérificateurs</text>
+<text x="710" y="154" font-size="12.5" font-weight="normal" fill="#1b2733" text-anchor="start">Preuves et conformité.</text>
+<line x1="180" y1="86" x2="180" y2="112" stroke="#6b4fa3" stroke-width="2" marker-end="url(#ah)"/>
+<line x1="520" y1="86" x2="520" y2="112" stroke="#6b4fa3" stroke-width="2" marker-end="url(#ah)"/>
+<line x1="860" y1="86" x2="860" y2="112" stroke="#6b4fa3" stroke-width="2" marker-end="url(#ah)"/>
+<rect x="20" y="250" width="300" height="150" rx="10" fill="#fff3dc" stroke="#c98a12" stroke-width="1.5"/>
+<text x="30" y="272" font-size="14" font-weight="bold" fill="#1f3a5f" text-anchor="start">Périphérie consultative</text>
+<text x="30" y="292" font-size="12.5" font-weight="normal" fill="#1b2733" text-anchor="start">Sigma : mesures et avis. Guard, META,</text>
+<text x="30" y="308.5" font-size="12.5" font-weight="normal" fill="#1b2733" text-anchor="start">routeurs.</text>
+<text x="30" y="325" font-size="12.5" font-weight="normal" fill="#1b2733" text-anchor="start">Obsidure : propositions de construction</text>
+<text x="30" y="341.5" font-size="12.5" font-weight="normal" fill="#1b2733" text-anchor="start">ou de réparation.</text>
+<text x="30" y="358" font-size="12.5" font-weight="normal" fill="#1b2733" text-anchor="start">Non souveraine : éclaire, ne décide</text>
+<text x="30" y="374.5" font-size="12.5" font-weight="normal" fill="#1b2733" text-anchor="start">pas.</text>
+<rect x="720" y="250" width="300" height="150" rx="10" fill="#fff3dc" stroke="#c98a12" stroke-width="1.5"/>
+<text x="730" y="272" font-size="14" font-weight="bold" fill="#1f3a5f" text-anchor="start">Cognition</text>
+<text x="730" y="292" font-size="12.5" font-weight="normal" fill="#1b2733" text-anchor="start">Brody, moteurs cognitifs, mémoire</text>
+<text x="730" y="308.5" font-size="12.5" font-weight="normal" fill="#1b2733" text-anchor="start">fractale.</text>
+<text x="730" y="325" font-size="12.5" font-weight="normal" fill="#1b2733" text-anchor="start">Analysent et proposent (par exemple</text>
+<text x="730" y="341.5" font-size="12.5" font-weight="normal" fill="#1b2733" text-anchor="start">revue de neutralité sémantique).</text>
+<text x="730" y="358" font-size="12.5" font-weight="normal" fill="#1b2733" text-anchor="start">Non souveraine.</text>
+<rect x="350" y="250" width="340" height="150" rx="10" fill="#e5f4ea" stroke="#2e8b57" stroke-width="1.5"/>
+<text x="520" y="272" font-size="14" font-weight="bold" fill="#1f3a5f" text-anchor="middle">KX108 — noyau décisionnel</text>
+<text x="520" y="292" font-size="12.5" font-weight="normal" fill="#1b2733" text-anchor="middle">Décide de l'admissibilité de l'exécution.</text>
+<text x="520" y="308.5" font-size="12.5" font-weight="normal" fill="#1b2733" text-anchor="middle">Issue explicite : ALLOW, HOLD ou BLOCK.</text>
+<text x="520" y="325" font-size="12.5" font-weight="normal" fill="#1b2733" text-anchor="middle">Seule autorité de décision (invariant</text>
+<text x="520" y="341.5" font-size="12.5" font-weight="normal" fill="#1b2733" text-anchor="middle">KX108_ONLY).</text>
+<line x1="320" y1="325" x2="350" y2="325" stroke="#c98a12" stroke-width="2" marker-end="url(#ah)"/>
+<line x1="720" y1="325" x2="690" y2="325" stroke="#c98a12" stroke-width="2" marker-end="url(#ah)"/>
+<text x="222" y="242" font-size="11" font-weight="normal" fill="#5b6b7a" text-anchor="start">propositions, avis</text>
+<text x="722" y="242" font-size="11" font-weight="normal" fill="#5b6b7a" text-anchor="start">propositions, analyses</text>
+<line x1="520" y1="204" x2="520" y2="250" stroke="#6b4fa3" stroke-width="2" stroke-dasharray="5,4" marker-end="url(#ah)"/>
+<text x="530" y="232" font-size="11" font-weight="normal" fill="#5b6b7a" text-anchor="start">autorités reconnues</text>
+<rect x="20" y="450" width="300" height="110" rx="10" fill="#e6f0fb" stroke="#2f6db5" stroke-width="1.5"/>
+<text x="30" y="472" font-size="14" font-weight="bold" fill="#1f3a5f" text-anchor="start">Couches systémiques OS0 à OS4</text>
+<text x="30" y="492" font-size="12.5" font-weight="normal" fill="#1b2733" text-anchor="start">Parcours des demandes. Chaque couche</text>
+<text x="30" y="508.5" font-size="12.5" font-weight="normal" fill="#1b2733" text-anchor="start">conserve le contexte d'autorité ou</text>
+<text x="30" y="525" font-size="12.5" font-weight="normal" fill="#1b2733" text-anchor="start">s'arrête en HOLD.</text>
+<rect x="350" y="450" width="340" height="110" rx="10" fill="#e6f0fb" stroke="#2f6db5" stroke-width="1.5"/>
+<text x="360" y="472" font-size="14" font-weight="bold" fill="#1f3a5f" text-anchor="start">Exécution gouvernée</text>
+<text x="360" y="492" font-size="12.5" font-weight="normal" fill="#1b2733" text-anchor="start">Binder, Writer, exécuteurs, agents.</text>
+<text x="360" y="508.5" font-size="12.5" font-weight="normal" fill="#1b2733" text-anchor="start">N'agissent qu'après un ALLOW propre à</text>
+<text x="360" y="525" font-size="12.5" font-weight="normal" fill="#1b2733" text-anchor="start">l'opération, puis contrôle POST.</text>
+<rect x="720" y="450" width="300" height="110" rx="10" fill="#e6f0fb" stroke="#2f6db5" stroke-width="1.5"/>
+<text x="730" y="472" font-size="14" font-weight="bold" fill="#1f3a5f" text-anchor="start">Preuve, audit, replay</text>
+<text x="730" y="492" font-size="12.5" font-weight="normal" fill="#1b2733" text-anchor="start">Reçus, journaux, anti-rejeu,</text>
+<text x="730" y="508.5" font-size="12.5" font-weight="normal" fill="#1b2733" text-anchor="start">restitution. Rien n'est supposé : tout</text>
+<text x="730" y="525" font-size="12.5" font-weight="normal" fill="#1b2733" text-anchor="start">effet laisse une trace.</text>
+<line x1="520" y1="400" x2="520" y2="450" stroke="#2e8b57" stroke-width="2" marker-end="url(#ah)"/>
+<text x="526" y="421" font-size="11" font-weight="normal" fill="#5b6b7a" text-anchor="start">ALLOW seulement</text>
+<line x1="350" y1="505" x2="320" y2="505" stroke="#2f6db5" stroke-width="2" marker-end="url(#ah)"/>
+<line x1="690" y1="505" x2="720" y2="505" stroke="#2f6db5" stroke-width="2" marker-end="url(#ah)"/>
+<rect x="20" y="620" width="235" height="96" rx="10" fill="#f1f3f5" stroke="#8a96a3" stroke-width="1.5"/>
+<text x="30" y="642" font-size="14" font-weight="bold" fill="#1f3a5f" text-anchor="start">Particuliers</text>
+<text x="30" y="662" font-size="12.5" font-weight="normal" fill="#1b2733" text-anchor="start">Juridiction personnelle</text>
+<rect x="275" y="620" width="235" height="96" rx="10" fill="#f1f3f5" stroke="#8a96a3" stroke-width="1.5"/>
+<text x="285" y="642" font-size="14" font-weight="bold" fill="#1f3a5f" text-anchor="start">Organisations</text>
+<text x="285" y="662" font-size="12.5" font-weight="normal" fill="#1b2733" text-anchor="start">Juridiction organisationnelle</text>
+<rect x="530" y="620" width="235" height="96" rx="10" fill="#f1f3f5" stroke="#8a96a3" stroke-width="1.5"/>
+<text x="540" y="642" font-size="14" font-weight="bold" fill="#1f3a5f" text-anchor="start">Institutions</text>
+<text x="540" y="662" font-size="12.5" font-weight="normal" fill="#1b2733" text-anchor="start">Relations d'autorité</text>
+<text x="540" y="678.5" font-size="12.5" font-weight="normal" fill="#1b2733" text-anchor="start">institutionnelles</text>
+<rect x="785" y="620" width="235" height="96" rx="10" fill="#f1f3f5" stroke="#8a96a3" stroke-width="1.5"/>
+<text x="795" y="642" font-size="14" font-weight="bold" fill="#1f3a5f" text-anchor="start">Agents et logiciels du</text>
+<text x="795" y="660" font-size="14" font-weight="bold" fill="#1f3a5f" text-anchor="start">client</text>
+<text x="795" y="680" font-size="12.5" font-weight="normal" fill="#1b2733" text-anchor="start">Conservés par le client,</text>
+<text x="795" y="696.5" font-size="12.5" font-weight="normal" fill="#1b2733" text-anchor="start">gouvernés par P1</text>
+<line x1="170" y1="620" x2="170" y2="560" stroke="#8a96a3" stroke-width="2" marker-end="url(#ah)"/>
+<text x="176" y="586" font-size="11" font-weight="normal" fill="#5b6b7a" text-anchor="start">demandes</text>
+<line x1="520" y1="560" x2="520" y2="620" stroke="#8a96a3" stroke-width="2" marker-end="url(#ah)"/>
+<text x="526" y="586" font-size="11" font-weight="normal" fill="#5b6b7a" text-anchor="start">effets gouvernés</text>
+<text x="20" y="750" font-size="12" font-weight="normal" fill="#5b6b7a" text-anchor="start">Lecture : les flèches indiquent des flux de responsabilité conceptuels, pas des interfaces techniques.</text>
+<text x="20" y="772" font-size="12" font-weight="normal" fill="#5b6b7a" text-anchor="start">Aucune clé, aucun registre actif et aucun mécanisme interne n'est représenté.</text>
+</svg>

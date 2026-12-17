@@ -41,3 +41,12 @@ Pour **Universal World Graph**, la règle d’acquisition suivie est : lire temp
 - **Portail scientifique en ligne** : https://eaubin08.github.io/obsidia-preuves/
 - **Dépôt Universal World Graph** : https://github.com/Eaubin08/universal-world-graph
 - **Statut de publication** : `FREEZE / RELEASE = HOLD` (vérification des pièces et périmètres autorisés).
+
+<!-- OBSIDIA_P1_GOUVERNANCE -->
+## OBSIDIA P1 - Gouvernance universelle
+
+- [Vitrine scientifique, architecturale et produit](P1_GOUVERNANCE/README.md)
+- Livre blanc et elements de revue : sur demande, sous [charte de confidentialite](P1_GOUVERNANCE/legal/CHARTE_CONFIDENTIALITE_DRAFT.md)
+
+Tous droits reserves : lecture et test seulement. Statut : FREEZE = HOLD, RELEASE = HOLD.
+<!-- /OBSIDIA_P1_GOUVERNANCE -->

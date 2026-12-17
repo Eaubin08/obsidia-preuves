@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="600" viewBox="0 0 1060 600" role="img" aria-labelledby="t d" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+<title id="t">Gouvernance multi-agents</title>
+<desc id="d">Les agents compétents proposent mais ne sont pas souverains: Sigma donne des avis, KX108 décide, l'exécution suit un ALLOW. Les agents ne s'auto-autorisent pas.</desc>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8796a5"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<rect x="20" y="40" width="200" height="95" rx="10" fill="#f1f3f5" stroke="#8a96a3" stroke-width="1.5"/>
+<text x="30" y="62" font-size="14" font-weight="bold" fill="#1f3a5f" text-anchor="start">Agent A</text>
+<text x="30" y="82" font-size="12.5" font-weight="normal" fill="#1b2733" text-anchor="start">Compétent, non souverain.</text>
+<line x1="220" y1="87" x2="285" y2="87" stroke="#8a96a3" stroke-width="2" marker-end="url(#ah)"/>
+<rect x="20" y="160" width="200" height="95" rx="10" fill="#f1f3f5" stroke="#8a96a3" stroke-width="1.5"/>
+<text x="30" y="182" font-size="14" font-weight="bold" fill="#1f3a5f" text-anchor="start">Agent B</text>
+<text x="30" y="202" font-size="12.5" font-weight="normal" fill="#1b2733" text-anchor="start">Compétent, non souverain.</text>
+<line x1="220" y1="207" x2="285" y2="207" stroke="#8a96a3" stroke-width="2" marker-end="url(#ah)"/>
+<rect x="20" y="280" width="200" height="95" rx="10" fill="#f1f3f5" stroke="#8a96a3" stroke-width="1.5"/>
+<text x="30" y="302" font-size="14" font-weight="bold" fill="#1f3a5f" text-anchor="start">Outils et logiciels du</text>
+<text x="30" y="320" font-size="14" font-weight="bold" fill="#1f3a5f" text-anchor="start">client</text>
+<text x="30" y="340" font-size="12.5" font-weight="normal" fill="#1b2733" text-anchor="start">Compétent, non souverain.</text>
+<line x1="220" y1="327" x2="285" y2="327" stroke="#8a96a3" stroke-width="2" marker-end="url(#ah)"/>
+<rect x="285" y="40" width="210" height="335" rx="10" fill="#fff3dc" stroke="#c98a12" stroke-width="1.5"/>
+<text x="295" y="62" font-size="14" font-weight="bold" fill="#1f3a5f" text-anchor="start">Propositions</text>
+<text x="295" y="82" font-size="12.5" font-weight="normal" fill="#1b2733" text-anchor="start">Toute action envisagée est</text>
+<text x="295" y="98.5" font-size="12.5" font-weight="normal" fill="#1b2733" text-anchor="start">d'abord une proposition.</text>
+<text x="295" y="115" font-size="12.5" font-weight="normal" fill="#1b2733" text-anchor="start">Proposer n'autorise rien.</text>
+<text x="295" y="131.5" font-size="12.5" font-weight="normal" fill="#1b2733" text-anchor="start">Un agent ne peut ni</text>
+<text x="295" y="148" font-size="12.5" font-weight="normal" fill="#1b2733" text-anchor="start">s'attribuer l'autorité, ni</text>
+<text x="295" y="164.5" font-size="12.5" font-weight="normal" fill="#1b2733" text-anchor="start">approuver sa propre</text>
+<text x="295" y="181" font-size="12.5" font-weight="normal" fill="#1b2733" text-anchor="start">proposition.</text>
+<rect x="540" y="40" width="230" height="150" rx="10" fill="#fff3dc" stroke="#c98a12" stroke-width="1.5"/>
+<text x="550" y="62" font-size="14" font-weight="bold" fill="#1f3a5f" text-anchor="start">Avis consultatifs</text>
+<text x="550" y="82" font-size="12.5" font-weight="normal" fill="#1b2733" text-anchor="start">Sigma : mesures, avis.</text>
+<text x="550" y="98.5" font-size="12.5" font-weight="normal" fill="#1b2733" text-anchor="start">Obsidure, Brody :</text>
+<text x="550" y="115" font-size="12.5" font-weight="normal" fill="#1b2733" text-anchor="start">propositions et analyses.</text>
+<text x="550" y="131.5" font-size="12.5" font-weight="normal" fill="#1b2733" text-anchor="start">Éclairent, ne décident pas.</text>
+<line x1="495" y1="115" x2="540" y2="115" stroke="#c98a12" stroke-width="2" marker-end="url(#ah)"/>
+<rect x="540" y="225" width="230" height="150" rx="10" fill="#e5f4ea" stroke="#2e8b57" stroke-width="1.5"/>
+<text x="550" y="247" font-size="14" font-weight="bold" fill="#1f3a5f" text-anchor="start">KX108 — décision PRE</text>
+<text x="550" y="267" font-size="12.5" font-weight="normal" fill="#1b2733" text-anchor="start">Évalue mandat, juridiction,</text>
+<text x="550" y="283.5" font-size="12.5" font-weight="normal" fill="#1b2733" text-anchor="start">contexte, preuves.</text>
+<text x="550" y="300" font-size="12.5" font-weight="normal" fill="#1b2733" text-anchor="start">ALLOW, HOLD ou BLOCK.</text>
+<line x1="655" y1="190" x2="655" y2="225" stroke="#c98a12" stroke-width="2" marker-end="url(#ah)"/>
+<text x="661" y="203.5" font-size="11" font-weight="normal" fill="#5b6b7a" text-anchor="start">avis</text>
+<line x1="495" y1="300" x2="540" y2="300" stroke="#2e8b57" stroke-width="2" marker-end="url(#ah)"/>
+<rect x="815" y="225" width="225" height="150" rx="10" fill="#e6f0fb" stroke="#2f6db5" stroke-width="1.5"/>
+<text x="825" y="247" font-size="14" font-weight="bold" fill="#1f3a5f" text-anchor="start">Exécution gouvernée</text>
+<text x="825" y="267" font-size="12.5" font-weight="normal" fill="#1b2733" text-anchor="start">Après ALLOW seulement, puis</text>
+<text x="825" y="283.5" font-size="12.5" font-weight="normal" fill="#1b2733" text-anchor="start">POST, reçu et audit.</text>
+<line x1="770" y1="300" x2="815" y2="300" stroke="#2e8b57" stroke-width="2" marker-end="url(#ah)"/>
+<rect x="20" y="420" width="500" height="150" rx="10" fill="#e6f0fb" stroke="#2f6db5" stroke-width="1.5"/>
+<text x="30" y="442" font-size="14" font-weight="bold" fill="#1f3a5f" text-anchor="start">Propriétés recherchées</text>
+<text x="30" y="462" font-size="12.5" font-weight="normal" fill="#1b2733" text-anchor="start">Un agent peut être très compétent sans être souverain.</text>
+<text x="30" y="478.5" font-size="12.5" font-weight="normal" fill="#1b2733" text-anchor="start">Retirer un mandat retire l'autorité sans toucher à la compétence.</text>
+<text x="30" y="495" font-size="12.5" font-weight="normal" fill="#1b2733" text-anchor="start">Un HOLD sur un agent ou un dossier ne contamine pas les autres.</text>
+<rect x="550" y="420" width="490" height="150" rx="10" fill="#fde8e8" stroke="#c0392b" stroke-width="1.5"/>
+<text x="560" y="442" font-size="14" font-weight="bold" fill="#1f3a5f" text-anchor="start">Ce que P1 ne prétend pas</text>
+<text x="560" y="462" font-size="12.5" font-weight="normal" fill="#1b2733" text-anchor="start">Rendre les agents « sûrs » en général.</text>
+<text x="560" y="478.5" font-size="12.5" font-weight="normal" fill="#1b2733" text-anchor="start">Remplacer les agents et outils du client : il les gouverne.</text>
+<text x="560" y="495" font-size="12.5" font-weight="normal" fill="#1b2733" text-anchor="start">Le workflow client complet n'est pas encore démontré.</text>
+</svg>
