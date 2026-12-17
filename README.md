@@ -21,7 +21,7 @@ Je ne cherche pas à construire le futur Large Language Model, ni le futur World
 
 - **Obsidia** : l’organisme architectural global (accueil des domaines, circulation du sens, coopération des organes, continuité).
 - **Brody** : l’organe cognitif natif (compréhension, relations, exploration, expérience et capitalisation).
-- **Catégorie scientifique visée** : non figée à ce stade, construite autour de l’expérience, du sens, de la gouvernance et de l’omniscience des possibles.
+- **Oxygène** : horizon de catégorie en construction — trajectoire éducative et développementale fondée sur l’expérience, le sens et l’omniscience des possibles.
 
 ## 3. Chantiers et questions fondamentales
 
