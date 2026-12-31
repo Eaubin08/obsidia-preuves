@@ -76,6 +76,91 @@
         "demonstrated_results_delta": 1
       },
       "entry_sha256": "83fc80639f00600b2528e6497b02b046b97854886400131434252c363ac1039d"
+    },
+    {
+      "index": 0,
+      "recorded_at": "2026-12-31T08:49:46+00:00",
+      "chantier_id": "Harness_Inter_IA",
+      "branch": "main",
+      "commit": "pc-fixe-adaptation",
+      "phase": "OP08",
+      "objective": "Adaptation générique du Harness sur PC_FIXE (source commune, identité stable, isolation, sans campagne métier)",
+      "visibility": "PUBLIC",
+      "capabilities_added_or_connected": [
+        "pc_fixe_adapter",
+        "shared_proofs_index",
+        "machine_profile_queues",
+        "run_pc_fixe_autonomous"
+      ],
+      "engines_and_organs": [
+        "pc_fixe_adapter.py",
+        "maturity_qualification.py",
+        "build_real_queues.py"
+      ],
+      "demonstrated_results": [
+        {
+          "name": "obsidia_tooling_unit_tests",
+          "evidence_level": "QUALIFICATION",
+          "detail": "80/80 passed"
+        },
+        {
+          "name": "gps_connections_confirmed",
+          "evidence_level": "PRESENCE",
+          "detail": "evidence-pipeline, gps_x108_gate, gps_public_claim_guard, observation_schema confirmed; campaigns_executed=False"
+        }
+      ],
+      "unmet_objectives": [
+        "PIL/cv2/numpy/torch_absent_in_harness_venv",
+        "GPS_campaigns_on_hold"
+      ],
+      "failures_and_limits": [
+        "2_inaccessible_pytest_cache_paths_consigned_without_acl_change"
+      ],
+      "remaining_obligations": [
+        "RUN_5MIN_PILOT_CAMPAIGN_PC_FIXE",
+        "RUN_LONG_AUTONOMOUS_CAMPAIGN_PC_FIXE"
+      ],
+      "architectural_changes": [
+        "shared_proof_ref_via_qual_uid",
+        "machine_scoped_queues_preserving_portable"
+      ],
+      "metrics": {
+        "tooling_tests_passed": 80,
+        "business_campaigns_executed": 0,
+        "llm_calls": 0
+      },
+      "attested_relations": [
+        {
+          "producer": "pc_fixe_adapter",
+          "consumer": "build_real_queues"
+        }
+      ],
+      "proof_refs": [
+        {
+          "path": "registres/pc_fixe_sources.json",
+          "sha256": "generic_declaration",
+          "evidence_level": "QUALIFICATION"
+        }
+      ],
+      "delta_from_previous": {
+        "previous_index": null,
+        "new_capabilities": [
+          "machine_profile_queues",
+          "pc_fixe_adapter",
+          "run_pc_fixe_autonomous",
+          "shared_proofs_index"
+        ],
+        "new_limits": [
+          "2_inaccessible_pytest_cache_paths_consigned_without_acl_change"
+        ],
+        "resolved_obligations": [],
+        "newly_opened_obligations": [
+          "RUN_5MIN_PILOT_CAMPAIGN_PC_FIXE",
+          "RUN_LONG_AUTONOMOUS_CAMPAIGN_PC_FIXE"
+        ],
+        "demonstrated_results_delta": 2
+      },
+      "entry_sha256": "fbfa008b896ae2edcfa60979a76f017442bb65706bd92a81cb0a42e9fb5e8bc6"
     }
   ]
 }
