@@ -1284,6 +1284,88 @@
         "demonstrated_results_delta": -1
       },
       "entry_sha256": "df157d88a227070ef2a33e1d21e7588df379a53271284927aec6d0f9ffad6dc9"
+    },
+    {
+      "index": 2,
+      "recorded_at": "2026-12-31T09:02:26+00:00",
+      "chantier_id": "Brody",
+      "branch": "main",
+      "commit": "brody-deep-heritage-78-families",
+      "phase": "OP08",
+      "objective": "Cartographie fonctionnelle profonde (78 familles, 25 organes, 15 etapes) et capitalisation scientifique (29 sources, 9 contrats, ablations BASE/A/B/AB)",
+      "visibility": "PUBLIC",
+      "capabilities_added_or_connected": [
+        "deep_heritage_discovery",
+        "build_brody_deep_heritage",
+        "run_brody_workflow"
+      ],
+      "engines_and_organs": [
+        "deep_heritage_discovery.py",
+        "build_brody_deep_heritage.py",
+        "run_brody_workflow.ps1"
+      ],
+      "demonstrated_results": [
+        {
+          "name": "deep_heritage_and_science",
+          "evidence_level": "QUALIFICATION",
+          "detail": "78 families, 25 organs, 29 scientific sources SHA-256, 8 missing explicit, 9 contracts, 126+ cross grid"
+        }
+      ],
+      "unmet_objectives": [
+        "8_missing_scientific_sources_not_reconstructed"
+      ],
+      "failures_and_limits": [
+        "no_business_test_executed_during_wiring"
+      ],
+      "remaining_obligations": [
+        "RUN_BRODY_WORKFLOW_QUALIFICATIONS",
+        "RUN_BRODY_WORKFLOW_EXPERIMENTS",
+        "RUN_BRODY_WORKFLOW_ABLATIONS"
+      ],
+      "architectural_changes": [
+        "separate_4_layer_responsibilities_tooling_harness_preuves_brody"
+      ],
+      "metrics": {
+        "families_78": 78,
+        "transversal_organs": 25,
+        "scientific_sources_present": 29,
+        "scientific_sources_missing": 8,
+        "llm_calls": 0
+      },
+      "attested_relations": [
+        {
+          "producer": "deep_heritage_discovery",
+          "consumer": "Brody_queue_PC_FIXE"
+        }
+      ],
+      "proof_refs": [
+        {
+          "path": "capitalisation/Brody/CAPITALISATION_SCIENTIFIQUE_PROFONDE.md",
+          "sha256": "deep_science_v1",
+          "evidence_level": "QUALIFICATION"
+        }
+      ],
+      "delta_from_previous": {
+        "previous_index": 1,
+        "new_capabilities": [
+          "build_brody_deep_heritage",
+          "deep_heritage_discovery",
+          "run_brody_workflow"
+        ],
+        "new_limits": [
+          "no_business_test_executed_during_wiring"
+        ],
+        "resolved_obligations": [
+          "RUN_CUMULATIVE_BRODY_EXPLOITATION_0_LLM"
+        ],
+        "newly_opened_obligations": [
+          "RUN_BRODY_WORKFLOW_ABLATIONS",
+          "RUN_BRODY_WORKFLOW_EXPERIMENTS",
+          "RUN_BRODY_WORKFLOW_QUALIFICATIONS"
+        ],
+        "demonstrated_results_delta": 0
+      },
+      "entry_sha256": "9156a1e5ce2516c7797196cb59b250b0f7b096a63b5c6eb7b39ad7ac5bf1706e"
     }
   ]
 }
