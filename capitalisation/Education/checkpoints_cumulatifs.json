@@ -69,6 +69,73 @@
         "demonstrated_results_delta": 1
       },
       "entry_sha256": "32c2c2738cf8a23363ab2c1256b882cd32c02db59d37d0abb607639457ea363c"
+    },
+    {
+      "index": 0,
+      "recorded_at": "2026-12-31T06:32:16+00:00",
+      "chantier_id": "Education",
+      "branch": "integration/capitalisation-scientifique",
+      "commit": "local-qual-queue",
+      "phase": "P05",
+      "objective": "Qualification autonome Education (file persistante, 0 LLM)",
+      "visibility": "PUBLIC",
+      "capabilities_added_or_connected": [
+        "maturity_qualification",
+        "qualification_queue"
+      ],
+      "engines_and_organs": [
+        "maturity_qualification.py",
+        "capitalisation.py"
+      ],
+      "demonstrated_results": [
+        {
+          "name": "queue_run",
+          "evidence_level": "QUALIFICATION",
+          "detail": "scope=Education, executed=3, reused=0, failed=0, blocked=0"
+        }
+      ],
+      "unmet_objectives": [],
+      "failures_and_limits": [
+        "failed=0",
+        "blocked_or_missing=0"
+      ],
+      "remaining_obligations": [],
+      "architectural_changes": [],
+      "metrics": {
+        "executed": 3,
+        "reused": 0,
+        "failed": 0,
+        "blocked": 0,
+        "llm_calls": 0
+      },
+      "attested_relations": [
+        {
+          "producer": "maturity_qualification",
+          "consumer": "capitalisation:Education"
+        }
+      ],
+      "proof_refs": [
+        {
+          "path": "Education_queue.json",
+          "sha256": "59d7fb9ee94efb2099e6c9717be09b7894503d9681f66e6ad75a221f975a41b2",
+          "evidence_level": "QUALIFICATION"
+        }
+      ],
+      "delta_from_previous": {
+        "previous_index": null,
+        "new_capabilities": [
+          "maturity_qualification",
+          "qualification_queue"
+        ],
+        "new_limits": [
+          "blocked_or_missing=0",
+          "failed=0"
+        ],
+        "resolved_obligations": [],
+        "newly_opened_obligations": [],
+        "demonstrated_results_delta": 1
+      },
+      "entry_sha256": "7978592aee3d323e72f9f071c6b51bea045174527a24b944b16c83434f0339d6"
     }
   ]
 }

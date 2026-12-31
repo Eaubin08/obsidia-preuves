@@ -72,6 +72,73 @@
         "demonstrated_results_delta": 1
       },
       "entry_sha256": "86680412c8cef040aea2a3b5791872f3699eee7500049b6276b1f597155a7b27"
+    },
+    {
+      "index": 0,
+      "recorded_at": "2026-12-31T06:32:15+00:00",
+      "chantier_id": "Brody",
+      "branch": "integration/capitalisation-scientifique",
+      "commit": "local-qual-queue",
+      "phase": "P05",
+      "objective": "Qualification autonome Brody (file persistante, 0 LLM)",
+      "visibility": "PUBLIC",
+      "capabilities_added_or_connected": [
+        "maturity_qualification",
+        "qualification_queue"
+      ],
+      "engines_and_organs": [
+        "maturity_qualification.py",
+        "capitalisation.py"
+      ],
+      "demonstrated_results": [
+        {
+          "name": "queue_run",
+          "evidence_level": "QUALIFICATION",
+          "detail": "scope=Brody, executed=3, reused=0, failed=3, blocked=0"
+        }
+      ],
+      "unmet_objectives": [],
+      "failures_and_limits": [
+        "failed=3",
+        "blocked_or_missing=0"
+      ],
+      "remaining_obligations": [],
+      "architectural_changes": [],
+      "metrics": {
+        "executed": 3,
+        "reused": 0,
+        "failed": 3,
+        "blocked": 0,
+        "llm_calls": 0
+      },
+      "attested_relations": [
+        {
+          "producer": "maturity_qualification",
+          "consumer": "capitalisation:Brody"
+        }
+      ],
+      "proof_refs": [
+        {
+          "path": "Brody_queue.json",
+          "sha256": "4bfcd9c5761350a8c5bd1783b517cb68a269360b6a7bdeacdd0fdaf188a61517",
+          "evidence_level": "QUALIFICATION"
+        }
+      ],
+      "delta_from_previous": {
+        "previous_index": null,
+        "new_capabilities": [
+          "maturity_qualification",
+          "qualification_queue"
+        ],
+        "new_limits": [
+          "blocked_or_missing=0",
+          "failed=3"
+        ],
+        "resolved_obligations": [],
+        "newly_opened_obligations": [],
+        "demonstrated_results_delta": 1
+      },
+      "entry_sha256": "0c0794d58f9f4e5bdf6031402fb8ce92e463ebba1f81dd13b5118ec0129aca8d"
     }
   ]
 }

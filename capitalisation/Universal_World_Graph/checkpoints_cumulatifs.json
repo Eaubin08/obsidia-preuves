@@ -68,6 +68,73 @@
         "demonstrated_results_delta": 1
       },
       "entry_sha256": "133c00ba42cdd2e8d384b98be2af55474a2af8cedbb1ed34e0b50eb5cc5d91aa"
+    },
+    {
+      "index": 0,
+      "recorded_at": "2026-12-31T06:31:28+00:00",
+      "chantier_id": "Universal_World_Graph",
+      "branch": "integration/capitalisation-scientifique",
+      "commit": "local-qual-queue",
+      "phase": "P05",
+      "objective": "Qualification autonome Universal_World_Graph (file persistante, 0 LLM)",
+      "visibility": "PUBLIC",
+      "capabilities_added_or_connected": [
+        "maturity_qualification",
+        "qualification_queue"
+      ],
+      "engines_and_organs": [
+        "maturity_qualification.py",
+        "capitalisation.py"
+      ],
+      "demonstrated_results": [
+        {
+          "name": "queue_run",
+          "evidence_level": "QUALIFICATION",
+          "detail": "scope=Universal_World_Graph, executed=3, reused=0, failed=0, blocked=0"
+        }
+      ],
+      "unmet_objectives": [],
+      "failures_and_limits": [
+        "failed=0",
+        "blocked_or_missing=0"
+      ],
+      "remaining_obligations": [],
+      "architectural_changes": [],
+      "metrics": {
+        "executed": 3,
+        "reused": 0,
+        "failed": 0,
+        "blocked": 0,
+        "llm_calls": 0
+      },
+      "attested_relations": [
+        {
+          "producer": "maturity_qualification",
+          "consumer": "capitalisation:Universal_World_Graph"
+        }
+      ],
+      "proof_refs": [
+        {
+          "path": "Universal_World_Graph_queue.json",
+          "sha256": "2f77fec2b8c53aaa5567e405f777355349b8701991452cb3d6c2bcbb1457e4c4",
+          "evidence_level": "QUALIFICATION"
+        }
+      ],
+      "delta_from_previous": {
+        "previous_index": null,
+        "new_capabilities": [
+          "maturity_qualification",
+          "qualification_queue"
+        ],
+        "new_limits": [
+          "blocked_or_missing=0",
+          "failed=0"
+        ],
+        "resolved_obligations": [],
+        "newly_opened_obligations": [],
+        "demonstrated_results_delta": 1
+      },
+      "entry_sha256": "6b88404562daee7d6a864e54d47ad8086faf95a62cb987969803bed69e9a1570"
     }
   ]
 }

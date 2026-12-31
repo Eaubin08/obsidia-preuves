@@ -450,6 +450,154 @@
         "demonstrated_results_delta": 1
       },
       "entry_sha256": "8156f817e179c64caf87a5fb4b95eccfe2f44f2d5a59b682345aa06bf8ad0dbd"
+    },
+    {
+      "index": 5,
+      "recorded_at": "2026-12-31T06:23:02+00:00",
+      "chantier_id": "P1",
+      "branch": "integration/capitalisation-scientifique",
+      "commit": "local-qual-queue",
+      "phase": "P05",
+      "objective": "Qualification autonome file persistante (0 LLM)",
+      "visibility": "PUBLIC",
+      "capabilities_added_or_connected": [
+        "maturity_qualification",
+        "qualification_queue"
+      ],
+      "engines_and_organs": [
+        "maturity_qualification.py",
+        "capitalisation.py"
+      ],
+      "demonstrated_results": [
+        {
+          "name": "queue_run",
+          "evidence_level": "QUALIFICATION",
+          "detail": "executed=0, reused=0, failed=0, blocked=1"
+        }
+      ],
+      "unmet_objectives": [
+        "EDUCATION-R00-AND-UNIFIED-396-TESTS"
+      ],
+      "failures_and_limits": [
+        "failed=0",
+        "blocked_or_missing=1"
+      ],
+      "remaining_obligations": [
+        "OBL-EDUCATION-R00-AND-UNIFIED-396-TESTS:TEST_ABSENT"
+      ],
+      "architectural_changes": [],
+      "metrics": {
+        "executed": 0,
+        "reused": 0,
+        "failed": 0,
+        "blocked": 1,
+        "llm_calls": 0
+      },
+      "attested_relations": [
+        {
+          "producer": "maturity_qualification",
+          "consumer": "capitalisation"
+        }
+      ],
+      "proof_refs": [
+        {
+          "path": "Education_queue.json",
+          "sha256": "f7ac934cf831a694bac36fa7efb45bdde18f468f53fa2b3dc624b7f45d3cf6fb",
+          "evidence_level": "QUALIFICATION"
+        }
+      ],
+      "delta_from_previous": {
+        "previous_index": 4,
+        "new_capabilities": [
+          "maturity_qualification",
+          "qualification_queue"
+        ],
+        "new_limits": [
+          "blocked_or_missing=1",
+          "failed=0"
+        ],
+        "resolved_obligations": [
+          "QUAL-BRODY-18184",
+          "QUAL-EDUCATION-55099",
+          "QUAL-OBSIDURE-13228",
+          "QUAL-P1-10810",
+          "QUAL-UWG-673"
+        ],
+        "newly_opened_obligations": [
+          "OBL-EDUCATION-R00-AND-UNIFIED-396-TESTS:TEST_ABSENT"
+        ],
+        "demonstrated_results_delta": 0
+      },
+      "entry_sha256": "a4c195883ac667a5e3c707e6a358d3da09b5641d7a0ca818ebef5e8b96649c7c"
+    },
+    {
+      "index": 6,
+      "recorded_at": "2026-12-31T06:23:03+00:00",
+      "chantier_id": "P1",
+      "branch": "integration/capitalisation-scientifique",
+      "commit": "local-qual-queue",
+      "phase": "P05",
+      "objective": "Qualification autonome file persistante (0 LLM)",
+      "visibility": "PUBLIC",
+      "capabilities_added_or_connected": [
+        "maturity_qualification",
+        "qualification_queue"
+      ],
+      "engines_and_organs": [
+        "maturity_qualification.py",
+        "capitalisation.py"
+      ],
+      "demonstrated_results": [
+        {
+          "name": "queue_run",
+          "evidence_level": "QUALIFICATION",
+          "detail": "executed=0, reused=0, failed=0, blocked=1"
+        }
+      ],
+      "unmet_objectives": [
+        "UWG-SRC-AND-ARCHIVES-148-TESTS"
+      ],
+      "failures_and_limits": [
+        "failed=0",
+        "blocked_or_missing=1"
+      ],
+      "remaining_obligations": [
+        "OBL-UWG-SRC-AND-ARCHIVES-148-TESTS:TEST_ABSENT"
+      ],
+      "architectural_changes": [],
+      "metrics": {
+        "executed": 0,
+        "reused": 0,
+        "failed": 0,
+        "blocked": 1,
+        "llm_calls": 0
+      },
+      "attested_relations": [
+        {
+          "producer": "maturity_qualification",
+          "consumer": "capitalisation"
+        }
+      ],
+      "proof_refs": [
+        {
+          "path": "Universal_World_Graph_queue.json",
+          "sha256": "988b295072ebeeeee51410ed618516bf62a33ce6a0a543b3701726fb304207d2",
+          "evidence_level": "QUALIFICATION"
+        }
+      ],
+      "delta_from_previous": {
+        "previous_index": 5,
+        "new_capabilities": [],
+        "new_limits": [],
+        "resolved_obligations": [
+          "OBL-EDUCATION-R00-AND-UNIFIED-396-TESTS:TEST_ABSENT"
+        ],
+        "newly_opened_obligations": [
+          "OBL-UWG-SRC-AND-ARCHIVES-148-TESTS:TEST_ABSENT"
+        ],
+        "demonstrated_results_delta": 0
+      },
+      "entry_sha256": "2aa9a5f8c11b9f95e7629ae03692ce7c94d57a6c78d799970b9565113ba44b30"
     }
   ]
 }
