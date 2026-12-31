@@ -1,0 +1,92 @@
+{
+  "chantier_id": "P1",
+  "entries": [
+    {
+      "index": 0,
+      "recorded_at": "2026-12-31T05:34:31+00:00",
+      "chantier_id": "P1",
+      "branch": "integration/harness-lots01-14",
+      "commit": "37269e9dde08153f40900633766cc2f9a2120f56",
+      "phase": "P08",
+      "objective": "Capitalisation automatique LOT01-26 et OPERATIONAL-06 (0 LLM)",
+      "visibility": "PUBLIC",
+      "capabilities_added_or_connected": [
+        "capitalisation_engine",
+        "daily_governance",
+        "portable_transport"
+      ],
+      "engines_and_organs": [
+        "harness_operational.py",
+        "obsidia_tooling.harness.capitalisation"
+      ],
+      "demonstrated_results": [
+        {
+          "name": "cumulative_prequalification",
+          "evidence_level": "QUALIFICATION",
+          "detail": "142/142 PASS CAMP-LOT13-20261231T052219Z-0fee59"
+        },
+        {
+          "name": "daily_cockpit",
+          "evidence_level": "REAL_EXPLOITATION",
+          "detail": "0 LLM calls"
+        }
+      ],
+      "unmet_objectives": [
+        "Freeze effectif",
+        "Validation physique PC fixe"
+      ],
+      "failures_and_limits": [
+        "12 originaux LOT01 indisponibles",
+        "Télémétrie fournisseur UNKNOWN",
+        "RTK grep/ls/wc en échec sur hôte Windows"
+      ],
+      "remaining_obligations": [
+        "OBL-LOT01-12-ORIGINAUX",
+        "OBL-LOT03-9SUR11",
+        "OBL-LOT26-FREEZE"
+      ],
+      "architectural_changes": [
+        "Contrat commun capitalisation v1 inscrit dans Tooling et Obsidia Preuves"
+      ],
+      "metrics": {
+        "checks_passed": 142,
+        "manifest_entries": 2118,
+        "llm_calls": 0
+      },
+      "attested_relations": [
+        {
+          "producer": "capitalisation.py",
+          "consumer": "obsidia-preuves"
+        }
+      ],
+      "proof_refs": [
+        {
+          "path": "111_MANIFEST_CUMULATIF_OP06_SHA256.json",
+          "sha256": "cumulative_2118",
+          "evidence_level": "QUALIFICATION"
+        }
+      ],
+      "delta_from_previous": {
+        "previous_index": null,
+        "new_capabilities": [
+          "capitalisation_engine",
+          "daily_governance",
+          "portable_transport"
+        ],
+        "new_limits": [
+          "12 originaux LOT01 indisponibles",
+          "RTK grep/ls/wc en échec sur hôte Windows",
+          "Télémétrie fournisseur UNKNOWN"
+        ],
+        "resolved_obligations": [],
+        "newly_opened_obligations": [
+          "OBL-LOT01-12-ORIGINAUX",
+          "OBL-LOT03-9SUR11",
+          "OBL-LOT26-FREEZE"
+        ],
+        "demonstrated_results_delta": 2
+      },
+      "entry_sha256": "fdcc5fd730703167227ab32f8942ce39cebc60bb11519187098f484e8ca1426e"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "schema": "obsidia/capitalisation-contract/1",
+  "canonical_reference": "Eaubin08/obsidia-tooling#obsidia/capitalisation-contract/1",
+  "shared_repos": [
+    "Eaubin08/obsidia-tooling",
+    "Eaubin08/obsidia-preuves"
+  ],
+  "private_repo": "Eaubin08/obsidia-preuves-private",
+  "initial_chantiers": [
+    "P1",
+    "Brody",
+    "Education",
+    "Universal_World_Graph",
+    "GPS_Defense_Aviation"
+  ],
+  "evidence_levels": [
+    "DECLARATION",
+    "PRESENCE",
+    "EXECUTION",
+    "FUNCTIONAL_CONSUMPTION",
+    "QUALIFICATION",
+    "REAL_EXPLOITATION"
+  ],
+  "rules": {
+    "distinguish_evidence_levels": true,
+    "never_mix_chantier_metrics": true,
+    "publish_limits_and_negative_results": true,
+    "unavailable_data_remains_unknown": true,
+    "no_secret_in_public_preuves": true,
+    "no_auto_merge_main_or_force_push": true
+  }
+}
