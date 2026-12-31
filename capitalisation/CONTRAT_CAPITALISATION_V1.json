@@ -27,6 +27,26 @@
     "publish_limits_and_negative_results": true,
     "unavailable_data_remains_unknown": true,
     "no_secret_in_public_preuves": true,
-    "no_auto_merge_main_or_force_push": true
-  }
+    "no_auto_merge_main_or_force_push": true,
+    "no_arbitrary_patrimonial_cap": true,
+    "incremental_exhaustion_required": true,
+    "no_sampling_presented_as_exhaustive": true,
+    "distinguish_exhaustive_inventory_from_guarded_execution": true
+  },
+  "semantic_object_fields": [
+    "what_it_is",
+    "what_it_does",
+    "how_it_does_it",
+    "why_it_exists_in_architecture",
+    "mechanisms_algorithms_dimensions",
+    "inputs_outputs_dependencies",
+    "producers_consumers",
+    "attested_functional_relations",
+    "demonstrated_and_undemonstrated_capabilities",
+    "scientific_and_operational_metrics",
+    "proofs_counterexamples_limits",
+    "multidimensional_maturity",
+    "versions_and_evolution",
+    "conservation_connection_qualification_obligations"
+  ]
 }

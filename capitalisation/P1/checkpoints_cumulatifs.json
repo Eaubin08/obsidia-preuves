@@ -304,6 +304,86 @@
         "demonstrated_results_delta": 0
       },
       "entry_sha256": "fb894e2ff6c3e17442786753061c8521f46d8e363ecd295f435a6a1d92df34c7"
+    },
+    {
+      "index": 4,
+      "recorded_at": "2026-12-31T06:04:32+00:00",
+      "chantier_id": "P1",
+      "branch": "integration/capitalisation-scientifique",
+      "commit": "eb24fe6",
+      "phase": "P01",
+      "objective": "Inventaire exhaustif sans plafond (48 452 uniques, 98 136 scénarios)",
+      "visibility": "PUBLIC",
+      "capabilities_added_or_connected": [
+        "no_arbitrary_patrimonial_cap",
+        "incremental_sha256_cache"
+      ],
+      "engines_and_organs": [
+        "capitalisation.py",
+        "maturity_qualification.py"
+      ],
+      "demonstrated_results": [
+        {
+          "name": "uncapped_inventory",
+          "evidence_level": "REAL_EXPLOITATION",
+          "detail": "global_unique=48452, edu_files=86357, total_scenarios=98136"
+        }
+      ],
+      "unmet_objectives": [
+        "Exécution exhaustive Education (55 099) et UWG (673) en campagne longue"
+      ],
+      "failures_and_limits": [
+        "P1 (10 810) et Brody (18 184) bloqués pendant runs actifs"
+      ],
+      "remaining_obligations": [
+        "QUAL-EDUCATION-55099",
+        "QUAL-UWG-673",
+        "QUAL-P1-10810",
+        "QUAL-BRODY-18184",
+        "QUAL-OBSIDURE-13228"
+      ],
+      "architectural_changes": [
+        "Suppression permanente de tout plafond patrimonial dans CONTRAT_CAPITALISATION_V1.json"
+      ],
+      "metrics": {
+        "global_unique_shas": 48452,
+        "shared_across_scopes": 10104,
+        "total_scenarios_discovered": 98136,
+        "llm_calls": 0
+      },
+      "attested_relations": [
+        {
+          "producer": "125_INVENTAIRE_INCREMENTAL_CACHE.json",
+          "consumer": "127_BILAN_FILES_ET_MATURITE_EXHAUSTIF.json"
+        }
+      ],
+      "proof_refs": [
+        {
+          "path": "126_INVENTAIRE_EXHAUSTIF_SANS_PLAFOND.json",
+          "sha256": "uncapped",
+          "evidence_level": "REAL_EXPLOITATION"
+        }
+      ],
+      "delta_from_previous": {
+        "previous_index": 3,
+        "new_capabilities": [
+          "incremental_sha256_cache",
+          "no_arbitrary_patrimonial_cap"
+        ],
+        "new_limits": [
+          "P1 (10 810) et Brody (18 184) bloqués pendant runs actifs"
+        ],
+        "resolved_obligations": [],
+        "newly_opened_obligations": [
+          "QUAL-BRODY-18184",
+          "QUAL-EDUCATION-55099",
+          "QUAL-OBSIDURE-13228",
+          "QUAL-P1-10810",
+          "QUAL-UWG-673"
+        ],
+        "demonstrated_results_delta": 0
+      },
+      "entry_sha256": "2dad0ac316dd5a31faf0394a7b38ebc60dc6ed64f64d42e750de8dd18c09c5c9"
     }
   ]
 }
