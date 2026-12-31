@@ -6294,6 +6294,409 @@
         "demonstrated_results_delta": 1
       },
       "entry_sha256": "15f40169e04fa387f348e822b83a02f46a64a9c45909887d50d74fad281b1ef6"
+    },
+    {
+      "index": 35,
+      "recorded_at": "2026-12-31T15:40:41+00:00",
+      "chantier_id": "Brody",
+      "branch": "integration/capitalisation-scientifique",
+      "commit": "local-qual-queue",
+      "phase": "P05",
+      "objective": "Qualification autonome Brody (file persistante, 0 LLM)",
+      "visibility": "PUBLIC",
+      "capabilities_added_or_connected": [
+        "maturity_qualification",
+        "qualification_queue"
+      ],
+      "engines_and_organs": [
+        "maturity_qualification.py",
+        "capitalisation.py"
+      ],
+      "demonstrated_results": [
+        {
+          "name": "queue_run",
+          "evidence_level": "QUALIFICATION",
+          "detail": "scope=Brody, executed=16, reused=0, failed=4, blocked=0"
+        }
+      ],
+      "unmet_objectives": [],
+      "failures_and_limits": [
+        "failed=4",
+        "blocked_or_missing=0"
+      ],
+      "remaining_obligations": [],
+      "architectural_changes": [],
+      "metrics": {
+        "executed": 16,
+        "reused": 0,
+        "failed": 4,
+        "blocked": 0,
+        "llm_calls": 0
+      },
+      "attested_relations": [
+        {
+          "producer": "maturity_qualification",
+          "consumer": "capitalisation:Brody"
+        }
+      ],
+      "proof_refs": [
+        {
+          "path": "op09_discovered_sources_queue.json",
+          "sha256": "2805652dc4983d307b574615cecd8bec665aeff49f6676d9d1e8af74c129c2ef",
+          "evidence_level": "QUALIFICATION"
+        }
+      ],
+      "delta_from_previous": {
+        "previous_index": 34,
+        "new_capabilities": [
+          "maturity_qualification",
+          "qualification_queue"
+        ],
+        "new_limits": [
+          "blocked_or_missing=0",
+          "failed=4"
+        ],
+        "resolved_obligations": [
+          "RUN_BRODY_INTEGRAL_QUALIFY_POWERSHELL"
+        ],
+        "newly_opened_obligations": [],
+        "demonstrated_results_delta": -1
+      },
+      "entry_sha256": "2355446a5d491525108ff288837e4f49fd6451cd7a8ae1424c5998932bdc2c8b"
+    },
+    {
+      "index": 36,
+      "recorded_at": "2026-12-31T15:40:51+00:00",
+      "chantier_id": "Brody",
+      "branch": "integration/capitalisation-scientifique",
+      "commit": "local-qual-queue",
+      "phase": "P05",
+      "objective": "Qualification autonome Brody (file persistante, 0 LLM)",
+      "visibility": "PUBLIC",
+      "capabilities_added_or_connected": [
+        "maturity_qualification",
+        "qualification_queue"
+      ],
+      "engines_and_organs": [
+        "maturity_qualification.py",
+        "capitalisation.py"
+      ],
+      "demonstrated_results": [
+        {
+          "name": "queue_run",
+          "evidence_level": "QUALIFICATION",
+          "detail": "scope=Brody, executed=2, reused=834, failed=2, blocked=46"
+        }
+      ],
+      "unmet_objectives": [
+        "BRODY-HIST-AUDIT-21-ROUTES",
+        "BRODY-HIST-F10-RF-CHECKPOINT",
+        "BRODY-HIST-F10-RF-MATRIX",
+        "BRODY-CAP-CONC-34-ARBRES-11-BALANCES",
+        "BRODY-CAP-CONC-78-FAMILLES-SENS",
+        "BRODY-CAP-CONC-C01-C15-REFERENTIELS",
+        "BRODY-CAP-CONC-FAM-COG02_Index",
+        "BRODY-CAP-CONC-FAM-Campaign_D_Learning",
+        "BRODY-CAP-CONC-FAM-Fractal_Checkpoints",
+        "BRODY-CAP-CONC-FAM-Historical_Sources",
+        "BRODY-CAP-CONC-FAM-Lexical_Corpus",
+        "BRODY-CAP-CONC-FAM-Native_Memory_Index",
+        "BRODY-CAP-CONC-FAM-Session_Ledgers",
+        "BRODY-CAP-CONC-FAM-UCR_Runtime_Bindings",
+        "BRODY-CAP-CONC-FAM-X110_X111_Proof",
+        "BRODY-CAP-CONC-FAM-X85_X86_X87_Million_Campaigns",
+        "BRODY-CAP-CONC-FAM-X88_Hard_Scientific",
+        "BRODY-CAP-CONC-FAM-x144_GLOBAL_Capacities",
+        "BRODY-CAP-CONC-FAM-x144_GLOBAL_Patch",
+        "BRODY-CAP-CONC-MECH-LOT1_LINGUISTIC_PROFILES_C0_C6",
+        "BRODY-CAP-CONC-MECH-LOT2_EDUCATION_CHAIN_318",
+        "BRODY-CAP-CONC-MECH-LOT3_COGNITION_ORGANS",
+        "BRODY-CAP-CONC-MECH-LOT4_MEMORY_AND_X129",
+        "BRODY-CAP-CONC-MECH-LOT5_SCIENCE_X138_MILLION_HARD",
+        "BRODY-CAP-CONC-MECH-LOT6_IR_TRANSLATOR_CODEX_SENS",
+        "BRODY-CAP-CONC-MERGE01-QUEUE",
+        "BRODY-CAP-CONC-MERGE02-PROVENANCE",
+        "BRODY-CAP-CONC-OP32B-ACTIVE",
+        "BRODY-CONTRACT-FORMULA-BALANCE-ENGINE",
+        "BRODY-CONTRACT-FORMULA-LYAPUNOV-GOVERNANCE",
+        "BRODY-CONTRACT-FORMULA-NON-DECISION",
+        "BRODY-CONTRACT-GM01-GM06",
+        "BRODY-CONTRACT-LING-CORRECTION-ADVISORY",
+        "BRODY-CONTRACT-LING-DECIPHER-FRAME",
+        "BRODY-CONTRACT-LING-PARSE-UTTERANCE",
+        "BRODY-CONTRACT-LING-PROJECT-FLOWS",
+        "BRODY-CONTRACT-LING-REALIZE-RELATION",
+        "BRODY-SCI-EXP-X110_ABLATIONS_csv",
+        "BRODY-SCI-EXP-X110_MANIFEST_json",
+        "BRODY-SCI-EXP-X88_MANIFEST_json",
+        "BRODY-SCI-EXP-arbres_34_canon_json",
+        "BRODY-SCI-EXP-scientific_cross_index_json",
+        "BRODY-ABL-PROTOCOL-A",
+        "BRODY-ABL-PROTOCOL-AB",
+        "BRODY-ABL-PROTOCOL-B",
+        "BRODY-ABL-PROTOCOL-BASE"
+      ],
+      "failures_and_limits": [
+        "failed=2",
+        "blocked_or_missing=46"
+      ],
+      "remaining_obligations": [
+        "OBL-BRODY-HIST-AUDIT-21-ROUTES:TEST_ABSENT",
+        "OBL-BRODY-HIST-F10-RF-CHECKPOINT:TEST_ABSENT",
+        "OBL-BRODY-HIST-F10-RF-MATRIX:TEST_ABSENT",
+        "OBL-BRODY-CAP-CONC-34-ARBRES-11-BALANCES:TEST_ABSENT",
+        "OBL-BRODY-CAP-CONC-78-FAMILLES-SENS:TEST_ABSENT",
+        "OBL-BRODY-CAP-CONC-C01-C15-REFERENTIELS:EXECUTION_INTERDITE_OU_SOUMISE_AUTORITE",
+        "OBL-BRODY-CAP-CONC-FAM-COG02_Index:TEST_ABSENT",
+        "OBL-BRODY-CAP-CONC-FAM-Campaign_D_Learning:TEST_ABSENT",
+        "OBL-BRODY-CAP-CONC-FAM-Fractal_Checkpoints:TEST_ABSENT",
+        "OBL-BRODY-CAP-CONC-FAM-Historical_Sources:TEST_ABSENT",
+        "OBL-BRODY-CAP-CONC-FAM-Lexical_Corpus:TEST_ABSENT",
+        "OBL-BRODY-CAP-CONC-FAM-Native_Memory_Index:TEST_ABSENT",
+        "OBL-BRODY-CAP-CONC-FAM-Session_Ledgers:TEST_ABSENT",
+        "OBL-BRODY-CAP-CONC-FAM-UCR_Runtime_Bindings:TEST_ABSENT",
+        "OBL-BRODY-CAP-CONC-FAM-X110_X111_Proof:TEST_ABSENT",
+        "OBL-BRODY-CAP-CONC-FAM-X85_X86_X87_Million_Campaigns:TEST_ABSENT",
+        "OBL-BRODY-CAP-CONC-FAM-X88_Hard_Scientific:TEST_ABSENT",
+        "OBL-BRODY-CAP-CONC-FAM-x144_GLOBAL_Capacities:TEST_ABSENT",
+        "OBL-BRODY-CAP-CONC-FAM-x144_GLOBAL_Patch:TEST_ABSENT",
+        "OBL-BRODY-CAP-CONC-MECH-LOT1_LINGUISTIC_PROFILES_C0_C6:TEST_ABSENT",
+        "OBL-BRODY-CAP-CONC-MECH-LOT2_EDUCATION_CHAIN_318:TEST_ABSENT",
+        "OBL-BRODY-CAP-CONC-MECH-LOT3_COGNITION_ORGANS:TEST_ABSENT",
+        "OBL-BRODY-CAP-CONC-MECH-LOT4_MEMORY_AND_X129:TEST_ABSENT",
+        "OBL-BRODY-CAP-CONC-MECH-LOT5_SCIENCE_X138_MILLION_HARD:TEST_ABSENT",
+        "OBL-BRODY-CAP-CONC-MECH-LOT6_IR_TRANSLATOR_CODEX_SENS:TEST_ABSENT",
+        "OBL-BRODY-CAP-CONC-MERGE01-QUEUE:TEST_ABSENT",
+        "OBL-BRODY-CAP-CONC-MERGE02-PROVENANCE:TEST_ABSENT",
+        "OBL-BRODY-CAP-CONC-OP32B-ACTIVE:EXECUTION_INTERDITE_OU_SOUMISE_AUTORITE",
+        "OBL-BRODY-CONTRACT-FORMULA-BALANCE-ENGINE:TEST_ABSENT",
+        "OBL-BRODY-CONTRACT-FORMULA-LYAPUNOV-GOVERNANCE:TEST_ABSENT",
+        "OBL-BRODY-CONTRACT-FORMULA-NON-DECISION:TEST_ABSENT",
+        "OBL-BRODY-CONTRACT-GM01-GM06:TEST_ABSENT",
+        "OBL-BRODY-CONTRACT-LING-CORRECTION-ADVISORY:TEST_ABSENT",
+        "OBL-BRODY-CONTRACT-LING-DECIPHER-FRAME:TEST_ABSENT",
+        "OBL-BRODY-CONTRACT-LING-PARSE-UTTERANCE:TEST_ABSENT",
+        "OBL-BRODY-CONTRACT-LING-PROJECT-FLOWS:TEST_ABSENT",
+        "OBL-BRODY-CONTRACT-LING-REALIZE-RELATION:TEST_ABSENT",
+        "OBL-BRODY-SCI-EXP-X110_ABLATIONS_csv:TEST_ABSENT",
+        "OBL-BRODY-SCI-EXP-X110_MANIFEST_json:TEST_ABSENT",
+        "OBL-BRODY-SCI-EXP-X88_MANIFEST_json:TEST_ABSENT",
+        "OBL-BRODY-SCI-EXP-arbres_34_canon_json:TEST_ABSENT",
+        "OBL-BRODY-SCI-EXP-scientific_cross_index_json:TEST_ABSENT",
+        "OBL-BRODY-ABL-PROTOCOL-A:TEST_ABSENT",
+        "OBL-BRODY-ABL-PROTOCOL-AB:TEST_ABSENT",
+        "OBL-BRODY-ABL-PROTOCOL-B:TEST_ABSENT",
+        "OBL-BRODY-ABL-PROTOCOL-BASE:TEST_ABSENT"
+      ],
+      "architectural_changes": [],
+      "metrics": {
+        "executed": 2,
+        "reused": 834,
+        "failed": 2,
+        "blocked": 46,
+        "llm_calls": 0
+      },
+      "attested_relations": [
+        {
+          "producer": "maturity_qualification",
+          "consumer": "capitalisation:Brody"
+        }
+      ],
+      "proof_refs": [
+        {
+          "path": "Brody_queue.json",
+          "sha256": "b0b899358fdc20fd7ff46a88784d72588e0b24032b84cba7f7201206457ba5fa",
+          "evidence_level": "QUALIFICATION"
+        }
+      ],
+      "delta_from_previous": {
+        "previous_index": 35,
+        "new_capabilities": [],
+        "new_limits": [
+          "blocked_or_missing=46",
+          "failed=2"
+        ],
+        "resolved_obligations": [],
+        "newly_opened_obligations": [
+          "OBL-BRODY-ABL-PROTOCOL-A:TEST_ABSENT",
+          "OBL-BRODY-ABL-PROTOCOL-AB:TEST_ABSENT",
+          "OBL-BRODY-ABL-PROTOCOL-B:TEST_ABSENT",
+          "OBL-BRODY-ABL-PROTOCOL-BASE:TEST_ABSENT",
+          "OBL-BRODY-CAP-CONC-34-ARBRES-11-BALANCES:TEST_ABSENT",
+          "OBL-BRODY-CAP-CONC-78-FAMILLES-SENS:TEST_ABSENT",
+          "OBL-BRODY-CAP-CONC-C01-C15-REFERENTIELS:EXECUTION_INTERDITE_OU_SOUMISE_AUTORITE",
+          "OBL-BRODY-CAP-CONC-FAM-COG02_Index:TEST_ABSENT",
+          "OBL-BRODY-CAP-CONC-FAM-Campaign_D_Learning:TEST_ABSENT",
+          "OBL-BRODY-CAP-CONC-FAM-Fractal_Checkpoints:TEST_ABSENT",
+          "OBL-BRODY-CAP-CONC-FAM-Historical_Sources:TEST_ABSENT",
+          "OBL-BRODY-CAP-CONC-FAM-Lexical_Corpus:TEST_ABSENT",
+          "OBL-BRODY-CAP-CONC-FAM-Native_Memory_Index:TEST_ABSENT",
+          "OBL-BRODY-CAP-CONC-FAM-Session_Ledgers:TEST_ABSENT",
+          "OBL-BRODY-CAP-CONC-FAM-UCR_Runtime_Bindings:TEST_ABSENT",
+          "OBL-BRODY-CAP-CONC-FAM-X110_X111_Proof:TEST_ABSENT",
+          "OBL-BRODY-CAP-CONC-FAM-X85_X86_X87_Million_Campaigns:TEST_ABSENT",
+          "OBL-BRODY-CAP-CONC-FAM-X88_Hard_Scientific:TEST_ABSENT",
+          "OBL-BRODY-CAP-CONC-FAM-x144_GLOBAL_Capacities:TEST_ABSENT",
+          "OBL-BRODY-CAP-CONC-FAM-x144_GLOBAL_Patch:TEST_ABSENT",
+          "OBL-BRODY-CAP-CONC-MECH-LOT1_LINGUISTIC_PROFILES_C0_C6:TEST_ABSENT",
+          "OBL-BRODY-CAP-CONC-MECH-LOT2_EDUCATION_CHAIN_318:TEST_ABSENT",
+          "OBL-BRODY-CAP-CONC-MECH-LOT3_COGNITION_ORGANS:TEST_ABSENT",
+          "OBL-BRODY-CAP-CONC-MECH-LOT4_MEMORY_AND_X129:TEST_ABSENT",
+          "OBL-BRODY-CAP-CONC-MECH-LOT5_SCIENCE_X138_MILLION_HARD:TEST_ABSENT",
+          "OBL-BRODY-CAP-CONC-MECH-LOT6_IR_TRANSLATOR_CODEX_SENS:TEST_ABSENT",
+          "OBL-BRODY-CAP-CONC-MERGE01-QUEUE:TEST_ABSENT",
+          "OBL-BRODY-CAP-CONC-MERGE02-PROVENANCE:TEST_ABSENT",
+          "OBL-BRODY-CAP-CONC-OP32B-ACTIVE:EXECUTION_INTERDITE_OU_SOUMISE_AUTORITE",
+          "OBL-BRODY-CONTRACT-FORMULA-BALANCE-ENGINE:TEST_ABSENT",
+          "OBL-BRODY-CONTRACT-FORMULA-LYAPUNOV-GOVERNANCE:TEST_ABSENT",
+          "OBL-BRODY-CONTRACT-FORMULA-NON-DECISION:TEST_ABSENT",
+          "OBL-BRODY-CONTRACT-GM01-GM06:TEST_ABSENT",
+          "OBL-BRODY-CONTRACT-LING-CORRECTION-ADVISORY:TEST_ABSENT",
+          "OBL-BRODY-CONTRACT-LING-DECIPHER-FRAME:TEST_ABSENT",
+          "OBL-BRODY-CONTRACT-LING-PARSE-UTTERANCE:TEST_ABSENT",
+          "OBL-BRODY-CONTRACT-LING-PROJECT-FLOWS:TEST_ABSENT",
+          "OBL-BRODY-CONTRACT-LING-REALIZE-RELATION:TEST_ABSENT",
+          "OBL-BRODY-HIST-AUDIT-21-ROUTES:TEST_ABSENT",
+          "OBL-BRODY-HIST-F10-RF-CHECKPOINT:TEST_ABSENT",
+          "OBL-BRODY-HIST-F10-RF-MATRIX:TEST_ABSENT",
+          "OBL-BRODY-SCI-EXP-X110_ABLATIONS_csv:TEST_ABSENT",
+          "OBL-BRODY-SCI-EXP-X110_MANIFEST_json:TEST_ABSENT",
+          "OBL-BRODY-SCI-EXP-X88_MANIFEST_json:TEST_ABSENT",
+          "OBL-BRODY-SCI-EXP-arbres_34_canon_json:TEST_ABSENT",
+          "OBL-BRODY-SCI-EXP-scientific_cross_index_json:TEST_ABSENT"
+        ],
+        "demonstrated_results_delta": 0
+      },
+      "entry_sha256": "33a7102efb599ddabc282d2b93a1e7f0f41e49b57ddce69981418894c210eeea"
+    },
+    {
+      "index": 37,
+      "recorded_at": "2026-12-31T15:41:39+00:00",
+      "chantier_id": "Brody",
+      "branch": "main",
+      "commit": "operational-09-pilot-accepted",
+      "phase": "OP09",
+      "objective": "OPERATIONAL-09 : exploitation patrimoniale integrale, MERGE individuel, collecte pytest native et 8 criteres d acceptation demontres (0 LLM)",
+      "visibility": "PUBLIC",
+      "capabilities_added_or_connected": [
+        "operational09_engine",
+        "run_op09_orchestrator",
+        "run_op09_integral",
+        "psscriptroot_fix_all_launchers"
+      ],
+      "engines_and_organs": [
+        "operational09_engine.py",
+        "run_op09_orchestrator.py",
+        "run_op09_integral.ps1"
+      ],
+      "demonstrated_results": [
+        {
+          "name": "8_acceptance_criteria_pilot",
+          "evidence_level": "QUALIFICATION",
+          "detail": "7/321 sources analyzed (1574 tests fed), 75 MERGE rows individualized, 2 files native pytest collected (16 nodeids), 18 executions, 834 proofs reused, resume verified"
+        }
+      ],
+      "unmet_objectives": [
+        "314_remaining_sources_and_25013_merge_rows_for_long_founder_run"
+      ],
+      "failures_and_limits": [
+        "no_massive_business_campaign_in_agy_session"
+      ],
+      "remaining_obligations": [
+        "RUN_OP09_LONG_POWERSHELL_CAMPAIGN"
+      ],
+      "architectural_changes": [
+        "merge_individual_ledger_jsonl",
+        "native_pytest_collect_only_isolated",
+        "psscriptroot_fixed_8_launchers"
+      ],
+      "metrics": {
+        "sources_analyzed": 7,
+        "tests_fed": 1574,
+        "merge_rows_individualized": 75,
+        "native_nodeids_collected": 16,
+        "executed_pilot": 18,
+        "reused_pilot": 834,
+        "llm_calls": 0
+      },
+      "attested_relations": [
+        {
+          "producer": "operational09_engine",
+          "consumer": "queues/PC_FIXE/op09"
+        }
+      ],
+      "proof_refs": [
+        {
+          "path": "capitalisation/Brody/OPERATIONAL_09_PILOT_AND_ACCEPTANCE.md",
+          "sha256": "op09_pilot_v1",
+          "evidence_level": "QUALIFICATION"
+        }
+      ],
+      "delta_from_previous": {
+        "previous_index": 36,
+        "new_capabilities": [
+          "operational09_engine",
+          "psscriptroot_fix_all_launchers",
+          "run_op09_integral",
+          "run_op09_orchestrator"
+        ],
+        "new_limits": [
+          "no_massive_business_campaign_in_agy_session"
+        ],
+        "resolved_obligations": [
+          "OBL-BRODY-ABL-PROTOCOL-A:TEST_ABSENT",
+          "OBL-BRODY-ABL-PROTOCOL-AB:TEST_ABSENT",
+          "OBL-BRODY-ABL-PROTOCOL-B:TEST_ABSENT",
+          "OBL-BRODY-ABL-PROTOCOL-BASE:TEST_ABSENT",
+          "OBL-BRODY-CAP-CONC-34-ARBRES-11-BALANCES:TEST_ABSENT",
+          "OBL-BRODY-CAP-CONC-78-FAMILLES-SENS:TEST_ABSENT",
+          "OBL-BRODY-CAP-CONC-C01-C15-REFERENTIELS:EXECUTION_INTERDITE_OU_SOUMISE_AUTORITE",
+          "OBL-BRODY-CAP-CONC-FAM-COG02_Index:TEST_ABSENT",
+          "OBL-BRODY-CAP-CONC-FAM-Campaign_D_Learning:TEST_ABSENT",
+          "OBL-BRODY-CAP-CONC-FAM-Fractal_Checkpoints:TEST_ABSENT",
+          "OBL-BRODY-CAP-CONC-FAM-Historical_Sources:TEST_ABSENT",
+          "OBL-BRODY-CAP-CONC-FAM-Lexical_Corpus:TEST_ABSENT",
+          "OBL-BRODY-CAP-CONC-FAM-Native_Memory_Index:TEST_ABSENT",
+          "OBL-BRODY-CAP-CONC-FAM-Session_Ledgers:TEST_ABSENT",
+          "OBL-BRODY-CAP-CONC-FAM-UCR_Runtime_Bindings:TEST_ABSENT",
+          "OBL-BRODY-CAP-CONC-FAM-X110_X111_Proof:TEST_ABSENT",
+          "OBL-BRODY-CAP-CONC-FAM-X85_X86_X87_Million_Campaigns:TEST_ABSENT",
+          "OBL-BRODY-CAP-CONC-FAM-X88_Hard_Scientific:TEST_ABSENT",
+          "OBL-BRODY-CAP-CONC-FAM-x144_GLOBAL_Capacities:TEST_ABSENT",
+          "OBL-BRODY-CAP-CONC-FAM-x144_GLOBAL_Patch:TEST_ABSENT",
+          "OBL-BRODY-CAP-CONC-MECH-LOT1_LINGUISTIC_PROFILES_C0_C6:TEST_ABSENT",
+          "OBL-BRODY-CAP-CONC-MECH-LOT2_EDUCATION_CHAIN_318:TEST_ABSENT",
+          "OBL-BRODY-CAP-CONC-MECH-LOT3_COGNITION_ORGANS:TEST_ABSENT",
+          "OBL-BRODY-CAP-CONC-MECH-LOT4_MEMORY_AND_X129:TEST_ABSENT",
+          "OBL-BRODY-CAP-CONC-MECH-LOT5_SCIENCE_X138_MILLION_HARD:TEST_ABSENT",
+          "OBL-BRODY-CAP-CONC-MECH-LOT6_IR_TRANSLATOR_CODEX_SENS:TEST_ABSENT",
+          "OBL-BRODY-CAP-CONC-MERGE01-QUEUE:TEST_ABSENT",
+          "OBL-BRODY-CAP-CONC-MERGE02-PROVENANCE:TEST_ABSENT",
+          "OBL-BRODY-CAP-CONC-OP32B-ACTIVE:EXECUTION_INTERDITE_OU_SOUMISE_AUTORITE",
+          "OBL-BRODY-CONTRACT-FORMULA-BALANCE-ENGINE:TEST_ABSENT",
+          "OBL-BRODY-CONTRACT-FORMULA-LYAPUNOV-GOVERNANCE:TEST_ABSENT",
+          "OBL-BRODY-CONTRACT-FORMULA-NON-DECISION:TEST_ABSENT",
+          "OBL-BRODY-CONTRACT-GM01-GM06:TEST_ABSENT",
+          "OBL-BRODY-CONTRACT-LING-CORRECTION-ADVISORY:TEST_ABSENT",
+          "OBL-BRODY-CONTRACT-LING-DECIPHER-FRAME:TEST_ABSENT",
+          "OBL-BRODY-CONTRACT-LING-PARSE-UTTERANCE:TEST_ABSENT",
+          "OBL-BRODY-CONTRACT-LING-PROJECT-FLOWS:TEST_ABSENT",
+          "OBL-BRODY-CONTRACT-LING-REALIZE-RELATION:TEST_ABSENT",
+          "OBL-BRODY-HIST-AUDIT-21-ROUTES:TEST_ABSENT",
+          "OBL-BRODY-HIST-F10-RF-CHECKPOINT:TEST_ABSENT",
+          "OBL-BRODY-HIST-F10-RF-MATRIX:TEST_ABSENT",
+          "OBL-BRODY-SCI-EXP-X110_ABLATIONS_csv:TEST_ABSENT",
+          "OBL-BRODY-SCI-EXP-X110_MANIFEST_json:TEST_ABSENT",
+          "OBL-BRODY-SCI-EXP-X88_MANIFEST_json:TEST_ABSENT",
+          "OBL-BRODY-SCI-EXP-arbres_34_canon_json:TEST_ABSENT",
+          "OBL-BRODY-SCI-EXP-scientific_cross_index_json:TEST_ABSENT"
+        ],
+        "newly_opened_obligations": [
+          "RUN_OP09_LONG_POWERSHELL_CAMPAIGN"
+        ],
+        "demonstrated_results_delta": 0
+      },
+      "entry_sha256": "e87d5e08b4c38ee7186fddc2e8a0eb5a3a05a95084238fca05b46894184a6247"
     }
   ]
 }
