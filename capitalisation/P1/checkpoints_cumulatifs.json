@@ -239,6 +239,71 @@
         "demonstrated_results_delta": 0
       },
       "entry_sha256": "01775e7c3d0f3fd04f3e31bfec286782b5175c95ee7847cb6774e8123d0e8121"
+    },
+    {
+      "index": 3,
+      "recorded_at": "2026-12-31T05:54:15+00:00",
+      "chantier_id": "P1",
+      "branch": "integration/capitalisation-scientifique",
+      "commit": "local-qual-queue",
+      "phase": "P05",
+      "objective": "Qualification autonome file persistante (0 LLM)",
+      "visibility": "PUBLIC",
+      "capabilities_added_or_connected": [
+        "maturity_qualification",
+        "qualification_queue"
+      ],
+      "engines_and_organs": [
+        "maturity_qualification.py",
+        "capitalisation.py"
+      ],
+      "demonstrated_results": [
+        {
+          "name": "queue_run",
+          "evidence_level": "QUALIFICATION",
+          "detail": "executed=0, reused=1, failed=0, blocked=0"
+        }
+      ],
+      "unmet_objectives": [],
+      "failures_and_limits": [
+        "failed=0",
+        "blocked_or_missing=0"
+      ],
+      "remaining_obligations": [],
+      "architectural_changes": [],
+      "metrics": {
+        "executed": 0,
+        "reused": 1,
+        "failed": 0,
+        "blocked": 0,
+        "llm_calls": 0
+      },
+      "attested_relations": [
+        {
+          "producer": "maturity_qualification",
+          "consumer": "capitalisation"
+        }
+      ],
+      "proof_refs": [
+        {
+          "path": "Harness_Inter_IA_queue.json",
+          "sha256": "d3ca89325c54659f5ac051f8592613fb044a219c6a0513f48c808032641d7ab1",
+          "evidence_level": "QUALIFICATION"
+        }
+      ],
+      "delta_from_previous": {
+        "previous_index": 2,
+        "new_capabilities": [],
+        "new_limits": [
+          "blocked_or_missing=0"
+        ],
+        "resolved_obligations": [
+          "OBL-P1-KIT-DEPLOY-01:EXECUTION_INTERDITE_OU_SOUMISE_AUTORITE"
+        ],
+        "newly_opened_obligations": [],
+        "demonstrated_results_delta": 0
+      },
+      "entry_sha256": "fb894e2ff6c3e17442786753061c8521f46d8e363ecd295f435a6a1d92df34c7"
     }
   ]
 }
