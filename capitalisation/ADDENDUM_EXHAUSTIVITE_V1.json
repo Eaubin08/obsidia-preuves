@@ -1,0 +1,60 @@
+{
+  "schema": "obsidia/capitalisation-exhaustivite-addendum/1",
+  "canonical_reference": "Eaubin08/obsidia-tooling:schemas/ADDENDUM_EXHAUSTIVITE_V1.json",
+  "extends": "obsidia/capitalisation-contract/1",
+  "shared_repos": [
+    "Eaubin08/obsidia-tooling",
+    "Eaubin08/obsidia-preuves"
+  ],
+  "implementation_status": "ADOPTION_AND_MECHANICAL_QUALIFICATION_REQUIRED",
+  "scope": {
+    "membership": "AUTHENTIC_CHANTIER_MEMBERSHIP",
+    "coverage_cap": null,
+    "allow_incremental_batches": true,
+    "resource_limits": "TEMPORARY_EXECUTION_CONSTRAINTS_NOT_COVERAGE_LIMITS",
+    "unavailable_sources": "REGISTER_EXPLICIT_OBLIGATION",
+    "unknown_denominator": "UNKNOWN",
+    "sampling": "NEVER_CLAIM_EXHAUSTIVE_COVERAGE_FROM_SAMPLE"
+  },
+  "required_object_fields": [
+    "identity",
+    "nature",
+    "provenance",
+    "versions",
+    "size",
+    "architecture_role",
+    "what_it_does",
+    "how_it_works",
+    "algorithms",
+    "scientific_dimensions",
+    "metrics_oracles_families",
+    "inputs_outputs",
+    "dependencies",
+    "producers_consumers",
+    "attested_functional_relations",
+    "demonstrated_capabilities",
+    "undemonstrated_capabilities",
+    "proofs_counterexamples_limits",
+    "multidimensional_maturity",
+    "temporal_evolution",
+    "remaining_obligations"
+  ],
+  "rules": {
+    "recursive_scope": true,
+    "preserve_native_definitions_and_variants": true,
+    "persistent_incremental_queue": true,
+    "reuse_only_valid_proofs": true,
+    "record_positive_negative_and_unknown_results": true,
+    "distinguish_file_counts_from_test_cases": true,
+    "do_not_mix_chantier_metrics": true,
+    "do_not_repair_during_audit": true,
+    "respect_active_runs_and_authority": true,
+    "no_public_secrets": true,
+    "no_auto_merge_main_or_force_push": true
+  },
+  "responsibilities": {
+    "tooling": "GENERIC_MECHANISMS_AND_CONTRACTS",
+    "harness": "MECHANICAL_ENFORCEMENT_AND_EXECUTION",
+    "preuves": "CUMULATIVE_AUTHORIZED_RESULTS_AND_EVIDENCE"
+  }
+}
