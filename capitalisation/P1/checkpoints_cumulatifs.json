@@ -167,6 +167,78 @@
         "demonstrated_results_delta": -1
       },
       "entry_sha256": "b8a35a99087e975e54f4d0987004fb3e4704bd8c1c19c07d50895e3d50c04165"
+    },
+    {
+      "index": 2,
+      "recorded_at": "2026-12-31T05:44:47+00:00",
+      "chantier_id": "P1",
+      "branch": "integration/capitalisation-scientifique",
+      "commit": "local-qual-queue",
+      "phase": "P05",
+      "objective": "Qualification autonome file persistante (0 LLM)",
+      "visibility": "PUBLIC",
+      "capabilities_added_or_connected": [
+        "maturity_qualification",
+        "qualification_queue"
+      ],
+      "engines_and_organs": [
+        "maturity_qualification.py",
+        "capitalisation.py"
+      ],
+      "demonstrated_results": [
+        {
+          "name": "queue_run",
+          "evidence_level": "QUALIFICATION",
+          "detail": "executed=1, reused=1, failed=0, blocked=1"
+        }
+      ],
+      "unmet_objectives": [
+        "P1-KIT-DEPLOY-01"
+      ],
+      "failures_and_limits": [
+        "failed=0",
+        "blocked_or_missing=1"
+      ],
+      "remaining_obligations": [
+        "OBL-P1-KIT-DEPLOY-01:EXECUTION_INTERDITE_OU_SOUMISE_AUTORITE"
+      ],
+      "architectural_changes": [],
+      "metrics": {
+        "executed": 1,
+        "reused": 1,
+        "failed": 0,
+        "blocked": 1,
+        "llm_calls": 0
+      },
+      "attested_relations": [
+        {
+          "producer": "maturity_qualification",
+          "consumer": "capitalisation"
+        }
+      ],
+      "proof_refs": [
+        {
+          "path": "P1_queue.json",
+          "sha256": "c1dd4eaab145271c785114d9e96c4bc2a4d609842063c8e775a43a5ce3236eaa",
+          "evidence_level": "QUALIFICATION"
+        }
+      ],
+      "delta_from_previous": {
+        "previous_index": 1,
+        "new_capabilities": [],
+        "new_limits": [
+          "blocked_or_missing=1"
+        ],
+        "resolved_obligations": [
+          "OBL-Q-BRODY-ACTIVE-DEFERRED:EXECUTION_INTERDITE_OU_SOUMISE_AUTORITE",
+          "OBL-Q-KX108-FROZEN-AUTH:EXECUTION_INTERDITE_OU_SOUMISE_AUTORITE"
+        ],
+        "newly_opened_obligations": [
+          "OBL-P1-KIT-DEPLOY-01:EXECUTION_INTERDITE_OU_SOUMISE_AUTORITE"
+        ],
+        "demonstrated_results_delta": 0
+      },
+      "entry_sha256": "01775e7c3d0f3fd04f3e31bfec286782b5175c95ee7847cb6774e8123d0e8121"
     }
   ]
 }
