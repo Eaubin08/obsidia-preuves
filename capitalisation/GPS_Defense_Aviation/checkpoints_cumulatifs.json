@@ -1,0 +1,82 @@
+{
+  "chantier_id": "GPS_Defense_Aviation",
+  "entries": [
+    {
+      "index": 0,
+      "recorded_at": "2026-12-31T06:14:54+00:00",
+      "chantier_id": "GPS_Defense_Aviation",
+      "branch": "domain-bridge",
+      "commit": "UNKNOWN",
+      "phase": "P04",
+      "objective": "Preuve auditable GNSS/trajectoire sous contrat DOMAIN_BRIDGE_ONLY vers noyau /kernel/ragnarok",
+      "visibility": "PUBLIC",
+      "capabilities_added_or_connected": [
+        "aviation_robo_connector",
+        "gnss_spoofing_brownout_scoring",
+        "r6_brody_cognitive_bridge"
+      ],
+      "engines_and_organs": [
+        "domains/gps",
+        "connectors/aviation_robo.py",
+        "hackathons/nativebuilder-gps-defense"
+      ],
+      "demonstrated_results": [
+        {
+          "name": "gps_rinex_noaa_ab02",
+          "evidence_level": "EXECUTION",
+          "detail": "NOAA RINEX 31 satellites, SNR=0.01, spoof_score=0.0, MULTI_SOURCE_COHERENCE_FAILED signalé honnêtement"
+        },
+        {
+          "name": "gps_iq_cttc_real_rf",
+          "evidence_level": "EXECUTION",
+          "detail": "CTTC IQ real RF 22 satellites, SNR=0.9212, altitude=74.65"
+        }
+      ],
+      "unmet_objectives": [
+        "Validation multi-sources cohérente complète (MULTI_SOURCE_COHERENCE_FAILED actif en l'absence d'inertiel)"
+      ],
+      "failures_and_limits": [
+        "inertial_available=false => cohérence multi-sources non satisfaite sur échantillons GNSS seuls"
+      ],
+      "remaining_obligations": [
+        "OBL-GPS-INERTIAL-MULTI-SOURCE"
+      ],
+      "architectural_changes": [],
+      "metrics": {
+        "rinex_satellites": 31,
+        "iq_satellites": 22,
+        "inertial_available": false
+      },
+      "attested_relations": [],
+      "proof_refs": [
+        {
+          "path": "BRODY_X138/artifacts/gps_rinex_noaa_ab02_2026_210_real_result.json",
+          "sha256": "619c48ef5885245a5b6531eba9025d507462904cd62dfb968e0ff425bdc684cf",
+          "evidence_level": "EXECUTION"
+        },
+        {
+          "path": "BRODY_X138/artifacts/gps_iq_cttc_2013_04_04_recorded_real_rf_result.json",
+          "sha256": "a75eb1908c3d675816a56ac8bc39f622e4dbadf9d8810d2cf686342a29df73e3",
+          "evidence_level": "EXECUTION"
+        }
+      ],
+      "delta_from_previous": {
+        "previous_index": null,
+        "new_capabilities": [
+          "aviation_robo_connector",
+          "gnss_spoofing_brownout_scoring",
+          "r6_brody_cognitive_bridge"
+        ],
+        "new_limits": [
+          "inertial_available=false => cohérence multi-sources non satisfaite sur échantillons GNSS seuls"
+        ],
+        "resolved_obligations": [],
+        "newly_opened_obligations": [
+          "OBL-GPS-INERTIAL-MULTI-SOURCE"
+        ],
+        "demonstrated_results_delta": 2
+      },
+      "entry_sha256": "3d4f49373c0c65fa88a924daf2b8aa30aa41cb7fe9341db22068550229b0531b"
+    }
+  ]
+}

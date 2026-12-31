@@ -1,0 +1,74 @@
+{
+  "chantier_id": "Education",
+  "entries": [
+    {
+      "index": 0,
+      "recorded_at": "2026-12-31T06:14:54+00:00",
+      "chantier_id": "Education",
+      "branch": "local-r00",
+      "commit": "UNKNOWN",
+      "phase": "P05",
+      "objective": "Apprentissage par l'expérience, mémoire temporelle/rappel, cycles familiaux WP30000 BIS",
+      "visibility": "PUBLIC",
+      "capabilities_added_or_connected": [
+        "wp30000_bis",
+        "f6_f7_recall",
+        "sadl_u27_bench"
+      ],
+      "engines_and_organs": [
+        "OBSIDIA_WP_EDUCATION_R00_20261224/education",
+        "acquis34.py",
+        "banc_applicabilite.py"
+      ],
+      "demonstrated_results": [
+        {
+          "name": "edu_r00_regression_archive",
+          "evidence_level": "QUALIFICATION",
+          "detail": "Mémoire 25/25, Cycle familial 2/2, WP30000 BIS fixe 26/27 -> 2/2 après fix fins de ligne (PASS != causalité)"
+        }
+      ],
+      "unmet_objectives": [
+        "Exécution des 55 099 scénarios découverts (86 357 fichiers, 32 947 uniques)"
+      ],
+      "failures_and_limits": [
+        "2 échecs GitHub seul sur DIAG 87 expériences absente du dépôt public"
+      ],
+      "remaining_obligations": [
+        "OBL-EDU-55099-LONG-CAMPAIGN",
+        "OBL-EDU-DIAG-87-EXPERIENCES"
+      ],
+      "architectural_changes": [],
+      "metrics": {
+        "unique_contents_sha256": 32947,
+        "test_files": 5928,
+        "scenarios_discovered": 55099
+      },
+      "attested_relations": [],
+      "proof_refs": [
+        {
+          "path": "OBSIDIA_WP_EDUCATION_R00_20261224/livrables/REGRESSION_RESULTS.json",
+          "sha256": "342d2681a274cf4c859f1f1ed15b7318bca9e28e740473b932a954b095667975",
+          "evidence_level": "QUALIFICATION"
+        }
+      ],
+      "delta_from_previous": {
+        "previous_index": null,
+        "new_capabilities": [
+          "f6_f7_recall",
+          "sadl_u27_bench",
+          "wp30000_bis"
+        ],
+        "new_limits": [
+          "2 échecs GitHub seul sur DIAG 87 expériences absente du dépôt public"
+        ],
+        "resolved_obligations": [],
+        "newly_opened_obligations": [
+          "OBL-EDU-55099-LONG-CAMPAIGN",
+          "OBL-EDU-DIAG-87-EXPERIENCES"
+        ],
+        "demonstrated_results_delta": 1
+      },
+      "entry_sha256": "32c2c2738cf8a23363ab2c1256b882cd32c02db59d37d0abb607639457ea363c"
+    }
+  ]
+}

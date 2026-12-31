@@ -1,0 +1,69 @@
+{
+  "chantier_id": "Obsidure",
+  "entries": [
+    {
+      "index": 0,
+      "recorded_at": "2026-12-31T06:14:54+00:00",
+      "chantier_id": "Obsidure",
+      "branch": "reconciliation/fixe-20261202",
+      "commit": "7c6d25e25576924034efbaac3cd87580bb7bed0b",
+      "phase": "P02",
+      "objective": "Moteur linguistique, grammaire, mécanismes de sens et pont avec Brody",
+      "visibility": "PUBLIC",
+      "capabilities_added_or_connected": [
+        "obsidure_linguistique",
+        "pont_brody_linguistic"
+      ],
+      "engines_and_organs": [
+        "SOURCES_HISTORIQUES/X108_CREATE_PRE",
+        "OBSIDIA_REORGANISATION/OBSIDURE"
+      ],
+      "demonstrated_results": [
+        {
+          "name": "obsidure_inventory_uncapped",
+          "evidence_level": "PRESENCE",
+          "detail": "7 455 uniques SHA-256, 2 700 code, 994 fichiers tests (13 228 scénarios)"
+        }
+      ],
+      "unmet_objectives": [
+        "Réconciliation complète fixe/portable et qualification des 13 228 scénarios"
+      ],
+      "failures_and_limits": [
+        "Périmètre indépendant à ne pas fusionner avec Brody"
+      ],
+      "remaining_obligations": [
+        "OBL-OBSIDURE-QUALIFICATION-INDEPENDANTE"
+      ],
+      "architectural_changes": [],
+      "metrics": {
+        "unique_contents_sha256": 7455,
+        "test_files": 994,
+        "scenarios_discovered": 13228
+      },
+      "attested_relations": [],
+      "proof_refs": [
+        {
+          "path": "126_INVENTAIRE_EXHAUSTIF_SANS_PLAFOND.json",
+          "sha256": "fe03b11d5c9faf653d405d5f49b24e6a404f190725bb114ebd93158ea838b2a7",
+          "evidence_level": "PRESENCE"
+        }
+      ],
+      "delta_from_previous": {
+        "previous_index": null,
+        "new_capabilities": [
+          "obsidure_linguistique",
+          "pont_brody_linguistic"
+        ],
+        "new_limits": [
+          "Périmètre indépendant à ne pas fusionner avec Brody"
+        ],
+        "resolved_obligations": [],
+        "newly_opened_obligations": [
+          "OBL-OBSIDURE-QUALIFICATION-INDEPENDANTE"
+        ],
+        "demonstrated_results_delta": 1
+      },
+      "entry_sha256": "dcc49081158fce0d96d1cb1f5c191615f46666b19baa77580314204bebdcd42a"
+    }
+  ]
+}

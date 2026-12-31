@@ -1,0 +1,73 @@
+{
+  "chantier_id": "Universal_World_Graph",
+  "entries": [
+    {
+      "index": 0,
+      "recorded_at": "2026-12-31T06:14:54+00:00",
+      "chantier_id": "Universal_World_Graph",
+      "branch": "main",
+      "commit": "4cf250bec878b4a66004410d8fe1c6cda2d49d3b",
+      "phase": "P05",
+      "objective": "Acquisition, organisation et exploitation du savoir (arbres34, anti-Ouroboros, V0.96)",
+      "visibility": "PUBLIC",
+      "capabilities_added_or_connected": [
+        "arbres34_native_anchor",
+        "anti_ouroboros_v011_v013",
+        "brody_knowledge_interface"
+      ],
+      "engines_and_organs": [
+        "worldgraph/acquisition.py",
+        "worldgraph/autonomous_sense_graph_v134.py",
+        "worldgraph/brody_mega11_bridge_v127.py"
+      ],
+      "demonstrated_results": [
+        {
+          "name": "uwg_v096_historical_scale",
+          "evidence_level": "PRESENCE",
+          "detail": "208 290 nœuds, 207 712 relations, 3 074 contrats, 480 tests historiques (source 2 900 uniques, 148 fichiers tests, 673 scénarios)"
+        }
+      ],
+      "unmet_objectives": [
+        "Découverte autonome démontrée (au-delà des compteurs d'échelle)"
+      ],
+      "failures_and_limits": [
+        "Échelle patrimoniale != découverte autonome démontrée"
+      ],
+      "remaining_obligations": [
+        "OBL-UWG-673-SCENARIOS-QUAL"
+      ],
+      "architectural_changes": [],
+      "metrics": {
+        "unique_contents_sha256": 2900,
+        "test_files": 148,
+        "scenarios_discovered": 673,
+        "total_mb": 6632.75
+      },
+      "attested_relations": [],
+      "proof_refs": [
+        {
+          "path": "126_INVENTAIRE_EXHAUSTIF_SANS_PLAFOND.json",
+          "sha256": "fe03b11d5c9faf653d405d5f49b24e6a404f190725bb114ebd93158ea838b2a7",
+          "evidence_level": "PRESENCE"
+        }
+      ],
+      "delta_from_previous": {
+        "previous_index": null,
+        "new_capabilities": [
+          "anti_ouroboros_v011_v013",
+          "arbres34_native_anchor",
+          "brody_knowledge_interface"
+        ],
+        "new_limits": [
+          "Échelle patrimoniale != découverte autonome démontrée"
+        ],
+        "resolved_obligations": [],
+        "newly_opened_obligations": [
+          "OBL-UWG-673-SCENARIOS-QUAL"
+        ],
+        "demonstrated_results_delta": 1
+      },
+      "entry_sha256": "133c00ba42cdd2e8d384b98be2af55474a2af8cedbb1ed34e0b50eb5cc5d91aa"
+    }
+  ]
+}

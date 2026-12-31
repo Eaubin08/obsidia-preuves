@@ -384,6 +384,72 @@
         "demonstrated_results_delta": 0
       },
       "entry_sha256": "2dad0ac316dd5a31faf0394a7b38ebc60dc6ed64f64d42e750de8dd18c09c5c9"
+    },
+    {
+      "index": 0,
+      "recorded_at": "2026-12-31T06:14:54+00:00",
+      "chantier_id": "P1",
+      "branch": "obsidia-convergence/main",
+      "commit": "8215e4d475df5c70e7715f655bfb14eaf7d861c4",
+      "phase": "P06",
+      "objective": "RECTIFICATION : Gouvernance KX108 et runtime produit P1 BUILD01-05 (142 tests Harness réattribués à Harness_Inter_IA)",
+      "visibility": "PUBLIC",
+      "capabilities_added_or_connected": [
+        "obsidia_product_admin_cli_v1",
+        "kx108_gate"
+      ],
+      "engines_and_organs": [
+        "assembly/g1_g2_runtime_v1/obsidia_product_admin_cli_v1.py",
+        "P1_CONSOLIDATION"
+      ],
+      "demonstrated_results": [
+        {
+          "name": "p1_inventory_uncapped",
+          "evidence_level": "PRESENCE",
+          "detail": "5 004 uniques SHA-256, 3 000 code, 935 fichiers tests (10 810 scénarios)"
+        }
+      ],
+      "unmet_objectives": [
+        "Clôture du run actif P1 et qualification exhaustive autonome sans emprunter les 142 tests Harness"
+      ],
+      "failures_and_limits": [
+        "Run actif P1 non interrompu ; 142 tests Harness réattribués à Harness_Inter_IA"
+      ],
+      "remaining_obligations": [
+        "OBL-P1-SEPARATE-RUN-QUALIFICATION",
+        "OBL-LOT26-FREEZE"
+      ],
+      "architectural_changes": [],
+      "metrics": {
+        "unique_contents_sha256": 5004,
+        "test_files": 935,
+        "scenarios_discovered": 10810
+      },
+      "attested_relations": [],
+      "proof_refs": [
+        {
+          "path": "OBSIDIA_CONSOLIDATION_P1_TMP/GUIDE_UTILISATEUR_P1_FR.md",
+          "sha256": "5c5c3056c750bbdd020e536d813bc1d7b174170dbb7da751f722bbdbca9c3bce",
+          "evidence_level": "PRESENCE"
+        }
+      ],
+      "delta_from_previous": {
+        "previous_index": null,
+        "new_capabilities": [
+          "kx108_gate",
+          "obsidia_product_admin_cli_v1"
+        ],
+        "new_limits": [
+          "Run actif P1 non interrompu ; 142 tests Harness réattribués à Harness_Inter_IA"
+        ],
+        "resolved_obligations": [],
+        "newly_opened_obligations": [
+          "OBL-LOT26-FREEZE",
+          "OBL-P1-SEPARATE-RUN-QUALIFICATION"
+        ],
+        "demonstrated_results_delta": 1
+      },
+      "entry_sha256": "8156f817e179c64caf87a5fb4b95eccfe2f44f2d5a59b682345aa06bf8ad0dbd"
     }
   ]
 }

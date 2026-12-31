@@ -1,0 +1,77 @@
+{
+  "chantier_id": "Brody",
+  "entries": [
+    {
+      "index": 0,
+      "recorded_at": "2026-12-31T06:14:54+00:00",
+      "chantier_id": "Brody",
+      "branch": "local-x138",
+      "commit": "UNKNOWN",
+      "phase": "P03",
+      "objective": "Organe cognitif natif (compréhension, graphes, mémoire, raisonnement, world physique)",
+      "visibility": "PUBLIC",
+      "capabilities_added_or_connected": [
+        "brody.cognition",
+        "brody.memory",
+        "brody.graph",
+        "brody.reasoning",
+        "brody.linguistic"
+      ],
+      "engines_and_organs": [
+        "brody/api_server.py",
+        "brody/kernel",
+        "brody/memory",
+        "combinatorial_coverage_layer"
+      ],
+      "demonstrated_results": [
+        {
+          "name": "brody_inventory_uncapped",
+          "evidence_level": "PRESENCE",
+          "detail": "15 634 uniques SHA-256, 4 876 code, 1 645 fichiers tests (18 184 scénarios)"
+        }
+      ],
+      "unmet_objectives": [
+        "Qualification exhaustive post-clôture du run actif Brody"
+      ],
+      "failures_and_limits": [
+        "Run actif Brody en cours : aucune exécution ni mutation"
+      ],
+      "remaining_obligations": [
+        "OBL-BRODY-POST-RUN-QUALIFICATION"
+      ],
+      "architectural_changes": [],
+      "metrics": {
+        "unique_contents_sha256": 15634,
+        "test_files": 1645,
+        "scenarios_discovered": 18184
+      },
+      "attested_relations": [],
+      "proof_refs": [
+        {
+          "path": "126_INVENTAIRE_EXHAUSTIF_SANS_PLAFOND.json",
+          "sha256": "fe03b11d5c9faf653d405d5f49b24e6a404f190725bb114ebd93158ea838b2a7",
+          "evidence_level": "PRESENCE"
+        }
+      ],
+      "delta_from_previous": {
+        "previous_index": null,
+        "new_capabilities": [
+          "brody.cognition",
+          "brody.graph",
+          "brody.linguistic",
+          "brody.memory",
+          "brody.reasoning"
+        ],
+        "new_limits": [
+          "Run actif Brody en cours : aucune exécution ni mutation"
+        ],
+        "resolved_obligations": [],
+        "newly_opened_obligations": [
+          "OBL-BRODY-POST-RUN-QUALIFICATION"
+        ],
+        "demonstrated_results_delta": 1
+      },
+      "entry_sha256": "86680412c8cef040aea2a3b5791872f3699eee7500049b6276b1f597155a7b27"
+    }
+  ]
+}
