@@ -46,6 +46,7 @@ Construire un système cognitif, mémoriel et physique complet (`BRODY_X138`) ca
 ---
 
 ## 6. Limites et obligations restantes
-1. Ne pas interrompre le chantier `BRODY_X138` actif avant sa clôture naturelle.
-2. Rejouer de façon isolée et incrémentale les `18 184` scénarios recensés une fois le run clôturé.
-3. Maintenir la séparation stricte entre `Brody` (`BRODY_SOVEREIGNTY=NONE`), `Obsidure` (`OBSIDURE_SOVEREIGNTY=NONE`) et `KX108_ONLY`.
+1. Ne pas interrompre les travaux actifs `F10_RF` (`F10_RF_ISOLATED_ENGINES_QUEUE`, `F10_RF_NATIVE_FORGE_750_QUEUE`, `F10_RF_OP28_114_QUEUE`, `F10_RF_OP29_96_QUEUE`, `F10_RF_RESIDUAL_STRUCTURAL_QUEUE`) ni `OP32-B` (`F10_RF_OP32_QUEUE`).
+2. Réutiliser en priorité les preuves historiques vérifiées de `BRODY_X138_R50_PORTABLE` (`X138–X144` `396/400`, `MILLION` `1M/1M PASS`, `HARD` `20k/20k PASS`, `W14–W20` `12/12`, `X101/G6–G8` `4/4`, `ir+translator` `47/48`, `21/21` routes API, `18/18` benchmark W11, ablations `12/14`, `2 437` oracles scientifiques `x53..x111`).
+3. Rejouer de façon isolée et sans plafond patrimonial les `1 441` fichiers de tests recensés sur `BRODY_X138_R50_PORTABLE` en bloquant les tests à risque d'écriture sur worktree actif (`UNSAFE_WRITE_BLOCKED_ON_ACTIVE_WORKTREE`) et en résolvant `PIL`/`cv2`/`numpy`/`torch` uniquement dans un environnement isolé dédié.
+4. Maintenir la séparation stricte entre `Brody` (`BRODY_SOVEREIGNTY=NONE`), `Obsidure` (`OBSIDURE_SOVEREIGNTY=NONE`) et `KX108_ONLY` (`RELEASE=HOLD`).

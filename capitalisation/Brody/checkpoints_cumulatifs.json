@@ -1121,6 +1121,93 @@
         "demonstrated_results_delta": 0
       },
       "entry_sha256": "7fd15c27c2aa0d5368d762af9aba94bca3837042e9a60d66329c057c68efe1b9"
+    },
+    {
+      "index": 0,
+      "recorded_at": "2026-12-31T08:54:22+00:00",
+      "chantier_id": "Brody",
+      "branch": "main",
+      "commit": "brody-r50-audit-integration",
+      "phase": "OP08",
+      "objective": "Integration audit readonly BRODY_X138_R50_PORTABLE sans reinitialisation des files PC_FIXE (0 campagne metier)",
+      "visibility": "PUBLIC",
+      "capabilities_added_or_connected": [
+        "inspect_brody_heritage",
+        "assess_test_write_safety",
+        "build_controlled_dependency_plan",
+        "BrodyOnly_launcher"
+      ],
+      "engines_and_organs": [
+        "pc_fixe_adapter.py",
+        "maturity_qualification.py",
+        "build_real_queues.py",
+        "run_pc_fixe_autonomous.ps1"
+      ],
+      "demonstrated_results": [
+        {
+          "name": "historical_proofs_reused",
+          "evidence_level": "QUALIFICATION",
+          "detail": "audit_regression_report 21/21, F10_RF_POST_QUALIFICATION_CHECKPOINT, F10_RF_CUMULATIVE_FUNCTIONAL_MATRIX (MILLION 1M/1M, HARD 20k/20k)"
+        },
+        {
+          "name": "brody_r50_queue_complemented",
+          "evidence_level": "PRESENCE",
+          "detail": "1186 executables, 157 missing_deps, 118 unsafe_write_blocked, 16 hold_preserved, 2647 scientific_oracles"
+        }
+      ],
+      "unmet_objectives": [
+        "PIL_cv2_numpy_torch_awaiting_isolated_env",
+        "118_unsafe_write_tests_blocked_on_active_worktree"
+      ],
+      "failures_and_limits": [
+        "no_business_campaign_executed"
+      ],
+      "remaining_obligations": [
+        "RUN_BRODY_ONLY_5MIN_PILOT",
+        "RUN_BRODY_ONLY_LONG_AUTONOMOUS"
+      ],
+      "architectural_changes": [
+        "active_worktree_write_safety_guard",
+        "controlled_deps_plan"
+      ],
+      "metrics": {
+        "brody_r50_executable": 1186,
+        "unsafe_write_blocked": 118,
+        "historical_reused": 3,
+        "llm_calls": 0
+      },
+      "attested_relations": [
+        {
+          "producer": "pc_fixe_adapter",
+          "consumer": "Brody_queue_PC_FIXE"
+        }
+      ],
+      "proof_refs": [
+        {
+          "path": "registres/controlled_deps_plan.json",
+          "sha256": "generic_plan",
+          "evidence_level": "QUALIFICATION"
+        }
+      ],
+      "delta_from_previous": {
+        "previous_index": null,
+        "new_capabilities": [
+          "BrodyOnly_launcher",
+          "assess_test_write_safety",
+          "build_controlled_dependency_plan",
+          "inspect_brody_heritage"
+        ],
+        "new_limits": [
+          "no_business_campaign_executed"
+        ],
+        "resolved_obligations": [],
+        "newly_opened_obligations": [
+          "RUN_BRODY_ONLY_5MIN_PILOT",
+          "RUN_BRODY_ONLY_LONG_AUTONOMOUS"
+        ],
+        "demonstrated_results_delta": 2
+      },
+      "entry_sha256": "56592f7914959abbb445ccddd60909e8840e3c34252b6c30dad08d7a626f881e"
     }
   ]
 }
