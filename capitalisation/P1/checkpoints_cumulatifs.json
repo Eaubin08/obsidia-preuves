@@ -87,6 +87,86 @@
         "demonstrated_results_delta": 2
       },
       "entry_sha256": "fdcc5fd730703167227ab32f8942ce39cebc60bb11519187098f484e8ca1426e"
+    },
+    {
+      "index": 1,
+      "recorded_at": "2026-12-31T05:41:20+00:00",
+      "chantier_id": "P1",
+      "branch": "integration/capitalisation-scientifique",
+      "commit": "local-qual-queue",
+      "phase": "P05",
+      "objective": "Qualification autonome file persistante (0 LLM)",
+      "visibility": "PUBLIC",
+      "capabilities_added_or_connected": [
+        "maturity_qualification",
+        "qualification_queue"
+      ],
+      "engines_and_organs": [
+        "maturity_qualification.py",
+        "capitalisation.py"
+      ],
+      "demonstrated_results": [
+        {
+          "name": "queue_run",
+          "evidence_level": "QUALIFICATION",
+          "detail": "executed=3, reused=0, failed=0, blocked=2"
+        }
+      ],
+      "unmet_objectives": [
+        "Q-BRODY-ACTIVE-DEFERRED",
+        "Q-KX108-FROZEN-AUTH"
+      ],
+      "failures_and_limits": [
+        "failed=0",
+        "blocked_or_missing=2"
+      ],
+      "remaining_obligations": [
+        "OBL-Q-BRODY-ACTIVE-DEFERRED:EXECUTION_INTERDITE_OU_SOUMISE_AUTORITE",
+        "OBL-Q-KX108-FROZEN-AUTH:EXECUTION_INTERDITE_OU_SOUMISE_AUTORITE"
+      ],
+      "architectural_changes": [],
+      "metrics": {
+        "executed": 3,
+        "reused": 0,
+        "failed": 0,
+        "blocked": 2,
+        "llm_calls": 0
+      },
+      "attested_relations": [
+        {
+          "producer": "maturity_qualification",
+          "consumer": "capitalisation"
+        }
+      ],
+      "proof_refs": [
+        {
+          "path": "117_FILE_QUALIFICATIONS_PERSISTANTE.json",
+          "sha256": "427cd2c93d4e5f56d20d6dfafc2c1e84098086bdc12051785fb30641d7085362",
+          "evidence_level": "QUALIFICATION"
+        }
+      ],
+      "delta_from_previous": {
+        "previous_index": 0,
+        "new_capabilities": [
+          "maturity_qualification",
+          "qualification_queue"
+        ],
+        "new_limits": [
+          "blocked_or_missing=2",
+          "failed=0"
+        ],
+        "resolved_obligations": [
+          "OBL-LOT01-12-ORIGINAUX",
+          "OBL-LOT03-9SUR11",
+          "OBL-LOT26-FREEZE"
+        ],
+        "newly_opened_obligations": [
+          "OBL-Q-BRODY-ACTIVE-DEFERRED:EXECUTION_INTERDITE_OU_SOUMISE_AUTORITE",
+          "OBL-Q-KX108-FROZEN-AUTH:EXECUTION_INTERDITE_OU_SOUMISE_AUTORITE"
+        ],
+        "demonstrated_results_delta": -1
+      },
+      "entry_sha256": "b8a35a99087e975e54f4d0987004fb3e4704bd8c1c19c07d50895e3d50c04165"
     }
   ]
 }
