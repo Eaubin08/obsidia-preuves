@@ -136,6 +136,958 @@
         "demonstrated_results_delta": 1
       },
       "entry_sha256": "7978592aee3d323e72f9f071c6b51bea045174527a24b944b16c83434f0339d6"
+    },
+    {
+      "index": 1,
+      "recorded_at": "2026-12-31T06:46:25+00:00",
+      "chantier_id": "Education",
+      "branch": "integration/capitalisation-scientifique",
+      "commit": "local-qual-queue",
+      "phase": "P05",
+      "objective": "Qualification autonome Education (file persistante, 0 LLM)",
+      "visibility": "PUBLIC",
+      "capabilities_added_or_connected": [
+        "maturity_qualification",
+        "qualification_queue"
+      ],
+      "engines_and_organs": [
+        "maturity_qualification.py",
+        "capitalisation.py"
+      ],
+      "demonstrated_results": [
+        {
+          "name": "queue_run",
+          "evidence_level": "QUALIFICATION",
+          "detail": "scope=Education, executed=20, reused=3, failed=9, blocked=0"
+        }
+      ],
+      "unmet_objectives": [],
+      "failures_and_limits": [
+        "failed=9",
+        "blocked_or_missing=0"
+      ],
+      "remaining_obligations": [],
+      "architectural_changes": [],
+      "metrics": {
+        "executed": 20,
+        "reused": 3,
+        "failed": 9,
+        "blocked": 0,
+        "llm_calls": 0
+      },
+      "attested_relations": [
+        {
+          "producer": "maturity_qualification",
+          "consumer": "capitalisation:Education"
+        }
+      ],
+      "proof_refs": [
+        {
+          "path": "Education_queue.json",
+          "sha256": "d6a33dc5760d3b8aee7409a9cea5f60e102d429423916096b894d7d9d784e497",
+          "evidence_level": "QUALIFICATION"
+        }
+      ],
+      "delta_from_previous": {
+        "previous_index": 0,
+        "new_capabilities": [],
+        "new_limits": [
+          "failed=9"
+        ],
+        "resolved_obligations": [],
+        "newly_opened_obligations": [],
+        "demonstrated_results_delta": 0
+      },
+      "entry_sha256": "0952b038402421642e3c69461d1917e9bfe87eac39fe45a6c8c99e45bd35c3f8"
+    },
+    {
+      "index": 2,
+      "recorded_at": "2026-12-31T06:50:45+00:00",
+      "chantier_id": "Education",
+      "branch": "integration/capitalisation-scientifique",
+      "commit": "local-qual-queue",
+      "phase": "P05",
+      "objective": "Qualification autonome Education (file persistante, 0 LLM)",
+      "visibility": "PUBLIC",
+      "capabilities_added_or_connected": [
+        "maturity_qualification",
+        "qualification_queue"
+      ],
+      "engines_and_organs": [
+        "maturity_qualification.py",
+        "capitalisation.py"
+      ],
+      "demonstrated_results": [
+        {
+          "name": "queue_run",
+          "evidence_level": "QUALIFICATION",
+          "detail": "scope=Education, executed=19, reused=14, failed=17, blocked=0"
+        }
+      ],
+      "unmet_objectives": [],
+      "failures_and_limits": [
+        "failed=17",
+        "blocked_or_missing=0"
+      ],
+      "remaining_obligations": [],
+      "architectural_changes": [],
+      "metrics": {
+        "executed": 19,
+        "reused": 14,
+        "failed": 17,
+        "blocked": 0,
+        "llm_calls": 0
+      },
+      "attested_relations": [
+        {
+          "producer": "maturity_qualification",
+          "consumer": "capitalisation:Education"
+        }
+      ],
+      "proof_refs": [
+        {
+          "path": "Education_queue.json",
+          "sha256": "c94d8091b75389972408e7b377bedf630f1c0a6f1c8aa8c1600114b4e7ead8b4",
+          "evidence_level": "QUALIFICATION"
+        }
+      ],
+      "delta_from_previous": {
+        "previous_index": 1,
+        "new_capabilities": [],
+        "new_limits": [
+          "failed=17"
+        ],
+        "resolved_obligations": [],
+        "newly_opened_obligations": [],
+        "demonstrated_results_delta": 0
+      },
+      "entry_sha256": "a51a96be1f3c62ece205bcddc5cecc893e1f4b6e09d01f34e4b1778a9d7dae2f"
+    },
+    {
+      "index": 3,
+      "recorded_at": "2026-12-31T06:52:23+00:00",
+      "chantier_id": "Education",
+      "branch": "integration/capitalisation-scientifique",
+      "commit": "local-qual-queue",
+      "phase": "P05",
+      "objective": "Qualification autonome Education (file persistante, 0 LLM)",
+      "visibility": "PUBLIC",
+      "capabilities_added_or_connected": [
+        "maturity_qualification",
+        "qualification_queue"
+      ],
+      "engines_and_organs": [
+        "maturity_qualification.py",
+        "capitalisation.py"
+      ],
+      "demonstrated_results": [
+        {
+          "name": "queue_run",
+          "evidence_level": "QUALIFICATION",
+          "detail": "scope=Education, executed=19, reused=16, failed=19, blocked=0"
+        }
+      ],
+      "unmet_objectives": [],
+      "failures_and_limits": [
+        "failed=19",
+        "blocked_or_missing=0"
+      ],
+      "remaining_obligations": [],
+      "architectural_changes": [],
+      "metrics": {
+        "executed": 19,
+        "reused": 16,
+        "failed": 19,
+        "blocked": 0,
+        "llm_calls": 0
+      },
+      "attested_relations": [
+        {
+          "producer": "maturity_qualification",
+          "consumer": "capitalisation:Education"
+        }
+      ],
+      "proof_refs": [
+        {
+          "path": "Education_queue.json",
+          "sha256": "a393fea661506f2875a0facb133cef9546b6d2b0e85c2c7649c1828b34dce966",
+          "evidence_level": "QUALIFICATION"
+        }
+      ],
+      "delta_from_previous": {
+        "previous_index": 2,
+        "new_capabilities": [],
+        "new_limits": [
+          "failed=19"
+        ],
+        "resolved_obligations": [],
+        "newly_opened_obligations": [],
+        "demonstrated_results_delta": 0
+      },
+      "entry_sha256": "6af0898c24d1dad633a1b829ee5d3b5ec1d44460016588face2da870d675975c"
+    },
+    {
+      "index": 4,
+      "recorded_at": "2026-12-31T06:53:36+00:00",
+      "chantier_id": "Education",
+      "branch": "integration/capitalisation-scientifique",
+      "commit": "local-qual-queue",
+      "phase": "P05",
+      "objective": "Qualification autonome Education (file persistante, 0 LLM)",
+      "visibility": "PUBLIC",
+      "capabilities_added_or_connected": [
+        "maturity_qualification",
+        "qualification_queue"
+      ],
+      "engines_and_organs": [
+        "maturity_qualification.py",
+        "capitalisation.py"
+      ],
+      "demonstrated_results": [
+        {
+          "name": "queue_run",
+          "evidence_level": "QUALIFICATION",
+          "detail": "scope=Education, executed=19, reused=16, failed=18, blocked=0"
+        }
+      ],
+      "unmet_objectives": [],
+      "failures_and_limits": [
+        "failed=18",
+        "blocked_or_missing=0"
+      ],
+      "remaining_obligations": [],
+      "architectural_changes": [],
+      "metrics": {
+        "executed": 19,
+        "reused": 16,
+        "failed": 18,
+        "blocked": 0,
+        "llm_calls": 0
+      },
+      "attested_relations": [
+        {
+          "producer": "maturity_qualification",
+          "consumer": "capitalisation:Education"
+        }
+      ],
+      "proof_refs": [
+        {
+          "path": "Education_queue.json",
+          "sha256": "67860fad29f89befc8f7dabe00a97d3a41186f7fc34d08152f37d013245ed46c",
+          "evidence_level": "QUALIFICATION"
+        }
+      ],
+      "delta_from_previous": {
+        "previous_index": 3,
+        "new_capabilities": [],
+        "new_limits": [
+          "failed=18"
+        ],
+        "resolved_obligations": [],
+        "newly_opened_obligations": [],
+        "demonstrated_results_delta": 0
+      },
+      "entry_sha256": "a54407c8761701ad6ea6030f396c7398cd5823efe0ef23446e8f2d47b4f01878"
+    },
+    {
+      "index": 5,
+      "recorded_at": "2026-12-31T06:56:14+00:00",
+      "chantier_id": "Education",
+      "branch": "integration/capitalisation-scientifique",
+      "commit": "local-qual-queue",
+      "phase": "P05",
+      "objective": "Qualification autonome Education (file persistante, 0 LLM)",
+      "visibility": "PUBLIC",
+      "capabilities_added_or_connected": [
+        "maturity_qualification",
+        "qualification_queue"
+      ],
+      "engines_and_organs": [
+        "maturity_qualification.py",
+        "capitalisation.py"
+      ],
+      "demonstrated_results": [
+        {
+          "name": "queue_run",
+          "evidence_level": "QUALIFICATION",
+          "detail": "scope=Education, executed=28, reused=17, failed=27, blocked=0"
+        }
+      ],
+      "unmet_objectives": [],
+      "failures_and_limits": [
+        "failed=27",
+        "blocked_or_missing=0"
+      ],
+      "remaining_obligations": [],
+      "architectural_changes": [],
+      "metrics": {
+        "executed": 28,
+        "reused": 17,
+        "failed": 27,
+        "blocked": 0,
+        "llm_calls": 0
+      },
+      "attested_relations": [
+        {
+          "producer": "maturity_qualification",
+          "consumer": "capitalisation:Education"
+        }
+      ],
+      "proof_refs": [
+        {
+          "path": "Education_queue.json",
+          "sha256": "502cd1d4d527c6bfd49d629cd6f1752559e8ac6d03c1abd487dfd06fd591661c",
+          "evidence_level": "QUALIFICATION"
+        }
+      ],
+      "delta_from_previous": {
+        "previous_index": 4,
+        "new_capabilities": [],
+        "new_limits": [
+          "failed=27"
+        ],
+        "resolved_obligations": [],
+        "newly_opened_obligations": [],
+        "demonstrated_results_delta": 0
+      },
+      "entry_sha256": "78d08badc0bf81a429ed396874668e5fe84022482a6425eab456281db8c8fbd0"
+    },
+    {
+      "index": 6,
+      "recorded_at": "2026-12-31T06:59:07+00:00",
+      "chantier_id": "Education",
+      "branch": "integration/capitalisation-scientifique",
+      "commit": "local-qual-queue",
+      "phase": "P05",
+      "objective": "Qualification autonome Education (file persistante, 0 LLM)",
+      "visibility": "PUBLIC",
+      "capabilities_added_or_connected": [
+        "maturity_qualification",
+        "qualification_queue"
+      ],
+      "engines_and_organs": [
+        "maturity_qualification.py",
+        "capitalisation.py"
+      ],
+      "demonstrated_results": [
+        {
+          "name": "queue_run",
+          "evidence_level": "QUALIFICATION",
+          "detail": "scope=Education, executed=29, reused=18, failed=29, blocked=0"
+        }
+      ],
+      "unmet_objectives": [],
+      "failures_and_limits": [
+        "failed=29",
+        "blocked_or_missing=0"
+      ],
+      "remaining_obligations": [],
+      "architectural_changes": [],
+      "metrics": {
+        "executed": 29,
+        "reused": 18,
+        "failed": 29,
+        "blocked": 0,
+        "llm_calls": 0
+      },
+      "attested_relations": [
+        {
+          "producer": "maturity_qualification",
+          "consumer": "capitalisation:Education"
+        }
+      ],
+      "proof_refs": [
+        {
+          "path": "Education_queue.json",
+          "sha256": "581920d9d42f9f6249fcb6416c538d172f5d337c12ec112a8830a1af48c9b8df",
+          "evidence_level": "QUALIFICATION"
+        }
+      ],
+      "delta_from_previous": {
+        "previous_index": 5,
+        "new_capabilities": [],
+        "new_limits": [
+          "failed=29"
+        ],
+        "resolved_obligations": [],
+        "newly_opened_obligations": [],
+        "demonstrated_results_delta": 0
+      },
+      "entry_sha256": "56b3cb2efd472f5586b3c99d4613135fc8d84bbfc54837f0fe7d5ddf777e3ff9"
+    },
+    {
+      "index": 7,
+      "recorded_at": "2026-12-31T07:02:15+00:00",
+      "chantier_id": "Education",
+      "branch": "integration/capitalisation-scientifique",
+      "commit": "local-qual-queue",
+      "phase": "P05",
+      "objective": "Qualification autonome Education (file persistante, 0 LLM)",
+      "visibility": "PUBLIC",
+      "capabilities_added_or_connected": [
+        "maturity_qualification",
+        "qualification_queue"
+      ],
+      "engines_and_organs": [
+        "maturity_qualification.py",
+        "capitalisation.py"
+      ],
+      "demonstrated_results": [
+        {
+          "name": "queue_run",
+          "evidence_level": "QUALIFICATION",
+          "detail": "scope=Education, executed=28, reused=18, failed=28, blocked=0"
+        }
+      ],
+      "unmet_objectives": [],
+      "failures_and_limits": [
+        "failed=28",
+        "blocked_or_missing=0"
+      ],
+      "remaining_obligations": [],
+      "architectural_changes": [],
+      "metrics": {
+        "executed": 28,
+        "reused": 18,
+        "failed": 28,
+        "blocked": 0,
+        "llm_calls": 0
+      },
+      "attested_relations": [
+        {
+          "producer": "maturity_qualification",
+          "consumer": "capitalisation:Education"
+        }
+      ],
+      "proof_refs": [
+        {
+          "path": "Education_queue.json",
+          "sha256": "49239baafb291bf88c946fb9beee6a4255561cf6524344d3f915c00b0b05596a",
+          "evidence_level": "QUALIFICATION"
+        }
+      ],
+      "delta_from_previous": {
+        "previous_index": 6,
+        "new_capabilities": [],
+        "new_limits": [
+          "failed=28"
+        ],
+        "resolved_obligations": [],
+        "newly_opened_obligations": [],
+        "demonstrated_results_delta": 0
+      },
+      "entry_sha256": "8459edaf83f7f1b1e1bf44109b2c23f4b453c882335a12fa77d9a26717ffbc69"
+    },
+    {
+      "index": 8,
+      "recorded_at": "2026-12-31T07:04:28+00:00",
+      "chantier_id": "Education",
+      "branch": "integration/capitalisation-scientifique",
+      "commit": "local-qual-queue",
+      "phase": "P05",
+      "objective": "Qualification autonome Education (file persistante, 0 LLM)",
+      "visibility": "PUBLIC",
+      "capabilities_added_or_connected": [
+        "maturity_qualification",
+        "qualification_queue"
+      ],
+      "engines_and_organs": [
+        "maturity_qualification.py",
+        "capitalisation.py"
+      ],
+      "demonstrated_results": [
+        {
+          "name": "queue_run",
+          "evidence_level": "QUALIFICATION",
+          "detail": "scope=Education, executed=28, reused=18, failed=27, blocked=0"
+        }
+      ],
+      "unmet_objectives": [],
+      "failures_and_limits": [
+        "failed=27",
+        "blocked_or_missing=0"
+      ],
+      "remaining_obligations": [],
+      "architectural_changes": [],
+      "metrics": {
+        "executed": 28,
+        "reused": 18,
+        "failed": 27,
+        "blocked": 0,
+        "llm_calls": 0
+      },
+      "attested_relations": [
+        {
+          "producer": "maturity_qualification",
+          "consumer": "capitalisation:Education"
+        }
+      ],
+      "proof_refs": [
+        {
+          "path": "Education_queue.json",
+          "sha256": "a10f772a90b4ffeba3f03d5e89acb9b2dfdd3f0829800ef06ea25b7a192f1431",
+          "evidence_level": "QUALIFICATION"
+        }
+      ],
+      "delta_from_previous": {
+        "previous_index": 7,
+        "new_capabilities": [],
+        "new_limits": [
+          "failed=27"
+        ],
+        "resolved_obligations": [],
+        "newly_opened_obligations": [],
+        "demonstrated_results_delta": 0
+      },
+      "entry_sha256": "e7a8cd8b769bcf7b5eaf05aa857dc8f683c71e19b4608713e37edf8d72eaf372"
+    },
+    {
+      "index": 9,
+      "recorded_at": "2026-12-31T07:06:38+00:00",
+      "chantier_id": "Education",
+      "branch": "integration/capitalisation-scientifique",
+      "commit": "local-qual-queue",
+      "phase": "P05",
+      "objective": "Qualification autonome Education (file persistante, 0 LLM)",
+      "visibility": "PUBLIC",
+      "capabilities_added_or_connected": [
+        "maturity_qualification",
+        "qualification_queue"
+      ],
+      "engines_and_organs": [
+        "maturity_qualification.py",
+        "capitalisation.py"
+      ],
+      "demonstrated_results": [
+        {
+          "name": "queue_run",
+          "evidence_level": "QUALIFICATION",
+          "detail": "scope=Education, executed=24, reused=19, failed=24, blocked=0"
+        }
+      ],
+      "unmet_objectives": [],
+      "failures_and_limits": [
+        "failed=24",
+        "blocked_or_missing=0"
+      ],
+      "remaining_obligations": [],
+      "architectural_changes": [],
+      "metrics": {
+        "executed": 24,
+        "reused": 19,
+        "failed": 24,
+        "blocked": 0,
+        "llm_calls": 0
+      },
+      "attested_relations": [
+        {
+          "producer": "maturity_qualification",
+          "consumer": "capitalisation:Education"
+        }
+      ],
+      "proof_refs": [
+        {
+          "path": "Education_queue.json",
+          "sha256": "549e32276fda9a21271520a816bd704b6a47b574b3bfd4566bdde2fb3809ba5c",
+          "evidence_level": "QUALIFICATION"
+        }
+      ],
+      "delta_from_previous": {
+        "previous_index": 8,
+        "new_capabilities": [],
+        "new_limits": [
+          "failed=24"
+        ],
+        "resolved_obligations": [],
+        "newly_opened_obligations": [],
+        "demonstrated_results_delta": 0
+      },
+      "entry_sha256": "c537da4b0919b6c6d22430935671d57e54c07e43de66896be193630eb8533758"
+    },
+    {
+      "index": 10,
+      "recorded_at": "2026-12-31T07:08:47+00:00",
+      "chantier_id": "Education",
+      "branch": "integration/capitalisation-scientifique",
+      "commit": "local-qual-queue",
+      "phase": "P05",
+      "objective": "Qualification autonome Education (file persistante, 0 LLM)",
+      "visibility": "PUBLIC",
+      "capabilities_added_or_connected": [
+        "maturity_qualification",
+        "qualification_queue"
+      ],
+      "engines_and_organs": [
+        "maturity_qualification.py",
+        "capitalisation.py"
+      ],
+      "demonstrated_results": [
+        {
+          "name": "queue_run",
+          "evidence_level": "QUALIFICATION",
+          "detail": "scope=Education, executed=29, reused=19, failed=28, blocked=0"
+        }
+      ],
+      "unmet_objectives": [],
+      "failures_and_limits": [
+        "failed=28",
+        "blocked_or_missing=0"
+      ],
+      "remaining_obligations": [],
+      "architectural_changes": [],
+      "metrics": {
+        "executed": 29,
+        "reused": 19,
+        "failed": 28,
+        "blocked": 0,
+        "llm_calls": 0
+      },
+      "attested_relations": [
+        {
+          "producer": "maturity_qualification",
+          "consumer": "capitalisation:Education"
+        }
+      ],
+      "proof_refs": [
+        {
+          "path": "Education_queue.json",
+          "sha256": "deb4276082814bc994dd98886726c2d8aaeffa2436f07229f2666553892bbc9c",
+          "evidence_level": "QUALIFICATION"
+        }
+      ],
+      "delta_from_previous": {
+        "previous_index": 9,
+        "new_capabilities": [],
+        "new_limits": [
+          "failed=28"
+        ],
+        "resolved_obligations": [],
+        "newly_opened_obligations": [],
+        "demonstrated_results_delta": 0
+      },
+      "entry_sha256": "c82da1330335c2f5ba727472d7ceeee51dfce17a877c951795d9a3f1ddd43992"
+    },
+    {
+      "index": 11,
+      "recorded_at": "2026-12-31T07:10:54+00:00",
+      "chantier_id": "Education",
+      "branch": "integration/capitalisation-scientifique",
+      "commit": "local-qual-queue",
+      "phase": "P05",
+      "objective": "Qualification autonome Education (file persistante, 0 LLM)",
+      "visibility": "PUBLIC",
+      "capabilities_added_or_connected": [
+        "maturity_qualification",
+        "qualification_queue"
+      ],
+      "engines_and_organs": [
+        "maturity_qualification.py",
+        "capitalisation.py"
+      ],
+      "demonstrated_results": [
+        {
+          "name": "queue_run",
+          "evidence_level": "QUALIFICATION",
+          "detail": "scope=Education, executed=31, reused=20, failed=30, blocked=0"
+        }
+      ],
+      "unmet_objectives": [],
+      "failures_and_limits": [
+        "failed=30",
+        "blocked_or_missing=0"
+      ],
+      "remaining_obligations": [],
+      "architectural_changes": [],
+      "metrics": {
+        "executed": 31,
+        "reused": 20,
+        "failed": 30,
+        "blocked": 0,
+        "llm_calls": 0
+      },
+      "attested_relations": [
+        {
+          "producer": "maturity_qualification",
+          "consumer": "capitalisation:Education"
+        }
+      ],
+      "proof_refs": [
+        {
+          "path": "Education_queue.json",
+          "sha256": "833db0725f7f772e935fceda809972745088f095d616a3cab85623580e54ec5f",
+          "evidence_level": "QUALIFICATION"
+        }
+      ],
+      "delta_from_previous": {
+        "previous_index": 10,
+        "new_capabilities": [],
+        "new_limits": [
+          "failed=30"
+        ],
+        "resolved_obligations": [],
+        "newly_opened_obligations": [],
+        "demonstrated_results_delta": 0
+      },
+      "entry_sha256": "d9c8a5afff89dfc3001e32efa2e4ecd135c73751fc99ab3079605193eff03105"
+    },
+    {
+      "index": 12,
+      "recorded_at": "2026-12-31T07:13:09+00:00",
+      "chantier_id": "Education",
+      "branch": "integration/capitalisation-scientifique",
+      "commit": "local-qual-queue",
+      "phase": "P05",
+      "objective": "Qualification autonome Education (file persistante, 0 LLM)",
+      "visibility": "PUBLIC",
+      "capabilities_added_or_connected": [
+        "maturity_qualification",
+        "qualification_queue"
+      ],
+      "engines_and_organs": [
+        "maturity_qualification.py",
+        "capitalisation.py"
+      ],
+      "demonstrated_results": [
+        {
+          "name": "queue_run",
+          "evidence_level": "QUALIFICATION",
+          "detail": "scope=Education, executed=27, reused=21, failed=20, blocked=0"
+        }
+      ],
+      "unmet_objectives": [],
+      "failures_and_limits": [
+        "failed=20",
+        "blocked_or_missing=0"
+      ],
+      "remaining_obligations": [],
+      "architectural_changes": [],
+      "metrics": {
+        "executed": 27,
+        "reused": 21,
+        "failed": 20,
+        "blocked": 0,
+        "llm_calls": 0
+      },
+      "attested_relations": [
+        {
+          "producer": "maturity_qualification",
+          "consumer": "capitalisation:Education"
+        }
+      ],
+      "proof_refs": [
+        {
+          "path": "Education_queue.json",
+          "sha256": "0fb853d9cd727064e6981c0388cbb5b3dc1c07dc96c70deb6986bd5c552c37bf",
+          "evidence_level": "QUALIFICATION"
+        }
+      ],
+      "delta_from_previous": {
+        "previous_index": 11,
+        "new_capabilities": [],
+        "new_limits": [
+          "failed=20"
+        ],
+        "resolved_obligations": [],
+        "newly_opened_obligations": [],
+        "demonstrated_results_delta": 0
+      },
+      "entry_sha256": "acf0562b8c68db06b271962eb39add5402c5abf0cf1ee79e64b6e6f64455150b"
+    },
+    {
+      "index": 13,
+      "recorded_at": "2026-12-31T07:15:17+00:00",
+      "chantier_id": "Education",
+      "branch": "integration/capitalisation-scientifique",
+      "commit": "local-qual-queue",
+      "phase": "P05",
+      "objective": "Qualification autonome Education (file persistante, 0 LLM)",
+      "visibility": "PUBLIC",
+      "capabilities_added_or_connected": [
+        "maturity_qualification",
+        "qualification_queue"
+      ],
+      "engines_and_organs": [
+        "maturity_qualification.py",
+        "capitalisation.py"
+      ],
+      "demonstrated_results": [
+        {
+          "name": "queue_run",
+          "evidence_level": "QUALIFICATION",
+          "detail": "scope=Education, executed=27, reused=28, failed=25, blocked=0"
+        }
+      ],
+      "unmet_objectives": [],
+      "failures_and_limits": [
+        "failed=25",
+        "blocked_or_missing=0"
+      ],
+      "remaining_obligations": [],
+      "architectural_changes": [],
+      "metrics": {
+        "executed": 27,
+        "reused": 28,
+        "failed": 25,
+        "blocked": 0,
+        "llm_calls": 0
+      },
+      "attested_relations": [
+        {
+          "producer": "maturity_qualification",
+          "consumer": "capitalisation:Education"
+        }
+      ],
+      "proof_refs": [
+        {
+          "path": "Education_queue.json",
+          "sha256": "4b2f7ba2fb030201e5c7080da29c6e35581aae2b529b6206ff59482f269988dc",
+          "evidence_level": "QUALIFICATION"
+        }
+      ],
+      "delta_from_previous": {
+        "previous_index": 12,
+        "new_capabilities": [],
+        "new_limits": [
+          "failed=25"
+        ],
+        "resolved_obligations": [],
+        "newly_opened_obligations": [],
+        "demonstrated_results_delta": 0
+      },
+      "entry_sha256": "ee42652e8ca8b69bc839efff0604d310738236a81f77e074ac6bcdcd9267555a"
+    },
+    {
+      "index": 14,
+      "recorded_at": "2026-12-31T07:17:22+00:00",
+      "chantier_id": "Education",
+      "branch": "integration/capitalisation-scientifique",
+      "commit": "local-qual-queue",
+      "phase": "P05",
+      "objective": "Qualification autonome Education (file persistante, 0 LLM)",
+      "visibility": "PUBLIC",
+      "capabilities_added_or_connected": [
+        "maturity_qualification",
+        "qualification_queue"
+      ],
+      "engines_and_organs": [
+        "maturity_qualification.py",
+        "capitalisation.py"
+      ],
+      "demonstrated_results": [
+        {
+          "name": "queue_run",
+          "evidence_level": "QUALIFICATION",
+          "detail": "scope=Education, executed=22, reused=30, failed=12, blocked=0"
+        }
+      ],
+      "unmet_objectives": [],
+      "failures_and_limits": [
+        "failed=12",
+        "blocked_or_missing=0"
+      ],
+      "remaining_obligations": [],
+      "architectural_changes": [],
+      "metrics": {
+        "executed": 22,
+        "reused": 30,
+        "failed": 12,
+        "blocked": 0,
+        "llm_calls": 0
+      },
+      "attested_relations": [
+        {
+          "producer": "maturity_qualification",
+          "consumer": "capitalisation:Education"
+        }
+      ],
+      "proof_refs": [
+        {
+          "path": "Education_queue.json",
+          "sha256": "91540b92ab359cf1ef0a9d5678d61241e2060772cdab6a2fa4e2f4b19e40866d",
+          "evidence_level": "QUALIFICATION"
+        }
+      ],
+      "delta_from_previous": {
+        "previous_index": 13,
+        "new_capabilities": [],
+        "new_limits": [
+          "failed=12"
+        ],
+        "resolved_obligations": [],
+        "newly_opened_obligations": [],
+        "demonstrated_results_delta": 0
+      },
+      "entry_sha256": "ca6a1baab223331a21cbcd901ba18dbc6073fc6107ba7915bb6daafe3a6aca80"
+    },
+    {
+      "index": 15,
+      "recorded_at": "2026-12-31T07:17:37+00:00",
+      "chantier_id": "Education",
+      "branch": "integration/capitalisation-scientifique",
+      "commit": "local-qual-queue",
+      "phase": "P05",
+      "objective": "Qualification autonome Education (file persistante, 0 LLM)",
+      "visibility": "PUBLIC",
+      "capabilities_added_or_connected": [
+        "maturity_qualification",
+        "qualification_queue"
+      ],
+      "engines_and_organs": [
+        "maturity_qualification.py",
+        "capitalisation.py"
+      ],
+      "demonstrated_results": [
+        {
+          "name": "queue_run",
+          "evidence_level": "QUALIFICATION",
+          "detail": "scope=Education, executed=3, reused=40, failed=2, blocked=1"
+        }
+      ],
+      "unmet_objectives": [
+        "EDU-PC-FIXE-PATRIMOINE-PRINCIPAL"
+      ],
+      "failures_and_limits": [
+        "failed=2",
+        "blocked_or_missing=1"
+      ],
+      "remaining_obligations": [
+        "OBL-EDU-PC-FIXE-PATRIMOINE-PRINCIPAL:DEPENDANCE_MANQUANTE"
+      ],
+      "architectural_changes": [],
+      "metrics": {
+        "executed": 3,
+        "reused": 40,
+        "failed": 2,
+        "blocked": 1,
+        "llm_calls": 0
+      },
+      "attested_relations": [
+        {
+          "producer": "maturity_qualification",
+          "consumer": "capitalisation:Education"
+        }
+      ],
+      "proof_refs": [
+        {
+          "path": "Education_queue.json",
+          "sha256": "9a7e848db5e87af4e97eaa624f4a3629392477b738b4a1d98c065f1782e32796",
+          "evidence_level": "QUALIFICATION"
+        }
+      ],
+      "delta_from_previous": {
+        "previous_index": 14,
+        "new_capabilities": [],
+        "new_limits": [
+          "blocked_or_missing=1",
+          "failed=2"
+        ],
+        "resolved_obligations": [],
+        "newly_opened_obligations": [
+          "OBL-EDU-PC-FIXE-PATRIMOINE-PRINCIPAL:DEPENDANCE_MANQUANTE"
+        ],
+        "demonstrated_results_delta": 0
+      },
+      "entry_sha256": "e0319f70936a5c496112637fef58e8c2d957d0211de549da7201321f4d07de91"
     }
   ]
 }

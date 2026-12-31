@@ -135,6 +135,937 @@
         "demonstrated_results_delta": 1
       },
       "entry_sha256": "6b88404562daee7d6a864e54d47ad8086faf95a62cb987969803bed69e9a1570"
+    },
+    {
+      "index": 1,
+      "recorded_at": "2026-12-31T06:45:19+00:00",
+      "chantier_id": "Universal_World_Graph",
+      "branch": "integration/capitalisation-scientifique",
+      "commit": "local-qual-queue",
+      "phase": "P05",
+      "objective": "Qualification autonome Universal_World_Graph (file persistante, 0 LLM)",
+      "visibility": "PUBLIC",
+      "capabilities_added_or_connected": [
+        "maturity_qualification",
+        "qualification_queue"
+      ],
+      "engines_and_organs": [
+        "maturity_qualification.py",
+        "capitalisation.py"
+      ],
+      "demonstrated_results": [
+        {
+          "name": "queue_run",
+          "evidence_level": "QUALIFICATION",
+          "detail": "scope=Universal_World_Graph, executed=7, reused=15, failed=0, blocked=0"
+        }
+      ],
+      "unmet_objectives": [],
+      "failures_and_limits": [
+        "failed=0",
+        "blocked_or_missing=0"
+      ],
+      "remaining_obligations": [],
+      "architectural_changes": [],
+      "metrics": {
+        "executed": 7,
+        "reused": 15,
+        "failed": 0,
+        "blocked": 0,
+        "llm_calls": 0
+      },
+      "attested_relations": [
+        {
+          "producer": "maturity_qualification",
+          "consumer": "capitalisation:Universal_World_Graph"
+        }
+      ],
+      "proof_refs": [
+        {
+          "path": "Universal_World_Graph_queue.json",
+          "sha256": "467b9970225a6444c74954c212da6bce9558915df7d3943f298b599888b25e7f",
+          "evidence_level": "QUALIFICATION"
+        }
+      ],
+      "delta_from_previous": {
+        "previous_index": 0,
+        "new_capabilities": [],
+        "new_limits": [],
+        "resolved_obligations": [],
+        "newly_opened_obligations": [],
+        "demonstrated_results_delta": 0
+      },
+      "entry_sha256": "e9f80a613990b50adcc9b6eb3146173130c59e4ad75ecf2b157168f9ac23ee65"
+    },
+    {
+      "index": 2,
+      "recorded_at": "2026-12-31T06:49:20+00:00",
+      "chantier_id": "Universal_World_Graph",
+      "branch": "integration/capitalisation-scientifique",
+      "commit": "local-qual-queue",
+      "phase": "P05",
+      "objective": "Qualification autonome Universal_World_Graph (file persistante, 0 LLM)",
+      "visibility": "PUBLIC",
+      "capabilities_added_or_connected": [
+        "maturity_qualification",
+        "qualification_queue"
+      ],
+      "engines_and_organs": [
+        "maturity_qualification.py",
+        "capitalisation.py"
+      ],
+      "demonstrated_results": [
+        {
+          "name": "queue_run",
+          "evidence_level": "QUALIFICATION",
+          "detail": "scope=Universal_World_Graph, executed=10, reused=22, failed=1, blocked=0"
+        }
+      ],
+      "unmet_objectives": [],
+      "failures_and_limits": [
+        "failed=1",
+        "blocked_or_missing=0"
+      ],
+      "remaining_obligations": [],
+      "architectural_changes": [],
+      "metrics": {
+        "executed": 10,
+        "reused": 22,
+        "failed": 1,
+        "blocked": 0,
+        "llm_calls": 0
+      },
+      "attested_relations": [
+        {
+          "producer": "maturity_qualification",
+          "consumer": "capitalisation:Universal_World_Graph"
+        }
+      ],
+      "proof_refs": [
+        {
+          "path": "Universal_World_Graph_queue.json",
+          "sha256": "5fe5c1e6cc83b8c8cf8b2c5c41a443dcb1a790d9fa95c987d23fc040c55d67c8",
+          "evidence_level": "QUALIFICATION"
+        }
+      ],
+      "delta_from_previous": {
+        "previous_index": 1,
+        "new_capabilities": [],
+        "new_limits": [
+          "failed=1"
+        ],
+        "resolved_obligations": [],
+        "newly_opened_obligations": [],
+        "demonstrated_results_delta": 0
+      },
+      "entry_sha256": "5c8de8eaae4ea8ef3e5f102cfc61aa0751eedc43b1b5bdcbce43b81d48fa4f69"
+    },
+    {
+      "index": 3,
+      "recorded_at": "2026-12-31T06:51:22+00:00",
+      "chantier_id": "Universal_World_Graph",
+      "branch": "integration/capitalisation-scientifique",
+      "commit": "local-qual-queue",
+      "phase": "P05",
+      "objective": "Qualification autonome Universal_World_Graph (file persistante, 0 LLM)",
+      "visibility": "PUBLIC",
+      "capabilities_added_or_connected": [
+        "maturity_qualification",
+        "qualification_queue"
+      ],
+      "engines_and_organs": [
+        "maturity_qualification.py",
+        "capitalisation.py"
+      ],
+      "demonstrated_results": [
+        {
+          "name": "queue_run",
+          "evidence_level": "QUALIFICATION",
+          "detail": "scope=Universal_World_Graph, executed=7, reused=31, failed=0, blocked=0"
+        }
+      ],
+      "unmet_objectives": [],
+      "failures_and_limits": [
+        "failed=0",
+        "blocked_or_missing=0"
+      ],
+      "remaining_obligations": [],
+      "architectural_changes": [],
+      "metrics": {
+        "executed": 7,
+        "reused": 31,
+        "failed": 0,
+        "blocked": 0,
+        "llm_calls": 0
+      },
+      "attested_relations": [
+        {
+          "producer": "maturity_qualification",
+          "consumer": "capitalisation:Universal_World_Graph"
+        }
+      ],
+      "proof_refs": [
+        {
+          "path": "Universal_World_Graph_queue.json",
+          "sha256": "8ca2692361bbda6b8ea70d3521f3954d63df9ef72aa580ea5a9b93669317184b",
+          "evidence_level": "QUALIFICATION"
+        }
+      ],
+      "delta_from_previous": {
+        "previous_index": 2,
+        "new_capabilities": [],
+        "new_limits": [
+          "failed=0"
+        ],
+        "resolved_obligations": [],
+        "newly_opened_obligations": [],
+        "demonstrated_results_delta": 0
+      },
+      "entry_sha256": "9ef220fa015a6f5ef442cc2ac33c647107abb0fb037c5a20839d79e97d52e7ca"
+    },
+    {
+      "index": 4,
+      "recorded_at": "2026-12-31T06:52:56+00:00",
+      "chantier_id": "Universal_World_Graph",
+      "branch": "integration/capitalisation-scientifique",
+      "commit": "local-qual-queue",
+      "phase": "P05",
+      "objective": "Qualification autonome Universal_World_Graph (file persistante, 0 LLM)",
+      "visibility": "PUBLIC",
+      "capabilities_added_or_connected": [
+        "maturity_qualification",
+        "qualification_queue"
+      ],
+      "engines_and_organs": [
+        "maturity_qualification.py",
+        "capitalisation.py"
+      ],
+      "demonstrated_results": [
+        {
+          "name": "queue_run",
+          "evidence_level": "QUALIFICATION",
+          "detail": "scope=Universal_World_Graph, executed=9, reused=38, failed=1, blocked=0"
+        }
+      ],
+      "unmet_objectives": [],
+      "failures_and_limits": [
+        "failed=1",
+        "blocked_or_missing=0"
+      ],
+      "remaining_obligations": [],
+      "architectural_changes": [],
+      "metrics": {
+        "executed": 9,
+        "reused": 38,
+        "failed": 1,
+        "blocked": 0,
+        "llm_calls": 0
+      },
+      "attested_relations": [
+        {
+          "producer": "maturity_qualification",
+          "consumer": "capitalisation:Universal_World_Graph"
+        }
+      ],
+      "proof_refs": [
+        {
+          "path": "Universal_World_Graph_queue.json",
+          "sha256": "e6b0e855ae2149dca7b702a6077a30541dba44f29cca7fa9cb56ba2e85d675d1",
+          "evidence_level": "QUALIFICATION"
+        }
+      ],
+      "delta_from_previous": {
+        "previous_index": 3,
+        "new_capabilities": [],
+        "new_limits": [
+          "failed=1"
+        ],
+        "resolved_obligations": [],
+        "newly_opened_obligations": [],
+        "demonstrated_results_delta": 0
+      },
+      "entry_sha256": "1ff4a70c48fd7c87f3360094bd539923f154e29254d32dc23e7f721a0278847c"
+    },
+    {
+      "index": 5,
+      "recorded_at": "2026-12-31T06:55:13+00:00",
+      "chantier_id": "Universal_World_Graph",
+      "branch": "integration/capitalisation-scientifique",
+      "commit": "local-qual-queue",
+      "phase": "P05",
+      "objective": "Qualification autonome Universal_World_Graph (file persistante, 0 LLM)",
+      "visibility": "PUBLIC",
+      "capabilities_added_or_connected": [
+        "maturity_qualification",
+        "qualification_queue"
+      ],
+      "engines_and_organs": [
+        "maturity_qualification.py",
+        "capitalisation.py"
+      ],
+      "demonstrated_results": [
+        {
+          "name": "queue_run",
+          "evidence_level": "QUALIFICATION",
+          "detail": "scope=Universal_World_Graph, executed=7, reused=46, failed=0, blocked=0"
+        }
+      ],
+      "unmet_objectives": [],
+      "failures_and_limits": [
+        "failed=0",
+        "blocked_or_missing=0"
+      ],
+      "remaining_obligations": [],
+      "architectural_changes": [],
+      "metrics": {
+        "executed": 7,
+        "reused": 46,
+        "failed": 0,
+        "blocked": 0,
+        "llm_calls": 0
+      },
+      "attested_relations": [
+        {
+          "producer": "maturity_qualification",
+          "consumer": "capitalisation:Universal_World_Graph"
+        }
+      ],
+      "proof_refs": [
+        {
+          "path": "Universal_World_Graph_queue.json",
+          "sha256": "85ef105858372f1ba11002a982ade3fa185c70081a985e44da34a8008a610498",
+          "evidence_level": "QUALIFICATION"
+        }
+      ],
+      "delta_from_previous": {
+        "previous_index": 4,
+        "new_capabilities": [],
+        "new_limits": [
+          "failed=0"
+        ],
+        "resolved_obligations": [],
+        "newly_opened_obligations": [],
+        "demonstrated_results_delta": 0
+      },
+      "entry_sha256": "c9eab81e8d9eb5fe16595d5442160c8a9a18f5b64037e8265e0bda8a3b4d3846"
+    },
+    {
+      "index": 6,
+      "recorded_at": "2026-12-31T06:58:06+00:00",
+      "chantier_id": "Universal_World_Graph",
+      "branch": "integration/capitalisation-scientifique",
+      "commit": "local-qual-queue",
+      "phase": "P05",
+      "objective": "Qualification autonome Universal_World_Graph (file persistante, 0 LLM)",
+      "visibility": "PUBLIC",
+      "capabilities_added_or_connected": [
+        "maturity_qualification",
+        "qualification_queue"
+      ],
+      "engines_and_organs": [
+        "maturity_qualification.py",
+        "capitalisation.py"
+      ],
+      "demonstrated_results": [
+        {
+          "name": "queue_run",
+          "evidence_level": "QUALIFICATION",
+          "detail": "scope=Universal_World_Graph, executed=7, reused=53, failed=0, blocked=0"
+        }
+      ],
+      "unmet_objectives": [],
+      "failures_and_limits": [
+        "failed=0",
+        "blocked_or_missing=0"
+      ],
+      "remaining_obligations": [],
+      "architectural_changes": [],
+      "metrics": {
+        "executed": 7,
+        "reused": 53,
+        "failed": 0,
+        "blocked": 0,
+        "llm_calls": 0
+      },
+      "attested_relations": [
+        {
+          "producer": "maturity_qualification",
+          "consumer": "capitalisation:Universal_World_Graph"
+        }
+      ],
+      "proof_refs": [
+        {
+          "path": "Universal_World_Graph_queue.json",
+          "sha256": "eec19ab4dd9050dbbeb2f809324c2432a8172238f1db2f0fc6c12d2aaf82b2bd",
+          "evidence_level": "QUALIFICATION"
+        }
+      ],
+      "delta_from_previous": {
+        "previous_index": 5,
+        "new_capabilities": [],
+        "new_limits": [],
+        "resolved_obligations": [],
+        "newly_opened_obligations": [],
+        "demonstrated_results_delta": 0
+      },
+      "entry_sha256": "3ebe5cd03e14d60423ceee9167a7945adfed3b4bda00cfe115b32d10231f2fc7"
+    },
+    {
+      "index": 7,
+      "recorded_at": "2026-12-31T07:01:13+00:00",
+      "chantier_id": "Universal_World_Graph",
+      "branch": "integration/capitalisation-scientifique",
+      "commit": "local-qual-queue",
+      "phase": "P05",
+      "objective": "Qualification autonome Universal_World_Graph (file persistante, 0 LLM)",
+      "visibility": "PUBLIC",
+      "capabilities_added_or_connected": [
+        "maturity_qualification",
+        "qualification_queue"
+      ],
+      "engines_and_organs": [
+        "maturity_qualification.py",
+        "capitalisation.py"
+      ],
+      "demonstrated_results": [
+        {
+          "name": "queue_run",
+          "evidence_level": "QUALIFICATION",
+          "detail": "scope=Universal_World_Graph, executed=11, reused=60, failed=1, blocked=0"
+        }
+      ],
+      "unmet_objectives": [],
+      "failures_and_limits": [
+        "failed=1",
+        "blocked_or_missing=0"
+      ],
+      "remaining_obligations": [],
+      "architectural_changes": [],
+      "metrics": {
+        "executed": 11,
+        "reused": 60,
+        "failed": 1,
+        "blocked": 0,
+        "llm_calls": 0
+      },
+      "attested_relations": [
+        {
+          "producer": "maturity_qualification",
+          "consumer": "capitalisation:Universal_World_Graph"
+        }
+      ],
+      "proof_refs": [
+        {
+          "path": "Universal_World_Graph_queue.json",
+          "sha256": "05e35311a0612959b71456c781ebffc8fc978da8d90bbd5d78700cd16b243290",
+          "evidence_level": "QUALIFICATION"
+        }
+      ],
+      "delta_from_previous": {
+        "previous_index": 6,
+        "new_capabilities": [],
+        "new_limits": [
+          "failed=1"
+        ],
+        "resolved_obligations": [],
+        "newly_opened_obligations": [],
+        "demonstrated_results_delta": 0
+      },
+      "entry_sha256": "0ac2fbb9800b68bf0a8736a3f3feb9ee4fd4606e379c62f9782bc901c853a1fa"
+    },
+    {
+      "index": 8,
+      "recorded_at": "2026-12-31T07:03:27+00:00",
+      "chantier_id": "Universal_World_Graph",
+      "branch": "integration/capitalisation-scientifique",
+      "commit": "local-qual-queue",
+      "phase": "P05",
+      "objective": "Qualification autonome Universal_World_Graph (file persistante, 0 LLM)",
+      "visibility": "PUBLIC",
+      "capabilities_added_or_connected": [
+        "maturity_qualification",
+        "qualification_queue"
+      ],
+      "engines_and_organs": [
+        "maturity_qualification.py",
+        "capitalisation.py"
+      ],
+      "demonstrated_results": [
+        {
+          "name": "queue_run",
+          "evidence_level": "QUALIFICATION",
+          "detail": "scope=Universal_World_Graph, executed=16, reused=70, failed=1, blocked=0"
+        }
+      ],
+      "unmet_objectives": [],
+      "failures_and_limits": [
+        "failed=1",
+        "blocked_or_missing=0"
+      ],
+      "remaining_obligations": [],
+      "architectural_changes": [],
+      "metrics": {
+        "executed": 16,
+        "reused": 70,
+        "failed": 1,
+        "blocked": 0,
+        "llm_calls": 0
+      },
+      "attested_relations": [
+        {
+          "producer": "maturity_qualification",
+          "consumer": "capitalisation:Universal_World_Graph"
+        }
+      ],
+      "proof_refs": [
+        {
+          "path": "Universal_World_Graph_queue.json",
+          "sha256": "22ec2b2b175773886e088b1d32d4b81801c88a9a245467785ebaff2d037671f2",
+          "evidence_level": "QUALIFICATION"
+        }
+      ],
+      "delta_from_previous": {
+        "previous_index": 7,
+        "new_capabilities": [],
+        "new_limits": [],
+        "resolved_obligations": [],
+        "newly_opened_obligations": [],
+        "demonstrated_results_delta": 0
+      },
+      "entry_sha256": "57a9d2087ce0886d02033d3b67cfb5bfa77ad14308a8deaa2e3be3a9aeb7cd5d"
+    },
+    {
+      "index": 9,
+      "recorded_at": "2026-12-31T07:05:36+00:00",
+      "chantier_id": "Universal_World_Graph",
+      "branch": "integration/capitalisation-scientifique",
+      "commit": "local-qual-queue",
+      "phase": "P05",
+      "objective": "Qualification autonome Universal_World_Graph (file persistante, 0 LLM)",
+      "visibility": "PUBLIC",
+      "capabilities_added_or_connected": [
+        "maturity_qualification",
+        "qualification_queue"
+      ],
+      "engines_and_organs": [
+        "maturity_qualification.py",
+        "capitalisation.py"
+      ],
+      "demonstrated_results": [
+        {
+          "name": "queue_run",
+          "evidence_level": "QUALIFICATION",
+          "detail": "scope=Universal_World_Graph, executed=10, reused=85, failed=0, blocked=0"
+        }
+      ],
+      "unmet_objectives": [],
+      "failures_and_limits": [
+        "failed=0",
+        "blocked_or_missing=0"
+      ],
+      "remaining_obligations": [],
+      "architectural_changes": [],
+      "metrics": {
+        "executed": 10,
+        "reused": 85,
+        "failed": 0,
+        "blocked": 0,
+        "llm_calls": 0
+      },
+      "attested_relations": [
+        {
+          "producer": "maturity_qualification",
+          "consumer": "capitalisation:Universal_World_Graph"
+        }
+      ],
+      "proof_refs": [
+        {
+          "path": "Universal_World_Graph_queue.json",
+          "sha256": "34c92233b25ee44270a166162c40f222fdd5a2228dc8d231e135ae8799b50884",
+          "evidence_level": "QUALIFICATION"
+        }
+      ],
+      "delta_from_previous": {
+        "previous_index": 8,
+        "new_capabilities": [],
+        "new_limits": [
+          "failed=0"
+        ],
+        "resolved_obligations": [],
+        "newly_opened_obligations": [],
+        "demonstrated_results_delta": 0
+      },
+      "entry_sha256": "fdc78a789cbe9242b7457f1d3d30f74fafcb94a712cb1488f182142baad9eb86"
+    },
+    {
+      "index": 10,
+      "recorded_at": "2026-12-31T07:07:46+00:00",
+      "chantier_id": "Universal_World_Graph",
+      "branch": "integration/capitalisation-scientifique",
+      "commit": "local-qual-queue",
+      "phase": "P05",
+      "objective": "Qualification autonome Universal_World_Graph (file persistante, 0 LLM)",
+      "visibility": "PUBLIC",
+      "capabilities_added_or_connected": [
+        "maturity_qualification",
+        "qualification_queue"
+      ],
+      "engines_and_organs": [
+        "maturity_qualification.py",
+        "capitalisation.py"
+      ],
+      "demonstrated_results": [
+        {
+          "name": "queue_run",
+          "evidence_level": "QUALIFICATION",
+          "detail": "scope=Universal_World_Graph, executed=9, reused=95, failed=0, blocked=0"
+        }
+      ],
+      "unmet_objectives": [],
+      "failures_and_limits": [
+        "failed=0",
+        "blocked_or_missing=0"
+      ],
+      "remaining_obligations": [],
+      "architectural_changes": [],
+      "metrics": {
+        "executed": 9,
+        "reused": 95,
+        "failed": 0,
+        "blocked": 0,
+        "llm_calls": 0
+      },
+      "attested_relations": [
+        {
+          "producer": "maturity_qualification",
+          "consumer": "capitalisation:Universal_World_Graph"
+        }
+      ],
+      "proof_refs": [
+        {
+          "path": "Universal_World_Graph_queue.json",
+          "sha256": "5893b6cd3d33fd24e09ea62fa436e6b6e47dbbe03cd071dcdcd09ee61abc6bba",
+          "evidence_level": "QUALIFICATION"
+        }
+      ],
+      "delta_from_previous": {
+        "previous_index": 9,
+        "new_capabilities": [],
+        "new_limits": [],
+        "resolved_obligations": [],
+        "newly_opened_obligations": [],
+        "demonstrated_results_delta": 0
+      },
+      "entry_sha256": "52cc671a5cbd73f734ca19d93f105c531fc406ee7f72436942a58f83620283b1"
+    },
+    {
+      "index": 11,
+      "recorded_at": "2026-12-31T07:09:53+00:00",
+      "chantier_id": "Universal_World_Graph",
+      "branch": "integration/capitalisation-scientifique",
+      "commit": "local-qual-queue",
+      "phase": "P05",
+      "objective": "Qualification autonome Universal_World_Graph (file persistante, 0 LLM)",
+      "visibility": "PUBLIC",
+      "capabilities_added_or_connected": [
+        "maturity_qualification",
+        "qualification_queue"
+      ],
+      "engines_and_organs": [
+        "maturity_qualification.py",
+        "capitalisation.py"
+      ],
+      "demonstrated_results": [
+        {
+          "name": "queue_run",
+          "evidence_level": "QUALIFICATION",
+          "detail": "scope=Universal_World_Graph, executed=11, reused=104, failed=0, blocked=0"
+        }
+      ],
+      "unmet_objectives": [],
+      "failures_and_limits": [
+        "failed=0",
+        "blocked_or_missing=0"
+      ],
+      "remaining_obligations": [],
+      "architectural_changes": [],
+      "metrics": {
+        "executed": 11,
+        "reused": 104,
+        "failed": 0,
+        "blocked": 0,
+        "llm_calls": 0
+      },
+      "attested_relations": [
+        {
+          "producer": "maturity_qualification",
+          "consumer": "capitalisation:Universal_World_Graph"
+        }
+      ],
+      "proof_refs": [
+        {
+          "path": "Universal_World_Graph_queue.json",
+          "sha256": "5ce622c48a27ea59563f8030c1784c18ef3de31327fb6f55a7b04e9f616074f0",
+          "evidence_level": "QUALIFICATION"
+        }
+      ],
+      "delta_from_previous": {
+        "previous_index": 10,
+        "new_capabilities": [],
+        "new_limits": [],
+        "resolved_obligations": [],
+        "newly_opened_obligations": [],
+        "demonstrated_results_delta": 0
+      },
+      "entry_sha256": "b682639839fc25e229d914cfe171f5440024c0c165f3e3696b91bd157eeab766"
+    },
+    {
+      "index": 12,
+      "recorded_at": "2026-12-31T07:12:07+00:00",
+      "chantier_id": "Universal_World_Graph",
+      "branch": "integration/capitalisation-scientifique",
+      "commit": "local-qual-queue",
+      "phase": "P05",
+      "objective": "Qualification autonome Universal_World_Graph (file persistante, 0 LLM)",
+      "visibility": "PUBLIC",
+      "capabilities_added_or_connected": [
+        "maturity_qualification",
+        "qualification_queue"
+      ],
+      "engines_and_organs": [
+        "maturity_qualification.py",
+        "capitalisation.py"
+      ],
+      "demonstrated_results": [
+        {
+          "name": "queue_run",
+          "evidence_level": "QUALIFICATION",
+          "detail": "scope=Universal_World_Graph, executed=7, reused=115, failed=1, blocked=0"
+        }
+      ],
+      "unmet_objectives": [],
+      "failures_and_limits": [
+        "failed=1",
+        "blocked_or_missing=0"
+      ],
+      "remaining_obligations": [],
+      "architectural_changes": [],
+      "metrics": {
+        "executed": 7,
+        "reused": 115,
+        "failed": 1,
+        "blocked": 0,
+        "llm_calls": 0
+      },
+      "attested_relations": [
+        {
+          "producer": "maturity_qualification",
+          "consumer": "capitalisation:Universal_World_Graph"
+        }
+      ],
+      "proof_refs": [
+        {
+          "path": "Universal_World_Graph_queue.json",
+          "sha256": "ff4d273120a18ca82b81ec1178418368a6b873de9755a3756d778e9f212e8390",
+          "evidence_level": "QUALIFICATION"
+        }
+      ],
+      "delta_from_previous": {
+        "previous_index": 11,
+        "new_capabilities": [],
+        "new_limits": [
+          "failed=1"
+        ],
+        "resolved_obligations": [],
+        "newly_opened_obligations": [],
+        "demonstrated_results_delta": 0
+      },
+      "entry_sha256": "4dae95af92b5cf644df97d7108d1f240ff0b45edc8fbf88406beb84451c2a26f"
+    },
+    {
+      "index": 13,
+      "recorded_at": "2026-12-31T07:14:14+00:00",
+      "chantier_id": "Universal_World_Graph",
+      "branch": "integration/capitalisation-scientifique",
+      "commit": "local-qual-queue",
+      "phase": "P05",
+      "objective": "Qualification autonome Universal_World_Graph (file persistante, 0 LLM)",
+      "visibility": "PUBLIC",
+      "capabilities_added_or_connected": [
+        "maturity_qualification",
+        "qualification_queue"
+      ],
+      "engines_and_organs": [
+        "maturity_qualification.py",
+        "capitalisation.py"
+      ],
+      "demonstrated_results": [
+        {
+          "name": "queue_run",
+          "evidence_level": "QUALIFICATION",
+          "detail": "scope=Universal_World_Graph, executed=9, reused=121, failed=0, blocked=0"
+        }
+      ],
+      "unmet_objectives": [],
+      "failures_and_limits": [
+        "failed=0",
+        "blocked_or_missing=0"
+      ],
+      "remaining_obligations": [],
+      "architectural_changes": [],
+      "metrics": {
+        "executed": 9,
+        "reused": 121,
+        "failed": 0,
+        "blocked": 0,
+        "llm_calls": 0
+      },
+      "attested_relations": [
+        {
+          "producer": "maturity_qualification",
+          "consumer": "capitalisation:Universal_World_Graph"
+        }
+      ],
+      "proof_refs": [
+        {
+          "path": "Universal_World_Graph_queue.json",
+          "sha256": "7808101378ce1b8da48bb27e9a75b4f597a629004d88ac1d5bbe1aa2c78eee2e",
+          "evidence_level": "QUALIFICATION"
+        }
+      ],
+      "delta_from_previous": {
+        "previous_index": 12,
+        "new_capabilities": [],
+        "new_limits": [
+          "failed=0"
+        ],
+        "resolved_obligations": [],
+        "newly_opened_obligations": [],
+        "demonstrated_results_delta": 0
+      },
+      "entry_sha256": "d07f0385fb01e3f0f5865598675e01ab3ed0d4e60a4efd6d8906104c9166c7ee"
+    },
+    {
+      "index": 14,
+      "recorded_at": "2026-12-31T07:16:20+00:00",
+      "chantier_id": "Universal_World_Graph",
+      "branch": "integration/capitalisation-scientifique",
+      "commit": "local-qual-queue",
+      "phase": "P05",
+      "objective": "Qualification autonome Universal_World_Graph (file persistante, 0 LLM)",
+      "visibility": "PUBLIC",
+      "capabilities_added_or_connected": [
+        "maturity_qualification",
+        "qualification_queue"
+      ],
+      "engines_and_organs": [
+        "maturity_qualification.py",
+        "capitalisation.py"
+      ],
+      "demonstrated_results": [
+        {
+          "name": "queue_run",
+          "evidence_level": "QUALIFICATION",
+          "detail": "scope=Universal_World_Graph, executed=10, reused=130, failed=0, blocked=0"
+        }
+      ],
+      "unmet_objectives": [],
+      "failures_and_limits": [
+        "failed=0",
+        "blocked_or_missing=0"
+      ],
+      "remaining_obligations": [],
+      "architectural_changes": [],
+      "metrics": {
+        "executed": 10,
+        "reused": 130,
+        "failed": 0,
+        "blocked": 0,
+        "llm_calls": 0
+      },
+      "attested_relations": [
+        {
+          "producer": "maturity_qualification",
+          "consumer": "capitalisation:Universal_World_Graph"
+        }
+      ],
+      "proof_refs": [
+        {
+          "path": "Universal_World_Graph_queue.json",
+          "sha256": "7f56bb39900ce2a2932fcf72236baa741a121adcdfb671fdfac2bcdad883b19f",
+          "evidence_level": "QUALIFICATION"
+        }
+      ],
+      "delta_from_previous": {
+        "previous_index": 13,
+        "new_capabilities": [],
+        "new_limits": [],
+        "resolved_obligations": [],
+        "newly_opened_obligations": [],
+        "demonstrated_results_delta": 0
+      },
+      "entry_sha256": "43f76695f71c52975c06e4d1f800282c3b6ea45ae18c3ac0dd2da584db9faa46"
+    },
+    {
+      "index": 15,
+      "recorded_at": "2026-12-31T07:17:30+00:00",
+      "chantier_id": "Universal_World_Graph",
+      "branch": "integration/capitalisation-scientifique",
+      "commit": "local-qual-queue",
+      "phase": "P05",
+      "objective": "Qualification autonome Universal_World_Graph (file persistante, 0 LLM)",
+      "visibility": "PUBLIC",
+      "capabilities_added_or_connected": [
+        "maturity_qualification",
+        "qualification_queue"
+      ],
+      "engines_and_organs": [
+        "maturity_qualification.py",
+        "capitalisation.py"
+      ],
+      "demonstrated_results": [
+        {
+          "name": "queue_run",
+          "evidence_level": "QUALIFICATION",
+          "detail": "scope=Universal_World_Graph, executed=1, reused=140, failed=0, blocked=0"
+        }
+      ],
+      "unmet_objectives": [],
+      "failures_and_limits": [
+        "failed=0",
+        "blocked_or_missing=0"
+      ],
+      "remaining_obligations": [],
+      "architectural_changes": [],
+      "metrics": {
+        "executed": 1,
+        "reused": 140,
+        "failed": 0,
+        "blocked": 0,
+        "llm_calls": 0
+      },
+      "attested_relations": [
+        {
+          "producer": "maturity_qualification",
+          "consumer": "capitalisation:Universal_World_Graph"
+        }
+      ],
+      "proof_refs": [
+        {
+          "path": "Universal_World_Graph_queue.json",
+          "sha256": "54b39dfebfd95afd4810286570e8adca1869dae5178a950fc191d97c52507aa4",
+          "evidence_level": "QUALIFICATION"
+        }
+      ],
+      "delta_from_previous": {
+        "previous_index": 14,
+        "new_capabilities": [],
+        "new_limits": [],
+        "resolved_obligations": [],
+        "newly_opened_obligations": [],
+        "demonstrated_results_delta": 0
+      },
+      "entry_sha256": "81fb738848715938d0aa3827e2ae0284d0418443ee35ef9b12eca85783f918af"
     }
   ]
 }
